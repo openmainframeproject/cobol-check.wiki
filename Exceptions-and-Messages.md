@@ -1,6 +1,4 @@
-The exceptions and messages documented here are not supposed to be seen by users. They indicate an internal logic error in the application code. They are intended to help with debugging and to provide early warning during testing that we have "broken" something, and assistance with tracking down the cause. 
-
-## Exceptions 
+## Exceptions possible in the field
 
 #### CobolSourceCouldNotBeReadException 
 
@@ -22,6 +20,10 @@ The config file does not contain an entry that is necessary for correct function
 
 The Config class caught an IOException while trying to load configuration settings from config.properties.
 
+## Exceptions that should not be seen in the field
+
+The exceptions and messages documented in this section are not supposed to be seen by users. They indicate an internal logic error in the application code. They are intended to help with debugging and to provide early warning during testing that we have "broken" something, and assistance with tracking down the cause. 
+
 #### NullSourceLinePassedToTokenExtractorException 
 
 Callers should not pass a null reference to a TokenExtractor instance. The caller needs to handle this situation.
@@ -32,11 +34,13 @@ The application is in an illogical state for some reason. Usually, code has dete
 
 ## Messages
 
-#### INT001: _variableName_ is null on entry to _classname_._methodName_() method.
+These messages may be attached to an exception or written to a log.
+
+#### ERR001: _variableName_ is null on entry to _classname_._methodName_() method.
 
 This accompanies PossibleInternalLogicErrorException when the cause is a null reference that should not occur at that point in the application. Typical cause is a caller does not ensure a reference is non-null before making a call. This can happen inadvertently when we modify the code. 
 
-#### INT002: _configFilePath_ does not contain an entry for _configKeyValue_. 
+#### ERR002: _configFilePath_ does not contain an entry for _configKeyValue_. 
 
 This means a configuration setting that is necessary for the application is missing. You need to add an entry in _configFilePath_ with key _configKeyValue_. The problem can also occur when you're pointing to the wrong config file, and the one you're using doesn't have that entry.
 
