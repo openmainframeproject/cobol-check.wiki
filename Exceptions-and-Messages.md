@@ -42,5 +42,12 @@ This accompanies PossibleInternalLogicErrorException when the cause is a null re
 
 #### ERR002: _configFilePath_ does not contain an entry for _configKeyValue_. 
 
-This means a configuration setting that is necessary for the application is missing. You need to add an entry in _configFilePath_ with key _configKeyValue_. The problem can also occur when you're pointing to the wrong config file, and the one you're using doesn't have that entry.
+This means a configuration setting that is necessary for the application is missing. You need to add an entry (or entries) in _configFilePath_ with the key or keys given in _configKeyValue_. The problem can also occur when you're pointing to the wrong config file, and the one you're using doesn't have that entry.
 
+#### INF001: Attempting to load config from _configFilePath_.
+
+Class Config method load() logs this message at the _info_ level just before it tries to load the configuration data. 
+
+#### INF002: Config loaded successfully from _configFilePath_. 
+
+Class Config method load() logs this message on completion of loading and computing the configuration settings.
