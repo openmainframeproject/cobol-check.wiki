@@ -4,10 +4,6 @@
 
 The Generator caught an IOException trying to read the Cobol source file while merging a test suite with the source file.
 
-#### ConfigFileNotFoundException 
-
-The Config class was unable to locate the config.properties file. By default it is src/main/resources/config.properties. There is also a src/test/resources/config.properties.
-
 #### EmptyTestSuiteException 
 
 The Generator found the test suite passed into runSuite() contained no data. When there is no test suite, the Generator.runSuite() method should not be invoked at all. 
@@ -18,7 +14,7 @@ The config file does not contain an entry that is necessary for correct function
 
 #### IOExceptionProcessingConfigFile 
 
-The Config class caught an IOException while trying to load configuration settings from config.properties.
+The Config class caught an IOException while trying to load configuration settings from config.properties. The cause is the IOException.
 
 ## Exceptions that should not be seen in the field
 
