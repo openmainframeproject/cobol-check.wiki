@@ -35,3 +35,9 @@ In general, we follow the Google conventions for Java code, as documented here: 
 ## Javadoc standards 
 
 In general, we follow the Oracle standards for javadoc comments as documented here: https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html 
+
+If you use the @deprecated tag, you _must_ tell the reader what to code in place of the deprecated functionality. 
+
+## Versioning 
+
+The project uses _semantic versioning_ as documented here: https://semver.org/. Please ensure any changes you make are backward-compatible within major version. When you deprecate something, do not remove it until the next major version. 
