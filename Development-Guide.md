@@ -24,6 +24,10 @@ It is a design goal of the project that the code should work on Unix, Linux, Win
 
 In most large IT shops where mission-critical Cobol applications exist, multiple versions of Cobol are in production. Please do not "break" functionality for one version of Cobol in the process of adding support for another version. We need to support Cobol as it is found "in the wild." 
 
+## Cobol coding styles
+
+There are many options for Cobol programmers with respect to the appearance of source code. For instance, some prefer the period-per-sentence style and others the period-free style. Some prefer all caps, some lower case, and some mixed case. Some like to number their paragraphs and others don't. Because of the purpose of this project, we have to be style-agnostic. Our individual preferences are not important. The tool must support any and all styles of Cobol coding.
+
 ## Java coding conventions 
 
 In general, we follow the Google conventions for Java code, as documented here: https://google.github.io/styleguide/javaguide.html
