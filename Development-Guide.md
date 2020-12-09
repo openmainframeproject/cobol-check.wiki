@@ -50,7 +50,9 @@ Differences with the Oracle standards:
  * @see - as appropriate
  * @since - required, just the number (e.g., 8 or 15)
  * @serial - as appropriate
- * @deprecated - include an explanation of what to do in place of the deprecated functionality
+ * @deprecated - include an explanation of what to do in place of the deprecated functionality 
+
+It is not necessary to use javadoc in test code. 
 
 ## Versioning 
 
