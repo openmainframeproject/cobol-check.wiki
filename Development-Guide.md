@@ -1,0 +1,33 @@
+This information is for developers who want to contribute to the project. 
+
+## Central design goal 
+
+The project is intended to support legacy Cobol application maintenance on IBM zSeries (mainframe) systems by enabling developers to work off-platform (that is, not directly on the mainframe) and to enjoy the benefits of fine-grained "microtest"-driven development at the level of individual Cobol paragraphs. Improvements you make to the code should either (a) enhance the product's ability to meet that goal, or at least (b) not degrade the product's ability to meet the goal. 
+
+## Design approach 
+
+The tool merges a text file containing test cases with the original Cobol source file to produce a copy of the Cobol program that has the test code embedded in it. This program must be compiled and executed to run the test suite. The reason for this approach is that mainframe Cobol was not designed to support dynamic instrumentation or runtime inspection. Therefore, an approach similar to testing tools for JVM and .NET languages will not work. 
+
+## Issues 
+
+Please feel free to add issues for desired features, bug fixes, general design improvement, platform-specific problems, and aspects of particular versions or "flavors" of Cobol that the project is not handling properly. 
+
+## Pull requests 
+
+Please add or modify test cases as appropriate for the changes you make. Whether you do this in a test-first fashion is your choice. The first thing we will do is merge your changes and run the test suite as-is. If any test case fails, the changes will be reverted.
+
+## Cross-platform support 
+
+It is a design goal of the project that the code should work on Unix, Linux, Windows, and zOS, and if possible OS X. Please keep this in mind when making changes to the code. This was the reason to choose Java as the programming language for the tool. It is a first-class citizen on all the target platforms.
+
+## Cross-version support 
+
+In most large IT shops where mission-critical Cobol applications exist, multiple versions of Cobol are in production. Please do not "break" functionality for one version of Cobol in the process of adding support for another version. We need to support Cobol as it is found "in the wild." 
+
+## Java coding conventions 
+
+In general, we follow the Google conventions for Java code, as documented here: https://google.github.io/styleguide/javaguide.html
+
+## Javadoc standards 
+
+In general, we follow the Oracle standards for javadoc comments as documented here: https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html 
