@@ -24,13 +24,9 @@ The Config class caught an IOException while trying to load configuration settin
 
 The exceptions and messages documented in this section are not supposed to be seen by users. They indicate an internal logic error in the application code. They are intended to help with debugging and to provide early warning during testing that we have "broken" something, and assistance with tracking down the cause. 
 
-#### NullSourceLinePassedToTokenExtractorException 
-
-Callers should not pass a null reference to a TokenExtractor instance. The caller needs to handle this situation.
-
 #### PossibleInternalLogicErrorException 
 
-The application is in an illogical state for some reason. Usually, code has detected a null reference via an if statement or a catch block in a place where null references are not supposed to occur. The accompanying message will provide additional information to narrow down the place in the code where the error was detected.
+The application is in an illogical state for some reason. Usually, code has detected a null reference via an if statement or a catch block in a place where null references are not supposed to occur. The accompanying message will provide additional information to narrow down the place in the code where the error was detected. 
 
 ## Messages
 
