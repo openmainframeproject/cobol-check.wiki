@@ -51,3 +51,7 @@ Class Config method load() logs this message at the _info_ level just before it 
 #### INF002: Config loaded successfully from _configFilePath_. 
 
 Class Config method load() logs this message on completion of loading and computing the configuration settings.
+
+#### INF003: TestSuite is empty on entry to Generator.mergeTestSuite() method; nothing to do here.
+
+This means the Generator class, method mergeTestSuite(), received a TestSuite object but it had no content. There are no test cases to merge with the Cobol program under test. The tool returns the output object unmodified and terminates. This is logged at the _info_ level from Generator.mergeTestSuite().
