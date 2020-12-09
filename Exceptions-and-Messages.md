@@ -14,6 +14,10 @@ The Config class was unable to locate the config.properties file. By default it 
 
 The Generator found the test suite passed into runSuite() contained no data. When there is no test suite, the Generator.runSuite() method should not be invoked at all. 
 
+#### ExpectedConfigSettingNotFoundException
+
+The config file does not contain an entry that is necessary for correct functioning of the application. The exception will have a message that identifies the path to the config file and the key value it's looking for (message INT002).
+
 #### IOExceptionProcessingConfigFile 
 
 The Config class caught an IOException while trying to load configuration settings from config.properties.
@@ -28,5 +32,11 @@ The application is in an illogical state for some reason. Usually, code has dete
 
 ## Messages
 
-#### INT001 _variableName_ is null on entry to _classname_._methodName_() method.
+#### INT001: _variableName_ is null on entry to _classname_._methodName_() method.
+
+This accompanies PossibleInternalLogicErrorException when the cause is a null reference that should not occur at that point in the application. Typical cause is a caller does not ensure a reference is non-null before making a call. This can happen inadvertently when we modify the code. 
+
+#### INT002: _configFilePath_ does not contain an entry for _configKeyValue_. 
+
+This means a configuration setting that is necessary for the application is missing. You need to add an entry in _configFilePath_ with key _configKeyValue_. The problem can also occur when you're pointing to the wrong config file, and the one you're using doesn't have that entry.
 
