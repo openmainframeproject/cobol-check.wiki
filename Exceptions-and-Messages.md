@@ -48,7 +48,7 @@ There was a problem accessing the configuration file at the indicated location.
 
 Command line options and arguments were not specified in the correct order. The tool cannot proceed, as it does not know what you want to do.
 
-### ERR005: Command line option specification string passed to GetOpt was null. 
+#### ERR005: Command line option specification string passed to GetOpt was null. 
 
 This is an internal logic error in the tool. This is an internal method call.
 
