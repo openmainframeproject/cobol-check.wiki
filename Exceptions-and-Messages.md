@@ -44,7 +44,7 @@ This means a configuration setting that is necessary for the application is miss
 
 There was a problem accessing the configuration file at the indicated location. 
 
-#### ERR004: Expecting an argument for command line option <%1$s> but got <%2$s>.
+#### ERR004: Expecting an argument for command line option <_option_> but got <_another option_>.
 
 Command line options and arguments were not specified in the correct order. The tool cannot proceed, as it does not know what you want to do.
 
