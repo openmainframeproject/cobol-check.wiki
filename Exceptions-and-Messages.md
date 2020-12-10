@@ -52,7 +52,7 @@ Command line options and arguments were not specified in the correct order. The 
 
 This is an internal logic error in the tool. This is an internal method call.
 
-#### Expecting a command line option but got _something else_.
+#### ERR006: Expecting a command line option but got <_something else_>.
 
 Probably forgot to put a dash or dashes on the front of a command line option. The tool cannot proceed, as it does not know what you want to do.
 
