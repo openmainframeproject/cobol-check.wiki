@@ -4,6 +4,10 @@
 
 The Generator caught an IOException trying to read the Cobol source file while merging a test suite with the source file.
 
+#### CommandLineArgumentException
+
+There was a problem processing the command line arguments passed to the tool. The associated message provides more information. 
+
 #### EmptyTestSuiteException 
 
 The Generator found the test suite passed into runSuite() contained no data. When there is no test suite, the Generator.runSuite() method should not be invoked at all. 
@@ -35,6 +39,22 @@ This accompanies PossibleInternalLogicErrorException when the cause is a null re
 #### ERR002: _configFilePath_ does not contain an entry for _configKeyValue_. 
 
 This means a configuration setting that is necessary for the application is missing. You need to add an entry (or entries) in _configFilePath_ with the key or keys given in _configKeyValue_. The problem can also occur when you're pointing to the wrong config file, and the one you're using doesn't have that entry.
+
+#### ERR003: IOException accessing config file _configFilePath_ in Config.load(configResourceName).
+
+There was a problem accessing the configuration file at the indicated location. 
+
+#### ERR004: Expecting an argument for command line option <%1$s> but got <%2$s>.
+
+Command line options and arguments were not specified in the correct order. The tool cannot proceed, as it does not know what you want to do.
+
+### ERR005: Command line option specification string passed to GetOpt was null. 
+
+This is an internal logic error in the tool. This is an internal method call.
+
+#### Expecting a command line option but got _something else_.
+
+Probably forgot to put a dash or dashes on the front of a command line option. The tool cannot proceed, as it does not know what you want to do.
 
 #### INF001: Attempting to load config from _configFilePath_.
 
