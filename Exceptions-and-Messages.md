@@ -8,10 +8,6 @@ The Generator caught an IOException trying to read the Cobol source file while m
 
 There was a problem processing the command line arguments passed to the tool. The associated message provides more information. 
 
-#### EmptyTestSuiteException 
-
-The Generator found the test suite passed into runSuite() contained no data. When there is no test suite, the Generator.runSuite() method should not be invoked at all. 
-
 #### ExpectedConfigSettingNotFoundException
 
 The config file does not contain an entry that is necessary for correct functioning of the application. The exception will have a message that identifies the path to the config file and the key value it's looking for (message INT002).
@@ -63,7 +59,3 @@ Class Config method load() logs this message at the _info_ level just before it 
 #### INF002: Config loaded successfully from _configFilePath_. 
 
 Class Config method load() logs this message on completion of loading and computing the configuration settings.
-
-#### INF003: TestSuite is empty on entry to Generator.mergeTestSuite() method; nothing to do here.
-
-This means the Generator class, method mergeTestSuite(), received a TestSuite object but it had no content. There are no test cases to merge with the Cobol program under test. The tool returns the output object unmodified and terminates. This is logged at the _info_ level from Generator.mergeTestSuite().
