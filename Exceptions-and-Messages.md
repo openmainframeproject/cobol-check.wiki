@@ -67,6 +67,10 @@ It is also possible you typed two arguments in succession and forgot to include 
 
 "--config-file foo warn" when you intended "--config-file foo --log-level warn".
 
+#### ERR007: Generator.runSuite() empty input stream (cobolSourceIn).
+
+This means the Cobol source file for the code under test was empty.
+
 #### INF001: Attempting to load config from _configFilePath_.
 
 Class Config method load() logs this message at the _info_ level just before it tries to load the configuration data. 
