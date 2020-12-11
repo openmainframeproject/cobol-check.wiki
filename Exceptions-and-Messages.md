@@ -16,15 +16,17 @@ The config file does not contain an entry that is necessary for correct function
 
 The Config class caught an IOException while trying to load configuration settings from config.properties. The cause is the IOException.
 
-## Exceptions that should not be seen in the field
+## Exception that should not be seen in the field
 
-The exceptions and messages documented in this section are not supposed to be seen by users. They indicate an internal logic error in the application code. They are intended to help with debugging and to provide early warning during testing that we have "broken" something, and assistance with tracking down the cause. 
+This exception is not supposed to be seen by users. It indicates an internal logic error in the application code. It is intended to help with debugging and to provide early warning during testing that we have "broken" something, and assistance with tracking down the cause. 
 
 If you get this exception "in the wild," please create an issue. 
 
 #### PossibleInternalLogicErrorException 
 
-The application is in an illogical state for some reason. Usually, code has detected a null reference via an if statement or a catch block in a place where null references are not supposed to occur. The accompanying message will provide additional information to narrow down the place in the code where the error was detected, and to provide developer-friendly guidance as to how to approach a solution, above and beyond what one might glean from the stack trace.
+The application is in an illogical state for some reason. Usually, code has detected a null reference via an if statement or a catch block in a place where null references are not supposed to occur. The tool checks for this as it runs to guard against logic errors getting released, in particular NullPointerException, as that is characteristic of Java. 
+
+The accompanying message will provide additional information to narrow down the place in the code where the error was detected, and to provide developer-friendly guidance as to how to approach a solution, above and beyond what one might glean from the stack trace.
 
 ## Messages
 
