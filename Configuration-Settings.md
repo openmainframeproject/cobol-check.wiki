@@ -18,6 +18,16 @@ The relative path starting from resources.directory where the Cobol copybooks to
 
 You can set these to cause the tool to use a different default Locale than the system default, if desired. You can set all three, or language and country, or just language. When omitted, the tool uses the system default Locale for localizing messages on exceptions and log entries.
 
+#### test.cobol.sources 
+
+The path to the test Cobol files relative to the project root. This is not used in production. 
+
+Example: 
+
+If the project root is "/home/username/projects/cobol-check" and the test Cobol sources are located in directory "/home/username/projects/cobol-check/src/test/resources/com/neopragma/cobolcheck/testcobolsources", then the entry will be:
+
+test.cobol.sources = src/test/resources/neopragma/cobol/cobolcheck/testcobolsources
+
 ## "Computed" properties 
 
 These are not set manually in the properties file. They are computed when the Config class loads the property values at runtime.
