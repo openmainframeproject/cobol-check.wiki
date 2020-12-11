@@ -61,6 +61,7 @@ This is an internal logic error in the tool. The GetOpt class is used only by th
 A possible cause is that you forgot to put a dash or dashes on the front of a command line option. The tool cannot proceed, as it does not know what you want to do. For example, you might have typed "config-file foo" instead of "--config-file foo".
 
 Another possibility is you left a space in the middle of an option argument value, like this: 
+
 "--config-file my-config file.properties" when you intended "--config-file my-config-file.properties"
 
 It is also possible you typed two arguments in succession and forgot to include an option, like this:
