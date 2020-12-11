@@ -16,7 +16,7 @@ The tool merges a text file containing test cases with the original Cobol source
 
 We want the tool to be intuitive for Cobol programmers. Therefore, the syntax for test cases and test suites is designed to be Cobol-like or Cobol-ish. When you make enhancements that include changes to the test syntax, please keep this objective in mind. In particular, don't assume the target audience will be familiar with tools like JUnit, Rspec, or Jasmine. Also be alert to possible collisions with Cobol reserved words. 
 
-Try, within reason, to maintain backward compatibility from the perspective of programmers who have been using the https://github.com/neopragma/cobol-unit-test project. 
+Within reason, try to maintain backward compatibility from the perspective of programmers who have been using the https://github.com/neopragma/cobol-unit-test project. 
 
 ## Issues 
 
