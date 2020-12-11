@@ -20,7 +20,7 @@ You can set these to cause the tool to use a different default Locale than the s
 
 #### test.cobol.sources 
 
-The path to the test Cobol files relative to the project root. This is not used in production. 
+The path to the test Cobol files relative to the project root. This is not used in production. Note this is the path to test files used in testing the tool itself, not for testing Cobol programs _using_ the tool. 
 
 Example: 
 
