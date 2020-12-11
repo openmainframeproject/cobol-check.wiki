@@ -24,7 +24,7 @@ If you get this exception "in the wild," please create an issue.
 
 #### PossibleInternalLogicErrorException 
 
-The application is in an illogical state for some reason. Usually, code has detected a null reference via an if statement or a catch block in a place where null references are not supposed to occur. The tool checks for this as it runs to guard against logic errors getting released, in particular NullPointerException, as that is characteristic of Java. It is also thrown when the tool detects that actions are being taken in the wrong order, and the result cannot be correct.
+The application is in an illogical state for some reason. Usually, code has detected a null reference via an if statement or a catch block in a place where null references are not supposed to occur. The tool checks for this as it runs to guard against logic errors getting released, in particular NullPointerException, as that is characteristic of Java. It is also thrown when the tool detects that actions are being taken in the wrong order, and the result cannot be correct. Both these general types of errors are possible when we make changes to the code.
 
 The accompanying message will provide additional information to narrow down the place in the code where the error was detected, and to provide developer-friendly guidance as to how to approach a solution, above and beyond what one might glean from the stack trace.
 
