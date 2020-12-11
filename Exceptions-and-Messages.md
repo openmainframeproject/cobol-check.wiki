@@ -28,9 +28,13 @@ The application is in an illogical state for some reason. Usually, code has dete
 
 These messages may be attached to an exception or written to a log.
 
+Messages prefixed with "ERR" cause the tool to stop.
+
+Messages prefixed with "INF" are informational.
+
 #### ERR001: _variableName_ is null on entry to _classname_._methodName_() method.
 
-This accompanies PossibleInternalLogicErrorException when the cause is a null reference that should not occur at that point in the application. Typical cause is a caller does not ensure a reference is non-null before making a call. This can happen inadvertently when we modify the code. 
+This accompanies PossibleInternalLogicErrorException when the cause is a null reference that should not occur at that point in the application. Typical cause is a caller does not ensure a reference is non-null before making a call. This can happen inadvertently when we modify the calling code. 
 
 #### ERR002: _configFilePath_ does not contain an entry for _configKeyValue_. 
 
@@ -38,19 +42,26 @@ This means a configuration setting that is necessary for the application is miss
 
 #### ERR003: IOException accessing config file _configFilePath_ in Config.load(configResourceName).
 
-There was a problem accessing the configuration file at the indicated location. 
+There was a problem accessing the configuration file at the indicated location. The most likely cause is the file does not exist at that location. Another cause may be read permissions are not set (details vary by platform). Finally, the file may exist but is corrupted; this is unlikely, but possible.
 
 #### ERR004: Expecting an argument for command line option <_option_> but got <_another option_>.
 
-Command line options and arguments were not specified in the correct order. The tool cannot proceed, as it does not know what you want to do.
+Command line options and arguments were not specified in the correct order. The tool cannot proceed, as it does not know what you want to do. You can try running the tool with the "--help" option to get usage hints.
 
 #### ERR005: Command line option specification string passed to GetOpt was null. 
 
-This is an internal logic error in the tool. This is an internal method call.
+This is an internal logic error in the tool. The GetOpt class is used only by the main class of the tool. It is not exposed externally. The cause of the error will be in the Driver class. The error can only occur because the string is null on the GetOpt constructor call.
 
 #### ERR006: Expecting a command line option but got <_something else_>.
 
-Probably forgot to put a dash or dashes on the front of a command line option. The tool cannot proceed, as it does not know what you want to do.
+A possible cause is that you forgot to put a dash or dashes on the front of a command line option. The tool cannot proceed, as it does not know what you want to do. For example, you might have typed "config-file foo" instead of "--config-file foo".
+
+Another possibility is you left a space in the middle of an option argument value, like this: 
+"--config-file my-config file.properties" when you intended "--config-file my-config-file.properties"
+
+It is also possible you typed two arguments in succession and forgot to include an option, like this:
+
+"--config-file foo warn" when you intended "--config-file foo --log-level warn".
 
 #### INF001: Attempting to load config from _configFilePath_.
 
