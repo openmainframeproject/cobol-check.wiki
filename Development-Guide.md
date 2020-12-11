@@ -8,9 +8,15 @@ The project is intended to support legacy Cobol application maintenance on IBM z
 
 The tool merges a text file containing test cases with the original Cobol source file to produce a copy of the Cobol program that has the test code embedded in it. This program must be compiled and executed to run the test suite. The reason for this approach is that mainframe Cobol was not designed to support dynamic instrumentation or runtime inspection. Therefore, an approach similar to testing tools for JVM and .NET languages will not work. 
 
+## Prioritize readability over performance 
+
+'Nuff said.
+
 ## Syntax for test suites 
 
 We want the tool to be intuitive for Cobol programmers. Therefore, the syntax for test cases and test suites is designed to be Cobol-like or Cobol-ish. When you make enhancements that include changes to the test syntax, please keep this objective in mind. In particular, don't assume the target audience will be familiar with tools like JUnit, Rspec, or Jasmine. Also be alert to possible collisions with Cobol reserved words. 
+
+Try, within reason, to maintain backward compatibility from the perspective of programmers who have been using the https://github.com/neopragma/cobol-unit-test project. 
 
 ## Issues 
 
