@@ -1,6 +1,6 @@
 [[Home]] -> [[General Information]] 
 
-#### COBOL Unit 
+## COBOL Unit 
 
 COBOL Unit, known as CBU, is hosted on [Google Sites](https://sites.google.com/site/cobolunit/). It appears to be a pretty decent test harness. There are instructions for installing and using CBU on zOS, and there are active users. 
 
@@ -14,7 +14,7 @@ On the plus side, it does not require the program under test to be modified, whi
 
 Note the project's original home on [SourceForge](https://sourceforge.net/projects/cobolunit/) is obsolete.  
 
-#### JUnit on zOS
+## JUnit on zOS
 
 Java is a first-class citizen on the mainframe. You can install any Java jars and use them. You can install JUnit or other Java unit test frameworks, as well as assertion libraries, mocking libraries, and so forth. 
 
