@@ -11,7 +11,7 @@ As competitive pressure drives more and more organizations toward continuous del
 
 While most people agree that software development is a creative activity, most of the steps in a software delivery pipeline are repetitive. Promotion, deployment, and release of code are repetitive steps. The configuration of standard execution environments is repetitive. Software installation is repetitive. Checking that the software produces the expected output is also repetitive. All these things can be automated to achieve shorter delivery times with fewer pauses along the way. 
 
-The cobol-unit-test tool plays a role in this by supporting automated checking of Cobol programs at the lowest level of detail, the _unit_ level. 
+Cobol-check plays a role in this by supporting automated checking of Cobol programs at the lowest level of detail, the _unit_ level. 
 
 Here is one variant of a common model, known as the "testing pyramid" or "testing triangle."
 
@@ -19,6 +19,6 @@ Here is one variant of a common model, known as the "testing pyramid" or "testin
 
 The _unit_ level is at the base of the pyramid. The implication of the shape is that there are many "test cases" or "examples" at the base of the pyramid, and these are of very small scope. As we climb the pyramid, we create checks that are of progressively larger scope. We need fewer examples at each higher level because the underlying functionality has already been checked at lower levels. At each level, we are interested in checking that by integrating the components we've built so far we haven't broken anything.
 
-The cobol-unit-test tool supports automated checking at the unit level. The impetus for developing the tool is the lack of appropriate tooling for the Cobol language at this level. Tools to support automated checking at higher level of the pyramid are available, but not at the unit level.
+Cobol-check supports automated checking at the unit level. The impetus for developing the tool is the lack of appropriate tooling for the Cobol language at this level. Tools to support automated checking at higher level of the pyramid are available, but not at the unit level.
 
 
