@@ -14,8 +14,15 @@ For general or technical explanations of these topics, please refer to the docum
 
 **BSAM** - Basic Sequential Access Method. An access method that supports sequential datasets. This is an older access method that has been superceded by QSAM.
 
+### - C - 
+
+**compilation unit** - A set of program sources that are compiled together.
+
 ### - D - 
 
 **dataset** - _file_. Mainframe datasets have specific formats that are managed by particular _access methods_. Reference: [IBM: z/OS Storage Constructs](https://www.ibm.com/support/knowledgecenter/zosbasics/com.ibm.zos.zconcepts/zconc_zosstorfilesds.htm).
-
  
+### - R - 
+
+**run unit** - A set of object-code artifacts that are executed together.
+
