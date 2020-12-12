@@ -7,7 +7,7 @@ Welcome to the cobol-check wiki!
   * [[History]] 
   * [[Similar Products]]
 * [[User Guides]]
-  * [[Unix/Linux User Guide]]
+  * [[Unix and Linux User Guide]]
   * [[Microsoft Windows User Guide]]
   * [[IBM zOS User Guide]]
   * [[Apple OS X User Guide]] 
