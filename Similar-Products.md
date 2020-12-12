@@ -14,11 +14,11 @@ On the plus side, it does not require the program under test to be modified, whi
 
 Note the project's original home on [SourceForge](https://sourceforge.net/projects/cobolunit/) is obsolete.  
 
-#### JUnit on zOS Unix System Services
+#### JUnit on zOS
 
-Unix System Services (USS) is an integral part of zOS. It enables us to use Unix and traditional mainframe tools together. Java is a first-class citizen on the mainframe. You can install any Java jars and use them. 
+Java is a first-class citizen on the mainframe. You can install any Java jars and use them. You can install JUnit or other Java unit test frameworks, as well as assertion libraries, mocking libraries, and so forth. 
 
-This means you can install JUnit or other Java unit test frameworks, as well as assertion libraries, mocking libraries, and so forth. IBM-supplied jars provide access to mainframe resources such as VSAM and DB2, so you can write JUnit tests that exercise any mainframe program and manipulate any mainframe resources. This does not quite provide the fine-grained level of testing of Cobol programs as it would do for Java programs, as Cobol does not natively provide any way to execute individual paragraphs independently of the whole program.
+IBM-supplied jars provide access to mainframe resources such as VSAM and DB2, so you can write JUnit tests that exercise any mainframe program and manipulate any mainframe resources. This does not provide the fine-grained level of testing of Cobol programs we want, as Cobol does not natively provide any way to execute individual paragraphs independently of the whole program.
 
-In addition, the majority of Cobol programmers never look at the USS "side" of the machine, although they have access to it by default. To them, it is a strange and foreign thing. They are unlikely to make much use of it to support automated testing of Cobol applications, because doing so requires a person to be pretty familiar with Java as well as Cobol, and with Unix as well as MVS. It is possible to run Java programs via JCL, but the whole Java world is unfamiliar to most mainframers. "Extra" work and learning are required to make this approach viable.
+In addition, the majority of Cobol programmers never look at the USS "side" of the machine, although they have access to it by default. To them, it is a strange and foreign thing. They are unlikely to make much use of it to support automated testing of Cobol applications, because doing so requires a person to be pretty familiar with Java as well as Cobol. It is possible to run Java programs via JCL, but even so, "extra" work and learning are required to make this approach viable.
 
