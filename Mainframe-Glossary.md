@@ -26,6 +26,8 @@ For general or technical explanations of these topics, please refer to the docum
 
 ### - L - 
 
+**language environment** - (LE) the facility of zOS MVS that enables programs compiled by different language compilers and different versions of the same language compiler to be executed together, calling and passing arguments and return values without any special requirements to support the different languages in play. Reference: [IBM: Language Environment](https://www.ibm.com/support/knowledgecenter/en/SSLTBW_2.1.0/com.ibm.zos.v2r1.e0za100/e0za10025.htm).
+
 **linkage editor** - The old name for the _binder_. 
 
 **load module** - _Casual defintion:_ An executable produced by assembly/compilation and linkage-editing (as opposed to an executable script). 
