@@ -1,6 +1,6 @@
 [[Home]] -> [[User Guide]]
 
-This section covers general use of cobol-check and includes information that is not platform-specific.
+This section provides general information about unit testing and covers information about using cobol-check that is not platform-specific.
 
 * [[About Unit Testing]] 
   * [[Testing vs. Checking]]
