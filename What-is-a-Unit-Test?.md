@@ -30,4 +30,7 @@ A test is not a unit test if:
 
 ## What does a Cobol unit test look like? 
 
+Using IBM's zUnit, what you see is a GUI application running on Windows. It's the front-end for zUnit, which generates test cases based on the source code of the program under test. You can then use GUI operations to configure test data and other attributes of the test case. But you don't directly write, or even _see_, the test case itself. Reference: [IBM: z/OS Automated Unit Testing Framework (zUnit) Samples](https://www.ibm.com/support/knowledgecenter/en/SSQ2R2_14.1.0/com.ibm.etools.rdz.zunit.doc/topics/c_zunit_samples.html). 
+
+
 
