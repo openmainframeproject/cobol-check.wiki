@@ -22,3 +22,23 @@ IBM-supplied jars provide access to mainframe resources such as VSAM and DB2, so
 
 In addition, the majority of Cobol programmers never look at the USS "side" of the machine, although they have access to it by default. To them, it is a strange and foreign thing. They are unlikely to make much use of it to support automated testing of Cobol applications, because doing so requires a person to be pretty familiar with Java as well as Cobol. It is possible to run Java programs via JCL, but even so, "extra" work and learning are required to make this approach viable.
 
+## IBM zUnit
+
+IBM's Rational Development and Test Environment (RD&T) comprises a very interesting and useful collection of tools built by IBM and/or acquired through purchases. The environment can support any sort of manual or automated testing from the integration level upward, and has facilities for virtualizing a range of services such as MQ Series queues, CICS LINKs, VSAM accesses, and DB2 calls.
+
+This toolset includes a unit testing framework called zUnit, based on the xUnit architecture familiar to Java, C#, Python, and Smalltalk developers. While zUnit is a good implementation of xUnit for zOS, there are a few issues with it. 
+
+First, the xUnit approach is intuitive to object-oriented programmers, but is foreign to mainframe programmers who are accustomed to procedural languages. Cobol programmers may reject the tool because it feels strange to them. The result is likely to be that development teams forego automated unit testing altogether, which defeats the purpose of obtaining the tool. One of the design goals of cobol-check is to make the tool intuitive _for Cobol programmers_, not necessarily for programmers familiar with NUnit, JUnit, PyUnit, and so forth.
+
+Second, in order to force-fit the xUnit architecture into the zOS world, IBM implemented different aspects of functionality as separate modules. Test programs call various modules to invoke different functions of the test framework, such as setting up a test, running a test, asserting results, and tearing down a test. 
+
+Conceptually, these calls are equivalent to calling the functions or methods of any other xUnit-based tool. However, in the zOS environment, structuring test cases around a series of calls is somewhat clumsy. If one wished to avoid the GUI-based test generator and write their own test cases, they would have to write four separate programs just to implement a single unit test case. The programs set entry point addresses and manipulate an arcane set of function arguments. The framework, in turn, calls the test programs at certain points. The result is test code whose purpose is not immediately obvious, and a tool that many would find too cumbersome to be valuable. 
+
+To their credit, IBM mitigates the difficulty of using zUnit by providing a GUI-based application that hides the underlying complexity of the framework and allows developers to specify test cases by entering parameters and test values. The downside of this approach is that the need for a special IDE and GUI-based wizards adds even more complexity to the tool.
+
+In addition, these tools are not designed to enable programmers to work on their code in isolation. They require connectivity to servers, such as an RD&T server and possibly a Greenhat server to support service virtualization.
+
+Like other tools in this space, zUnit does not enable isolated testing of individual Cobol paragraphs. 
+
+Reference: [IBM: z/OS Automated Unit Testing Framework (zUnit) Samples](https://www.ibm.com/support/knowledgecenter/en/SSQ2R2_14.1.0/com.ibm.etools.rdz.zunit.doc/topics/c_zunit_samples.html). 
+
