@@ -30,7 +30,7 @@ For general or technical explanations of these topics, please refer to the docum
 
 **linkage editor** - The old name for the _binder_. 
 
-**load library* - A type of PDS (Partitioned Dataset) that manages _load modules_.
+**load library** - A type of PDS (Partitioned Dataset) that manages _load modules_.
 
 **load module** - _Casual defintion:_ An executable produced by assembly/compilation and linkage-editing (as opposed to an executable script). 
 
