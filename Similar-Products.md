@@ -69,4 +69,22 @@ For CICS programs, you must run a live Xpediter debugging session on-platform vi
 
 There are a number of attractive features here, but still you must write the code first and then interact with a debugging session in order to have the tool generate executable test cases for you. Compared to the typical developer workflow for languages like C#, Python, Ruby, or Java, this is relatively cumbersone. 
 
+Like other tools in this space, Topaz for Total Test does not enable isolated testing of individual Cobol paragraphs. 
+
 Reference: [Compuware: Topaz for Total Test](https://www.compuware.com/topaz-for-total-test-automation/). 
+
+## Micro Focus Mainframe Express 
+
+Micro Focus has a long history in the Cobol world, and deep experience in supporting cross-platform compatibility at the source level for mainframe Cobol development off-platform. 
+
+Mainframe Express is explicitly aimed at mainframe application developers. It provides a suite of tools that runs on Microsoft Windows and that supports mainframe-compatible Cobol as well as Assembler, JCL, DB2, IMS TM and DB, zOS file formats, the zOS Sort utility, Rexx, JES2, JES3, and CICS. These are not the "real thing," but they enable downloaded Cobol programs to be developed and tested off-platform.
+
+The main limitation of this product is the fact it only runs on Microsoft Windows. But if the tool meets your needs, it would be a very small cost indeed to set up a dedicated Windows box or VM to run it. Even so, many developers may not find the additional bother of having to run a Windows instance worth the payoff. 
+
+Like other tools in this space, Topaz for Total Test does not enable isolated testing of individual Cobol paragraphs. 
+
+It also was not designed from the perspective of a test-driven development practitioner. Using it in a test-driven way requires additional effort. It has been our observation that tools requiring additional effort tend to be set aside, as developers want to focus their mental energy on solving problems rather than on wrangling tools. 
+
+Reference: [Micro Focus: Mainframe Express Overview](https://www.microfocus.com/en-us/products/mainframe-express-enterprise-edition/overview)
+
+Reference: [Micro Focus: The Micro Focus Unit Testing Framework](https://www.microfocus.com/documentation/enterprise-developer/ed231/Eclipse/GUID-56868D50-F836-4FA3-9255-8BCE6F895D1B.html)
