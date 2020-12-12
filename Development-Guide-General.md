@@ -1,4 +1,4 @@
-[[Development Guide]]
+[[Home]] -> [[Development Guide]]
 
 ## Central design goal 
 
