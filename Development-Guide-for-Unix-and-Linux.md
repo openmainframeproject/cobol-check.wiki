@@ -4,7 +4,7 @@
 
 Cobol source on the mainframe resides in sequential datasets with fixed-length, 80-byte records. In contrast, Cobol source files on *nix systems reside in text files, which are treated as char streams. Newline characters embedded in the file's contents are treated as logical end-of-line markers when text files are processed line-by-line, as with a Java BufferedReader object. 
 
-The *nix equivalent of a fixed-length sequential dataset is a _fixed-width_ text file. This is not a supported file type. Files that are meant to be treated as fixed-width have to be handled specially by programmers and users. 
+The *nix equivalent of a fixed-length sequential dataset is a _fixed-width_ text file. This is not a supported *nix file type. Files that are meant to be treated as fixed-width have to be handled specially by programmers and users. 
 
 When you create/edit files on a *nix system or download files from a mainframe system, the data are stored in the *nix way, with a newline following the last non-blank character in each logical record. A mainframer would think of this as similar to a variable-length dataset, although it is not implemented in the same way.
 
