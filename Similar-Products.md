@@ -1,5 +1,20 @@
 [[Home]] -> [[General Information]] 
 
+## General observations
+
+We have not discovered a unit-level test harness for Cobol that has the following characteristics:
+
+* Intuitive _for Cobol programmers_, not necessarily for transplanted Java programmers
+* Able to exercise individual Cobol paragraphs in isolation from the rest of the program under test
+* Works across zOS, Windows, Linux, and Unix
+* Able to mock or stub external resources such as CICS calls, DB2 calls, and datasets, as opposed to _virtualizing_ or _simulating_ them
+* Does not require additional servers or other resources besides the developer's editor or IDE * 
+* Designed with the mindset of a TDD practitioner rather than a test-after developer *
+
+\* except COBOL Unit
+
+
+
 ## COBOL Unit 
 
 COBOL Unit, known as CBU, is hosted on [Google Sites](https://sites.google.com/site/cobolunit/). It appears to be a pretty decent test harness. There are instructions for installing and using CBU on zOS, and there are active users. 
@@ -41,4 +56,10 @@ In addition, these tools are not designed to enable programmers to work on their
 Like other tools in this space, zUnit does not enable isolated testing of individual Cobol paragraphs. 
 
 Reference: [IBM: z/OS Automated Unit Testing Framework (zUnit) Samples](https://www.ibm.com/support/knowledgecenter/en/SSQ2R2_14.1.0/com.ibm.etools.rdz.zunit.doc/topics/c_zunit_samples.html). 
+
+#### Compuware Topaz for Total Test 
+
+Compuware's Topaz tool suite provides mainframe programmers with robust GUI-based tools for developing and testing mainframe applications. You work partially on-platform and partially off-platform, and you must have a live connection to a mainframe system while working. 
+
+These tools provide a GUI interface and built-in "smarts" about the mainframe environment and the primary mainframe application programming langauges, including Cobol. You can create unit test cases through the tool by entering parameters and test values. 
 
