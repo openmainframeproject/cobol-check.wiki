@@ -1,10 +1,10 @@
 This information is for developers who want to contribute to the project. 
 
-* [Development Guide - General]
-* [Development Guide - Unix and Linux]
-* [Development Guide - Microsoft Windows]
-* [Development Guide - IBM zOS]
-* [Development Guide - Apple OS X]
+* [[Development Guide - General]]
+* [[Development Guide - Unix and Linux]]
+* [[Development Guide - Microsoft Windows]]
+* [[Development Guide - IBM zOS]]
+* [[Development Guide - Apple OS X]]
 
 ## Central design goal 
 
