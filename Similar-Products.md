@@ -65,7 +65,9 @@ Topaz for Total Test includes unit test support as well as support for other lev
 
 Like other enterprise-class testing tools, this one assumes the code you want to test already exists. That will be the case for legacy mainframe applications, so this is not an issue for our purposes. Using Compuware's Eclipse-based IDE, you are connected to a mainframe system while you work. You use a debugger to step through batch programs and select the data elements and routines you want to test. 
 
-For CICS programs, you must run a live Xpediter debugging session on-platform via the Topaz Workbench IDE, which runs off-platform. In either case, you tell the tool which external resources you want to virtualize, and it takes care of it for you. The test cases execute in batch mode and do not require a live CICS system. 
+For CICS programs, you must run a live Xpediter debugging session on-platform via the Topaz Workbench IDE, which runs off-platform. The terminal emulator window for Xpediter appears as a pane in the Topaz Workbench IDE window. 
+
+In either case, you tell the tool which external resources you want to virtualize, and it takes care of it for you. The test cases execute in batch mode and do not require a live CICS system. 
 
 There are a number of attractive features here, but still you must write the code first and then interact with a debugging session in order to have the tool generate executable test cases for you. Compared to the typical developer workflow for languages like C#, Python, Ruby, or Java, this is relatively cumbersone. 
 
@@ -81,7 +83,7 @@ Mainframe Express is explicitly aimed at mainframe application developers. It pr
 
 The main limitation of this product is the fact it only runs on Microsoft Windows. But if the tool meets your needs, it would be a very small cost indeed to set up a dedicated Windows box or VM to run it. Even so, many developers may not find the additional bother of having to run a Windows instance worth the payoff. 
 
-Like other tools in this space, Topaz for Total Test does not enable isolated testing of individual Cobol paragraphs. 
+Like other tools in this space, the Micro Focus Unit Testing Framework does not enable isolated testing of individual Cobol paragraphs. 
 
 It also was not designed from the perspective of a test-driven development practitioner. Using it in a test-driven way requires additional effort. It has been our observation that tools requiring additional effort tend to be set aside, as developers want to focus their mental energy on solving problems rather than on wrangling tools. 
 
