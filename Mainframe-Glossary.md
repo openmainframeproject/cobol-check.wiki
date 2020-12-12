@@ -14,7 +14,7 @@ For general or technical explanations of these topics, please refer to the docum
 
 **binder** - A program that takes output from a compiler or assembler (object code) and _binds_ it with static library modules and subprograms to make it executable. Reference: [IBM: z/OS MVS Program Management: User Guide and Reference](https://www.ibm.com/support/knowledgecenter/en/SSLTBW_2.1.0/com.ibm.zos.v2r1.ieab100/toc.htm)
 
-**BSAM** - Basic Sequential Access Method. An access method that supports sequential datasets. This is an older access method that has been superceded by QSAM.
+**BSAM** - Basic Sequential Access Method. An access method that supports sequential datasets. This is an older access method, but you may encounter it in legacy applications.
 
 ### - C - 
 
