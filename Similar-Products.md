@@ -13,8 +13,6 @@ We have not discovered a unit-level test harness for Cobol that has the followin
 
 \* except COBOL Unit
 
-
-
 ## COBOL Unit 
 
 COBOL Unit, known as CBU, is hosted on [Google Sites](https://sites.google.com/site/cobolunit/). It appears to be a pretty decent test harness. There are instructions for installing and using CBU on zOS, and there are active users. 
@@ -62,5 +60,13 @@ Reference: [IBM: z/OS Automated Unit Testing Framework (zUnit) Samples](https://
 Compuware's Topaz tool suite provides mainframe programmers with robust GUI-based tools for developing and testing mainframe applications. You work partially on-platform and partially off-platform, and you must have a live connection to a mainframe system while working. 
 
 These tools provide a GUI interface and built-in "smarts" about the mainframe environment and the primary mainframe application programming langauges, including Cobol. You can create unit test cases through the tool by entering parameters and test values. 
+
+Topaz for Total Test includes unit test support as well as support for other levels of automated testing (checking), and integration with several leading continuous integration servers so that you can include mainframe applications in your CI/CD pipeline. 
+
+Like other enterprise-class testing tools, this one assumes the code you want to test already exists. That will be the case for legacy mainframe applications, so this is not an issue for our purposes. Using Compuware's Eclipse-based IDE, you are connected to a mainframe system while you work. You use a debugger to step through batch programs and select the data elements and routines you want to test. 
+
+For CICS programs, you must run a live Xpediter debugging session on-platform via the Topaz Workbench IDE, which runs off-platform. In either case, you tell the tool which external resources you want to virtualize, and it takes care of it for you. The test cases execute in batch mode and do not require a live CICS system. 
+
+There are a number of attractive features here, but still you must write the code first and then interact with a debugging session in order to have the tool generate executable test cases for you. Compared to the typical developer workflow for languages like C#, Python, Ruby, or Java, this is relatively cumbersone. 
 
 Reference: [Compuware: Topaz for Total Test](https://www.compuware.com/topaz-for-total-test-automation/). 
