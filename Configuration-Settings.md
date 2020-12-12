@@ -28,13 +28,9 @@ If the project root is "/home/username/projects/cobol-check" and the test Cobol 
 
 test.cobol.sources = src/test/resources/neopragma/cobol/cobolcheck/testcobolsources
 
-## "Computed" properties 
+## "Computed" property 
 
-These are not set manually in the properties file. They are computed when the Config class loads the property values at runtime.
-
-#### copybook.path = File(path-to-copybooks) 
-
-This is a time-saver for the Generator class to read copybooks to inject into the program under test. It is based on the values of resources.directory and copybook.directory.
+This not set manually in the properties file. It is computed when the Config class loads the property values at runtime.
 
 #### default.locale = Locale(...) 
 
