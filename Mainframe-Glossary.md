@@ -12,6 +12,8 @@ For general or technical explanations of these topics, please refer to the docum
 
 ### - B - 
 
+**binder** - A program that takes output from a compiler or assembler (object code) and _binds_ it with static library modules and subprograms to make it executable. Reference: [IBM: z/OS MVS Program Management: User Guide and Reference](https://www.ibm.com/support/knowledgecenter/en/SSLTBW_2.1.0/com.ibm.zos.v2r1.ieab100/toc.htm)
+
 **BSAM** - Basic Sequential Access Method. An access method that supports sequential datasets. This is an older access method that has been superceded by QSAM.
 
 ### - C - 
@@ -21,6 +23,14 @@ For general or technical explanations of these topics, please refer to the docum
 ### - D - 
 
 **dataset** - _file_. Mainframe datasets have specific formats that are managed by particular _access methods_. Reference: [IBM: z/OS Storage Constructs](https://www.ibm.com/support/knowledgecenter/zosbasics/com.ibm.zos.zconcepts/zconc_zosstorfilesds.htm).
+
+### - L - 
+
+**linkage editor** - The old name for the _binder_. 
+
+**load module** - _Casual defintion:_ An executable produced by assembly/compilation and linkage-editing (as opposed to an executable script). 
+
+_More-precise definition:_ An executable generally produced as output from the _binder_ (formerly known as the _linkage editor_) in a form suitable for the OS to _load_ into memory for execution. What distinguishes a _load module_ from more-modern executable formats is the fact it must be stored in a PDS (Partitioned Dataset), and some of the information necessary for execution is stored in the PDS rather than in the executable itself. 
  
 ### - R - 
 
