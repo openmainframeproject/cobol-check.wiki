@@ -12,13 +12,12 @@ When unit testing code in Java, C#, Python, Ruby, and other object-oriented lang
 
 Unit test code can invoke a single method or function alone, and check the result of the call. Cobol does not offer a built-in way to do the equivalent: To invoke a single paragraph alone, and check the result of the perform.
 
+## What is a unit test?
+
+Michael Feathers came up with a list of characteristics that indicate a test case is _not_ a unit test [A Set of Unit Testing Rules (Michael Feathers)](https://www.artima.com/weblogs/viewpost.jsp?thread=126923). He writes:
 ## Cobol-check design intent
 
 One of the main design goals of cobol-check is to enable mainframe Cobol programmers to test (check) individual paragraphs in Cobol programs in isolation, without having to execute the entire program. This is conceptually similar to checking a single Java method, although the implementation of Cobol paragraphs is different from the implementation of Java methods.
-
-## What is a unit test _not_?
-
-Michael Feathers came up with a list of characteristics that indicate a test case is _not_ a unit test [A Set of Unit Testing Rules (Michael Feathers)](https://www.artima.com/weblogs/viewpost.jsp?thread=126923). He writes:
 
 A test is not a unit test if:
 
@@ -28,11 +27,7 @@ A test is not a unit test if:
 * It can't run at the same time as any of your other unit tests
 * You have to do special things to your environment (such as editing config files) to run it.
 
-## What does a Cobol unit test look like? 
 
-Using IBM's zUnit, what you see is a GUI application running on Windows. It's the front-end for zUnit, which generates test cases based on the source code of the program under test. You can then use GUI operations to configure test data and other attributes of the test case. But you don't directly write, or even _see_, the test case itself. Reference: [IBM: z/OS Automated Unit Testing Framework (zUnit) Samples](https://www.ibm.com/support/knowledgecenter/en/SSQ2R2_14.1.0/com.ibm.etools.rdz.zunit.doc/topics/c_zunit_samples.html). 
-
-The developer experience is similar using Compuware's Topaz for Total Test product. Reference: [Compuware: Topaz for Total Test](https://www.compuware.com/topaz-for-total-test-automation/). 
 
 
 
