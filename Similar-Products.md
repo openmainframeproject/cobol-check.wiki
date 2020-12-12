@@ -16,7 +16,7 @@ Note the project's original home on [SourceForge](https://sourceforge.net/projec
 
 ## JUnit on zOS
 
-Java is a first-class citizen on the mainframe. You can install any Java jars and use them. You can install JUnit or other Java unit test frameworks, as well as assertion libraries, mocking libraries, and so forth. 
+Java is a first-class citizen on the mainframe. You can install any Java jars and use them. You can install JUnit or other Java unit test frameworks, as well as assertion libraries, mocking libraries, and so forth. Anything written in Java is fine.
 
 IBM-supplied jars provide access to mainframe resources such as VSAM and DB2, so you can write JUnit tests that exercise any mainframe program and manipulate any mainframe resources. This does not provide the fine-grained level of testing of Cobol programs we want, as Cobol does not natively provide any way to execute individual paragraphs independently of the whole program.
 
