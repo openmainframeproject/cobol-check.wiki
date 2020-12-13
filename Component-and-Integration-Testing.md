@@ -89,10 +89,31 @@ We have to make the assumption that development teams can spin up their own CICS
 
 As you will use the environment to run isolated component-level tests, it does not need access to other CICS environments or to any production data resources. You may need your own DB2 instance, and you will certainly need the ability to create and manage IDCAMS resources independently of the rest of the organiztion. If they can give you a dedicated mid-level qualifier and let you run free with it, you can experiment to discover practical testing solutions without having to stop and ask permission over and over again.
 
-Given those prerequisites, you can put together a reasonable test harness. There are probably countless possible designs. Here is one design idea: 
+Generally, the test harness needs the following capabilities:
 
+* An intuitive DSL for writing test cases. This can be based on the DSL developed for cobol-unit-test, but would be even better if it were language-independent.
+* A test driver to execute the test cases. This would be a straightforward CICS application program.
+* A way to trap EXEC CICS commands issued by programs in the test region and mock out the commands that are specified in the currently-executing test case.
+* A way to trigger a test run from outside the CICS environment. This makes it possible to include the component-level test suite for CICS to be included in automated test jobs/scripts.
 
+The diagram below suggests a possible implementation approach. 
 
+![component-test-cics](https://user-images.githubusercontent.com/3238886/102025451-3c699900-3d55-11eb-9fd2-f405c0fe6d18.png)
+
+In the test CICS region, the Test Driver is the CICS application program that executes test suites. It knows how to parse the test DSL and provide the mock specifications to the XEIIN global exit. It also knows how to start the CICS applications under test using whatever means those applications are normally initiated. Metadata about the applications under test might have to be supplied somehow, such as a configuration file (not shown). This program can be written in any language that supports the CICS command-level interface.
+
+The XEIIN global user exit receives control when a CICS program makes an EXEC CICS call. In this case, it will check whether the calling program is a CICS module and will not interfere with those calls. Then it will check whether the EXEC command is to be mocked. If so, it will supply the return values required by the test case and set the bypass bit to suppress execution of the command. This might include setting specified values in memory or raising a condition or forcing an abend.
+
+This gives you a practical way to mock different EXEC CICS commands in each test case, allow a mixture of real and fake commands, and supply any return values, condition codes, and abend codes to the test program that each test case requires.
+
+If your CICS environment is on zOS then you must write the exit program in assembly language. If your CICS environment is on AIX then you must write it in C.
+
+A Test Runner is a program that initiates the Test Driver from a non-CICS environment where the automated test scripts are triggered across all platforms. How you set this up depends on how you configure your continuous delivery pipeline. Some possible implementations are suggested in the diagram, including
+
+* A batch program on zOS that uses EXCI to start the Test Driver
+* A Java program on Windows, Linux, or Unix that uses TS Gateway to start the Test Driver
+* A .NET program on Windows that uses TS Gateway to start the Test Driver
+* Any program on any platform that uses a put to an MQ Series queue to start the Test Driver
 
 
 
