@@ -25,4 +25,10 @@ The conceptual equivalent of a unit for Cobol is a _paragraph_. If you are unabl
 
 The test automation pyramid adapted to mainframe systems looks something like this:
 
+![test-automation-mainframe-604x380](https://user-images.githubusercontent.com/3238886/102022010-310c7280-3d41-11eb-987a-108a2042f869.png)
+
+At the unit level, there's no built-in support for testing. That's what we're doing with cobol-check. 
+
+Checking the behavior of a whole program is one step higher on the pyramid than unit testing. For that, we don't need any special tools. Everything we require is already available on the system. 
+
 
