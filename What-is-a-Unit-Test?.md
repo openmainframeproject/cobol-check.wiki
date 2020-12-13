@@ -15,7 +15,6 @@ Unit test code can invoke a single method or function alone, and check the resul
 ## What is a unit test?
 
 Michael Feathers came up with a list of characteristics that indicate a test case is _not_ a unit test [A Set of Unit Testing Rules (Michael Feathers)](https://www.artima.com/weblogs/viewpost.jsp?thread=126923). He writes:
-## Cobol-check design intent
 
 A test is not a unit test if:
 
