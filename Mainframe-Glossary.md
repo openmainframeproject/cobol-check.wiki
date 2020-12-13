@@ -35,6 +35,10 @@ For general or technical explanations of these topics, please refer to the docum
 **load module** - _Casual defintion:_ An executable produced by assembly/compilation and linkage-editing (as opposed to an executable script). 
 
 > _More-precise definition:_ An executable generally produced as output from the _binder_ (formerly known as the _linkage editor_) in a form suitable for the OS to _load_ into memory for execution. What distinguishes a _load module_ from more-modern executable formats is the fact it must be stored in a PDS (Partitioned Dataset), and some of the information necessary for execution is stored in the PDS rather than in the executable itself. 
+
+### - P - 
+
+**PDS** - Partitioned Dataset. A file type on zOS that functions like a library. Reference: [IBM: Structure of a PDS](https://www.ibm.com/support/knowledgecenter/en/SSLTBW_2.1.0/com.ibm.zos.v2r1.idad400/pdsst9.htm#pdsst9).
  
 ### - R - 
 
