@@ -1,11 +1,11 @@
 [[Home]] -> [[User Guide]] 
 
   * [[General User Guide]]
+    * [[A Brief Example]]
     * [[About Unit Testing]] 
       * [[Testing vs. Checking]]
       * [[What is a Unit Test?]]
       * [[Refactoring for Testability]]
-    * [[A Brief Example]]
 
   * [[Unix and Linux User Guide]]
   * [[Microsoft Windows User Guide]]
