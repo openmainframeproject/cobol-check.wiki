@@ -73,9 +73,7 @@ So, if your batch program consumes a sequential input file that may contain good
 
 If, for some reason, you _do_ need to compare large output files, consider generating an MD5 checksum for each file and comparing the hashes. It can be much faster than stepping through two files line-by-line. This may be adequate to check for physically identical results, but maybe not for logically identical results. Just think about your situation and what you really need. 
 
-Some people use SAS to generate checksums and convert the mainframe-produced text data to ASCII for comparison. If your output records or rows contain binary data, you may have to write custom code to do the conversion is a way that will work, or find another solution to the problem. 
-
-If you really need EBCDIC MD5, there's an unofficial solution on the CBTTape download here: https://www.cbttape.org/. Look for File 900.
+Some people use SAS or AMASPZAP to generate checksums, but there are limits on the size of the data they can handle. If you really need EBCDIC MD5 for large datasets, there's an unofficial solution on the CBTTape download here: https://www.cbttape.org/. Look for File 900.
 
 ## Testing CICS programs 
 
