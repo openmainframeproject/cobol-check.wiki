@@ -47,17 +47,17 @@ In real life what we often do is organize our test data files in a PDS, and have
 
 These are all QSAM files. Many applications read and write VSAM files and/or databases. The setup step or steps in our test jobs need to do whatever is necessary to prepare the input data and expected output for the step we're testing. 
 
-Thus, the _Arrange_ step in the test case may comprise multiple job steps, often including utilities such as IEFBR14, IEBCOPY, and IDCAMS. 
+Thus, the _Arrange_ step in the test case may comprise multiple job steps, often including utilities such as IEFBR14, IEBCOPY, DB2 LOAD and COPY, and IDCAMS. 
 
 The JCL for the _Act_ step in a test job is the same as the JCL for the step under test in the production job. The only difference is the program under test accesses fake resources instead of real ones. 
 
-The _Assert_ step can consist of one or more job steps that perform whatever comparisons you need to perform between the expected and actual outputs from the program under test. For many common batch jobs, a utility like SuperC or SuperCE is sufficient. Those utilities are similar to a _diff_ command on Unix or Linus. They ship as part of ISPF, but they can be used in batch mode without reference to ISPF. 
+The _Assert_ step can consist of one or more job steps that perform whatever comparisons you need to perform between the expected and actual outputs from the program under test. For many common batch jobs, a utility like SuperC or SuperCE is sufficient. Those utilities are similar to a _diff_ command on Unix or Linux. They ship as part of ISPF, but they can be used in batch mode without reference to ISPF. 
 
-For more-complicated situations, you can write a verification program that performs database queries or multi-level VSAM file reads to compare the actual and expected outputs. 
+For more-complicated situations, you can write a verification program that performs database queries or multi-level VSAM file reads to compare the actual and expected outputs. This can be anything runnable by a JCL EXEC statement or on the USS command line - Rexx, EasyTrieve, SAS, EXEC2, a "real" program in any language, a shell script. It doesn't amount to a massive application in its own right. 
 
-To plug your test jobs into the enterprise CI/CD pipeline, you can use the facilities provided for an on-platform pipeline or you can include a step at the end of each test job to NDM or FTP the test results to an off-platform server. In either case, it is a trivial effort. 
+To plug your test jobs into the enterprise CI/CD pipeline, you can use the facilities provided for an on-platform pipeline or you can include a step at the end of each test job to NDM or FTP the test results to an off-platform server, or to transfer the results via an API to an external server. In any case, it is a trivial effort. 
 
-The point is that you don't need any additional tools beyond what ships with your zOS system to support this level of test automation. The effort to create test data and to write a few trivial programs to setup test cases and check test results is minor, and may well be less trouble than learning to use a complicated "enterprise" testing product. 
+The point is you don't need any additional tools beyond what ships with your zOS system to support this level of test automation. The effort to create test data and to write a few trivial programs to setup test cases and check test results is minor, and may well be less trouble than learning to use a complicated "enterprise" testing product. And cobol-check is _not_ meant for this sort of testing.
 
 ## Test data 
 
@@ -72,6 +72,12 @@ The old rule of thumb, _zero, one, many_, is helpful here. Your test data files 
 So, if your batch program consumes a sequential input file that may contain good or bad records, you need to know that the program functions as expected when a bad record comes before any good ones, when a bad record comes after all the good ones, and when a bad record comes in the midst of good ones. You need to know it handles an empty input file gracefully, as well as the cases when there are no good records at all, or no bad records at all. For that, you need perhaps a couple of dozen records, organized slightly differently across multiple test job steps. This is hardly burdensome to create and maintain using the plain vanilla facilities offered by zOS.
 
 ## Testing CICS programs 
+
+Commercial products are available that can virtualize CICS, VSAM, DB2, and IMS resources. The main players in this space are IBM Developer for z/OS, Compuware's Topaz Workbench, and Micro Focus' Mainframe Express, as well as a number of service virtualization tools that don't claim to be comprehensive testing tools. 
+
+If your employer has such a product available, then you're in good shape for testing your CICS applications. However, many large companies prioritize spending for emerging technologies and market-differentiating customer-facing technologies above spending to enhance their core legacy systems, even when those systems are critical to business success. In those environments, you're on your own. 
+
+The good news is you don't need any additional tools to run CICS application programs in isolation. You _will_ probably need to invest some "sweat equity" in solving the problem. 
 
 
 
