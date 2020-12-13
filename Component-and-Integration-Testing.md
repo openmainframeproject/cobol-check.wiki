@@ -75,9 +75,15 @@ So, if your batch program consumes a sequential input file that may contain good
 
 Commercial products are available that can virtualize CICS, VSAM, DB2, and IMS resources. The main players in this space are IBM Developer for z/OS, Compuware's Topaz Workbench, and Micro Focus' Mainframe Express, as well as a number of service virtualization tools that don't claim to be comprehensive testing tools. 
 
-If your employer has such a product available, then you're in good shape for testing your CICS applications. However, many large companies prioritize spending for emerging technologies and market-differentiating customer-facing technologies above spending to enhance their core legacy systems, even when those systems are critical to business success. In those environments, you're on your own. 
+The first three products mentioned also support unit testing. The problems with them are (a) they can't execute individual Cobol paragraphs in isolation, and (b) they weren't designed to make it easy to write test cases before writing production code. There are no issues using these products for testing "above" the unit level, as depicted in the pyramid diagram. 
+
+If your employer has such a product available, then you're in good shape for testing your CICS applications at the "component" level and above. However, many large companies prioritize spending for emerging technologies and market-differentiating customer-facing technologies above spending to enhance their core legacy systems, even when those systems are critical to business success. In those environments, you're on your own. 
 
 The good news is you don't need any additional tools to run CICS application programs in isolation. You _will_ probably need to invest some "sweat equity" in solving the problem. 
+
+Cobol check is intended to support mocking and stubbing CICS calls and DB2 calls in a way that enables you to run your "true" unit tests off-platform, with no running CICS environment. For "component" testing, you need to be in a live CICS environment regardless of the tools you're using. 
+
+
 
 
 
