@@ -6,6 +6,7 @@ Welcome to the cobol-check wiki!
   * [[Design Goals]]
   * [[History]] 
   * [[Similar Products]]
+  * [[Component and Integration Testing]]
 * [[User Guide]]
   * [[General User Guide]]
   * [[Unix and Linux User Guide]]
