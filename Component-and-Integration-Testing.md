@@ -108,8 +108,6 @@ In the test CICS region, the Test Driver is the CICS application program that ex
 
 The XEIIN global user exit receives control when a CICS program makes an EXEC CICS call. In this case, it will check whether the calling program is a CICS module and will not interfere with those calls. Then it will check whether the EXEC command is to be mocked. If so, it will supply the return values required by the test case and set the bypass bit to suppress execution of the command. This might include setting specified values in memory or raising a condition or forcing an abend.
 
-Keep in mind XEIIN is called for _every_ command-level call, including those issued by CICS modules. Your code should check for this and let CICS-initiated calls flow through unimpeded. Also remember the bypass bit is reset on each call to XEIIN, so you need not reset it yourself.
-
 This gives you a practical way to mock different EXEC CICS commands in each test case, allow a mixture of real and fake commands, and supply any return values, condition codes, and abend codes to the test program that each test case requires.
 
 If your CICS environment is on zOS then you must write the exit program in assembly language. If your CICS environment is on AIX then you must write it in C.
