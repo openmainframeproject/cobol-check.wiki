@@ -17,7 +17,7 @@ The project is intended to support legacy Cobol application maintenance on IBM z
 
 ## Automated integration testing is out of scope
 
-Possibly because the term _unit_ lacks a standard definition, people often ask how the tool can support testing or checking at a scope larger than that of fine-grained microtests. To be clear, that is out of scope for this tool. Please see the wiki entry on [Component and Integration Testing] for more information. 
+Possibly because the term _unit_ lacks a standard definition, people often ask how the tool can support testing or checking at a scope larger than that of fine-grained microtests. To be clear, that is out of scope for this tool. Please see the wiki entry on [[Component and Integration Testing]] for more information. 
 
 ## Design approach 
 
