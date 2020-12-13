@@ -7,6 +7,11 @@ This information is for developers who want to contribute to the project.
   * [[Tips and Suggestions]]
   * [[Contributing]]
   * [[Coding Standards]]
+  * [[Versioning]] 
+  * [[I/O Handling]]
+  * [[Exception Handling]]
+  * [[Logging]]
+
 * [[Unix and Linux Development Guide]]
 * [[Microsoft Windows Development Guide]]
 * [[Apple OS X Development Guide]]
