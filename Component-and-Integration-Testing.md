@@ -19,7 +19,7 @@ Consider the canonical test automation pyramid or triangle, with some typical ki
 
 ![test-automation-pyramid-604x513](https://user-images.githubusercontent.com/3238886/102021934-c22f1980-3d40-11eb-9fca-2d085b22649a.png)
 
-It's rare for a Cobol program _as a whole_ to be a single "unit" in the sense we mean when we talk about unit testing and test-driven development. For that to be true, the program would have to be designed as a subprogram that performed just a single, small operation; similar  in scope and purpose to a _function_ in other languages. 
+It's rare for a Cobol program _as a whole_ to be a single "unit" in the sense we mean when we talk about unit testing and test-driven development. For that to be true, the program would have to be designed as a subprogram that performs just a single, small operation; similar  in scope and purpose to a _function_ in other languages. 
 
 The conceptual equivalent of a unit for Cobol is a _paragraph_. If you are unable to run a single paragraph in isolation, then you are unable to write a "true" microtest or unit test.
 
