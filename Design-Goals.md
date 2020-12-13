@@ -39,7 +39,7 @@ We want the tool to be intuitive for Cobol programmers. Therefore, the syntax fo
 
 Within reason, try to maintain backward compatibility from the perspective of programmers who have been using the [proof of concept](https://github.com/neopragma/cobol-unit-test) project. 
 
-However, if it is necessary to deviate from the existing design to achieve practical goals, then do so with appropriate backward compatibility and documentation; the existing user base is small, and there is no need to compromise future users to retain behavior that is only used by a few people.
+However, if it is necessary to deviate from the existing design to achieve practical goals, then do so with appropriate documentation to help current users adapt their test suites. The existing user base is small, and there is no need to compromise future users to retain behavior that is only used by a few people.
 
 ## Issues 
 
