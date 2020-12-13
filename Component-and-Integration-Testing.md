@@ -29,6 +29,31 @@ The test automation pyramid adapted to mainframe systems looks something like th
 
 At the unit level, there's no built-in support for testing. That's what we're doing with cobol-check. 
 
+## Testing a batch job step
+
 Checking the behavior of a whole program is one step higher on the pyramid than unit testing. For that, we don't need any special tools. Everything we require is already available on the system. 
+
+Here is a simplified flowchart of the steps required for a very basic test job for a single job step:
+
+![component-test-batch](https://user-images.githubusercontent.com/3238886/102022226-a462b400-3d42-11eb-9bd2-1a90a986bc25.png)
+
+Although the scope of the test case is larger than a unit test and the tools we use are different, the general structure is the same: _Arrange-Act-Assert_. 
+
+The _Arrange_ step is the box labeled "Test Setup". In this example, setting up the preconditions for the test case involves creating an input file for the program and another file containing the output we _expect_ the program to produce, based on the input data we provide. 
+
+We want these files to be created dynamically because they are subject to frequent change as we develop the program and continue to enhance and fix it through its production lifetime. 
+
+In real life what we often do is organize our test data files in a PDS, and have the appropriate DD statements in the test jobstreams refer to the files relevant to each test case. 
+
+These are all QSAM files. Many applications read and write VSAM files and/or databases. The setup step or steps in our test jobs need to do whatever is necessary to prepare the input data and expected output for the step we're testing. 
+
+Thus, the _Arrange_ step in the test case may comprise multiple job steps, often including utilities such as IEFBR14, IEBCOPY, and IDCAMS. 
+
+The JCL for the _Act_ step in a test job is the same as the JCL for the step under test in the production job. The only difference is the program under test accesses fake resources instead of real ones. 
+
+The _Assert_ step can consist of one or more job steps that perform whatever comparisons you need to perform between the expected and actual outputs from the program under test. For many common batch jobs, a utility like SuperC or SuperCE is sufficient. Those utilities are similar to a _diff_ command on Unix or Linus. They ship as part of ISPF, but they can be used in batch mode without reference to ISPF. 
+
+For more-complicated situations, you can write a verification program that performs database queries or multi-level VSAM file reads to compare the actual and expected outputs. The point is that you don't need any additional tools beyond what ships with your zOS system. 
+
 
 
