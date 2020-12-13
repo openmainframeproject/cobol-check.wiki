@@ -53,7 +53,13 @@ The JCL for the _Act_ step in a test job is the same as the JCL for the step und
 
 The _Assert_ step can consist of one or more job steps that perform whatever comparisons you need to perform between the expected and actual outputs from the program under test. For many common batch jobs, a utility like SuperC or SuperCE is sufficient. Those utilities are similar to a _diff_ command on Unix or Linus. They ship as part of ISPF, but they can be used in batch mode without reference to ISPF. 
 
-For more-complicated situations, you can write a verification program that performs database queries or multi-level VSAM file reads to compare the actual and expected outputs. The point is that you don't need any additional tools beyond what ships with your zOS system. 
+For more-complicated situations, you can write a verification program that performs database queries or multi-level VSAM file reads to compare the actual and expected outputs. 
+
+To plug your test jobs into the enterprise CI/CD pipeline, you can use the facilities provided for an on-platform pipeline or you can include a step at the end of each test job to NDM or FTP the test results to an off-platform server. In either case, it is a trivial effort. 
+
+The point is that you don't need any additional tools beyond what ships with your zOS system to support this level of test automation. The effort to create test data and to write a few trivial programs to setup test cases and check test results is minor, and may well be less trouble than learning to use a complicated "enterprise" testing product. 
+
+## Testing CICS programs 
 
 
 
