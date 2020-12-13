@@ -83,6 +83,14 @@ The good news is you don't need any additional tools to run CICS application pro
 
 Cobol check is intended to support mocking and stubbing CICS calls and DB2 calls in a way that enables you to run your "true" unit tests off-platform, with no running CICS environment. For "component" testing, you need to be in a live CICS environment regardless of the tools you're using. 
 
+Without access to a service virtualization tool, you will have to roll your own test harness for CICS applications. This is a bit more involved than the setup on the batch side, but still not a major project. 
+
+We have to make the assumption that development teams can spin up their own CICS regions for experimentation, learning, and development. If this is not permitted in your organization, there's a 90% chance the barriers are administrative rather than technical. Ask around and see if you can get at least limited permission to start a single-region CICS environment as a simple batch job, and keep your own CSD file for development and test purposes. As you will use the environment to run isolated component-level tests, it does not need access to other CICS environments or to any production data resources. You may need your own DB2 instance, and you will certainly need the ability to create and manage IDCAMS resources independently of the rest of the organiztion. 
+
+Given those prerequisites, you can put together a reasonable test harness. There are probably countless possible designs. Here is one design idea: 
+
+
+
 
 
 
