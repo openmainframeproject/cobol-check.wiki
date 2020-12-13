@@ -71,6 +71,12 @@ The old rule of thumb, _zero, one, many_, is helpful here. Your test data files 
 
 So, if your batch program consumes a sequential input file that may contain good or bad records, you need to know that the program functions as expected when a bad record comes before any good ones, when a bad record comes after all the good ones, and when a bad record comes in the midst of good ones. You need to know it handles an empty input file gracefully, as well as the cases when there are no good records at all, or no bad records at all. For that, you need perhaps a couple of dozen records, organized slightly differently across multiple test job steps. This is hardly burdensome to create and maintain using the plain vanilla facilities offered by zOS.
 
+If, for some reason, you _do_ need to compare large output files, consider generating an MD5 checksum for each file and comparing the hashes. It can be much faster than stepping through two files line-by-line. This may be adequate to check for physically identical results, but maybe not for logically identical results. Just think about your situation and what you really need. 
+
+Some people use SAS to generate checksums and convert the mainframe-produced text data to ASCII for comparison. If your output records or rows contain binary data, you may have to write custom code to do the conversion is a way that will work, or find another solution to the problem. 
+
+If you really need EBCDIC MD5, there's an unofficial solution on the CBTTape download here: https://www.cbttape.org/. Look for File 900.
+
 ## Testing CICS programs 
 
 Commercial products are available that can virtualize CICS, VSAM, DB2, and IMS resources. The main players in this space are IBM Developer for z/OS, Compuware's Topaz Workbench, and Micro Focus' Mainframe Express, as well as a number of service virtualization tools that don't claim to be comprehensive testing tools. 
