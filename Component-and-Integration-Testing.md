@@ -9,4 +9,16 @@ We are including this section to help people who need to automate checking of
 * whole programs or batch job steps, rather than individual Cobol paragraphs
 * CICS applications with finer granularity than commercial tools support, or with less overhead than commercial tools require, or lower cost than commercial tools incur. 
 
-TBD
+## Testing a batch job step 
+
+Due to the realities of mainframe languages and technology, the smallest unit of code that has been feasible to test in isolation is a whole executable. In fact, that is the reason for the cobol-check project. 
+
+We consider that level of testing to be _component testing_ rather than unit testing. Conceptually, in most cases a Cobol program (or a program in any other language) is a _component_ of a larger application. It may be just one part of a run unit, and the whole run unit may be just one step in a batch job or one piece of a CICS application. 
+
+Consider the canonical test automation pyramid or triangle, with some typical kinds of testing illustrated:
+
+
+
+
+It's rare for a Cobol program _as a whole_ to be a single "unit" in the sense meant when we talk about unit testing and test-driven development. For that to be true, the program would have to be designed as a subprogram that performed just a single, small operation; similar  in scope and purpose to a _function_ in other languages. The conceptual equivalent of a unit for Cobol is a _paragraph_. If you are unable to run a single paragraph in isolation, then you are unable to write a "true" microtest.  
+
