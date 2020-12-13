@@ -59,6 +59,18 @@ To plug your test jobs into the enterprise CI/CD pipeline, you can use the facil
 
 The point is that you don't need any additional tools beyond what ships with your zOS system to support this level of test automation. The effort to create test data and to write a few trivial programs to setup test cases and check test results is minor, and may well be less trouble than learning to use a complicated "enterprise" testing product. 
 
+## Test data 
+
+People who have not done much automated testing before often ask about test data. In some companies, there's a separate team whose job is to create test data by copying data from production and modifying it to remove PII (Personally Identifiable Information) and other sensitive values. The process of requesting the data, waiting for it, and modifying test jobs to use it is often the largest bottleneck in the delivery system. 
+
+In the end, using production or production-like data doesn't provide the level of confidence people assume it does. Running the same happy-path case a billion times doesn't really provide much useful information.
+
+There are problems that can occur only at scale and only in production. You can't reproduce the conditions for these problems in a small-scale test environment. Besides, they are not caused by the program you want to test, but rather by dynamic conditions in the operating environment. for the narrow purpose of component-level test jobs, we needn't worry about scale. We need to be concerned with functionality.
+
+The old rule of thumb, _zero, one, many_, is helpful here. Your test data files and database tables only need the data required to exercise the test cases you have designed. In general, if a program can handle zero, one, or many of "something" (for some definition of "something"), then it's probably more-or-less okay. Good enough, anyway, to proceed to the next stage of the CI/CD pipeline. Remember there will be other levels of automated checking as well as "true" testing by skilled humans. The universe doesn't depend solely on this single batch test job.
+
+So, if your batch program consumes a sequential input file that may contain good or bad records, you need to know that the program functions as expected when a bad record comes before any good ones, when a bad record comes after all the good ones, and when a bad record comes in the midst of good ones. You need to know it handles an empty input file gracefully, as well as the cases when there are no good records at all, or no bad records at all. For that, you need perhaps a couple of dozen records, organized slightly differently across multiple test job steps. This is hardly burdensome to create and maintain using the plain vanilla facilities offered by zOS.
+
 ## Testing CICS programs 
 
 
