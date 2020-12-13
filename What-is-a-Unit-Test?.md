@@ -17,8 +17,6 @@ Unit test code can invoke a single method or function alone, and check the resul
 Michael Feathers came up with a list of characteristics that indicate a test case is _not_ a unit test [A Set of Unit Testing Rules (Michael Feathers)](https://www.artima.com/weblogs/viewpost.jsp?thread=126923). He writes:
 ## Cobol-check design intent
 
-One of the main design goals of cobol-check is to enable mainframe Cobol programmers to test (check) individual paragraphs in Cobol programs in isolation, without having to execute the entire program. This is conceptually similar to checking a single Java method, although the implementation of Cobol paragraphs is different from the implementation of Java methods.
-
 A test is not a unit test if:
 
 * It talks to the database
