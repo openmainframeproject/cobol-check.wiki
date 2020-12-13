@@ -4,6 +4,10 @@
 * [[Tips and Suggestions]]
 * [[Contributing]]
 * [[Coding Standards]]
+* [[Versioning]] 
+* [[I/O Handling]]
+* [[Exception Handling]]
+* [[Logging]]
 
 ## Central design goal 
 
