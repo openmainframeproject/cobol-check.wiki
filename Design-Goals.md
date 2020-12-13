@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] -> [[General Development Guide]]
+[[Home]] -> [[General Information]]
 
 ## Project purpose
 
