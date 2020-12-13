@@ -104,7 +104,7 @@ Finally, the code for the _assert_ step contains two assertions:
                EXPECT WS-FRIENDLY-MESSAGE TO BE 'SORRY, COULDN''T FIND INPUT-FILE'
 ```
 
-These contains EXPECT clauses as you saw in the first example. In this case, our expectation is that code in paragraph 0100-OPEN-INPUT will set the indicated values in the two WORKING-STORAGE items, WS-INPUT-FILE-STATUS and WS-FRIENDLY-MESSAGE.
+These contain EXPECT clauses as you saw in the first example. In this case, our expectation is that code in paragraph 0100-OPEN-INPUT will set the indicated values in the two WORKING-STORAGE items, WS-INPUT-FILE-STATUS and WS-FRIENDLY-MESSAGE.
 
 Test cases can contain an arbitrary amount of code consisting of standard Cobol statements and cobol-check keywords.
 
