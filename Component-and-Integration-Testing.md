@@ -121,4 +121,6 @@ A Test Runner is a program that initiates the Test Driver from a non-CICS enviro
 
 To reiterate, this is not really "unit" testing in the sense we mean the term. It's "component" testing. Useful and important, yes, but not the purpose of cobol-check.
 
+The point is you don't have to buy enterprise-priced tools to test your CICS applications. You can build your own test harness in less time than the time you usually lose to manual testing in any given release cycle.
+
 
