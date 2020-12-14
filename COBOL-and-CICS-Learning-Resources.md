@@ -40,4 +40,12 @@
 * **Hands-on:** No
 * **Time Investment:** Up to you
 
+#### [IBM Knowledge Center: Introduction to CICS](https://www.ibm.com/support/knowledgecenter/zosbasics/com.ibm.zos.zmidtrmg/zmiddle_13.htm)
 
+* **Format:** Text - HTML. This is reference information, not a tutorial.
+* **Level:** Basic to advanced
+* **Interaction:** No
+* **Price:** Free
+* **Depth:** Basic to advanced
+* **Hands-on:** No
+* **Time Investment:** Up to you
