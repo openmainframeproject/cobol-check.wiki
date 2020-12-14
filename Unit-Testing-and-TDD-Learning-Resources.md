@@ -36,16 +36,6 @@ As far as we know, this is the only TDD course available using Cobol and cobol-c
 
 #### [GeePaw Hill: TDD and the Lump of Coding Fallacy](https://www.geepawhill.org/2018/04/14/tdd-the-lump-of-coding-fallacy/). 
 
-* **Format:** Video with text transcript.
-* **Level:** Audience is practicing software developers.
-* **Interaction:** None
-* **Price:** Free
-* **Depth:** Basic
-* **Hands-on:** No
-* **Time Investment:** 10 minute video 
-
-#### [GeePaw Hill: TDD and the Lump of Coding Fallacy](https://www.geepawhill.org/2018/04/14/tdd-the-lump-of-coding-fallacy/). 
-
 What developers really do all day and how TDD makes their lives better.
 
 * **Format:** Video with text transcript.
