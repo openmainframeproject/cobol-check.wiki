@@ -1,0 +1,3 @@
+[[Home]] -> [[Learning Resources]] 
+
+IBM describes z/OS 2.4 as supporting "agile development." What they mean is the system supports an integrated CI/CD toolchain that can be configured to support continuous delivery. It can also play nicely with other CI/CD pipelines that may be in the enterprise environment. So, what IBM calls "agile DevOps" is, essentially, a CI/CD toolchain. It's a good thing - a _very_ good thing - but it is only a small part of the range of practices that constitute "agile development." 
