@@ -43,7 +43,7 @@ By restructuring the code to comply more closely with software design principles
 
 Consider this snippet of Cobol code. Let's assume it comes from a batch program that prepares a sequential file containing invoice data for sales transactions. We're examining the parts of the code that compute the final invoice price. At the moment, our goal is to write test cases that verify the functionality for applying sales tax to the total sale amount. That's all. Just that bit of functionality.
 
-Here's what we find to start with:
+Here's what we find to start with (we're making some assumptions about items defined in the Data Division, not shown):
 
 ```
        . . .
