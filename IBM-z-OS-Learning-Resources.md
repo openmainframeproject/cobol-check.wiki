@@ -12,13 +12,23 @@
 * **Hands-on:** No
 * **Time Investment:** Hours
 
+#### [IBM z/OS V2R4 Documentation Home](https://www.ibm.com/support/knowledgecenter/SSLTBW_2.4.0/com.ibm.zos.v2r4/en/homepage.html)
+
+* **Format:** Text - HTML. This is reference documentation, not a tutorial.
+* **Level:** No previous knowledge of computer architecture or operating systems is assumed.
+* **Interaction:** None 
+* **Price:** Free 
+* **Depth:** Up to expert
+* **Hands-on:** No
+* **Time Investment:** Years
+
 #### [IBM z/OS Principles of Operation](http://publibfi.boulder.ibm.com/epubs/pdf/dz9zr011.pdf) 
 
 * **Format:** Text - PDF. This is reference documentation, not a tutorial.
 * **Level:** No previous knowledge of computer architecture or operating systems is assumed.
 * **Interaction:** None 
 * **Price:** Free 
-* **Depth:** Basic
+* **Depth:** Expert
 * **Hands-on:** No
 * **Time Investment:** Years
 
