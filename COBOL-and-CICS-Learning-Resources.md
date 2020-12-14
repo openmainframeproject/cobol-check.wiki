@@ -29,3 +29,15 @@
 * **Depth:** Varies
 * **Hands-on:** No
 * **Time Investment:** Up to you
+
+#### [IBM CICS Transaction Server Application Programming Guide](https://publibfi.dhe.ibm.com/epubs/pdf/dfhp3h00.pdf)
+
+* **Format:** Text - PDF. This is a user guide, not a tutorial.
+* **Level:** Basic to advanced
+* **Interaction:** No
+* **Price:** Free
+* **Depth:** Basic to advanced
+* **Hands-on:** No
+* **Time Investment:** Up to you
+
+
