@@ -342,6 +342,38 @@ The test code has to be changed to use the new paragraph names, as well. Refacto
 
 If you are coming from a background in object-oriented or functional languages, then this convention may be new to you. In procedural languages, it's customary to write high-level code at the top of the source file, and paragraphs/blocks/routines one level below that next, and paragraphs/blocks/routines one level below _that_ next, and so forth. In our example, 3600-FINALIZE-INVOICE would probably not be the top-level logic located at the top of the PROCEDURE DIVISION, but rather some subset of the program's logic.
 
+It might look roughly like this: 
+
+```
+       PROCEDURE DIVISION.
+           PERFORM 1000-INITIALIZATION 
+           PERFORM 2000-PROCESS-INVOICE-DATA 
+           PERFORM 4000-HOUSEKEEPING
+           GOBACK
+           .
+       1000-INITIALIZATION. 
+      * Open files, initialize Working-Storage, etc.
+       . . .
+       2000-PROCESS-INVOICE-DATA.
+           SET END-OF-INPUT TO FALSE
+           PERFORM WITH TEST BEFORE UNTIL END-OF-INPUT
+               2100-READ-AND-VALIDATE-INPUT
+               IF VALID-INPUT-RECORD
+                   PERFORM 3000-CREATE-INVOICE 
+               ELSE
+                   PERFORM 7000-LOG-INPUT-ERRORS
+               END-IF
+           END-PERFORM
+           .
+           . . .
+       3000-CREATE-INVOICE.
+           PERFORM 3100-FOO
+           PERFORM 3200-BAR
+           PERFORM 3600-FINALIZE-INVOICE
+           . . .
+       etc.
+~~~
+
 The paragraph name prefixes and the order in which we shuffled the paragraphs reflect this convention. The prefixes imply that in our hypothetical situation, paragraphs in the 3600 range pertain to invoice calculations, and paragraphs in the 800 range pertain to input-output operations. 
 
 A real-world program like this would have much more code and perform many more functions, so it is advisable to organize the source code in some rational way to facilitate reading and understanding. Programs of this general "shape" usually take in one or more sequential input files and write audit trail and error files as additional outputs besides the main output file. We're not showing all that in this example, as it would muddy the waters. The point is existing Cobol programs are likely to be much longer than the code you're accustomed to working with in other languages. To help us deal with that, we try to organize the procedural logic in a top-down way and to assign names that are easy to locate with a "find" command in any text editor.
