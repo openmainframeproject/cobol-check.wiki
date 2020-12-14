@@ -22,7 +22,7 @@ Countless resources are available to help you get started with Cobol programming
 * **Hands-on:** No
 * **Time Investment:** 1 hour per week
 
-### [IBM Developer: COBOL](https://developer.ibm.com/languages/cobol/)
+#### [IBM Developer: COBOL](https://developer.ibm.com/languages/cobol/)
 
 * **Format:** Various - articles, blogs, forums 
 * **Level:** Varies 
