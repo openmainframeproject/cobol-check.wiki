@@ -1,6 +1,6 @@
 [[Home]] -> [[Learning Resources]] 
 
-#### [title](). 
+#### [Learning Cobol Programming with VSCode](https://learn.ibm.com/course/view.php?id=7552). 
 
 * **Format:** 
 * **Level:** 
