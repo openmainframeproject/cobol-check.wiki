@@ -1,6 +1,6 @@
 [[Home]] -> [[Development Guide]] -> [[General Development Guide]] 
 
-Copybook expansion is a task for compilers. The [proof of concept](https://github.com/neopragma/cobol-unit-test) inserts COPY statements for the test suite and the ZUTZCPC Working-Storage and Procedure Division copybooks. Experience with the proof of concept project suggests there are two practical reasons to enable copybook expansion in cobol-check.
+Copybook expansion is a task for compilers. The [proof of concept](https://github.com/neopragma/cobol-unit-test) performs no copybook expansion. Experience with the proof of concept project suggests there are two practical reasons to enable copybook expansion in cobol-check.
 
 ## Mock support 
 
@@ -17,4 +17,19 @@ This functionality does not exist in compilers for other platforms. As cobol-che
 ## Optional copybook expansion 
 
 In many cases, the code under test will not use nested COPY REPLACING statements or contain COPY code that affects cobol-check mocks. Therefore, we don't want to expand copybooks all the time. 
+
+When copybook expansion is needed, users can specify the following configuration settings:
+
+```
+copybook.expansion = true 
+copybook.library = full-path-to-the-application's-copybooks
+``` 
+
+By default, cobol-check will assume:
+
+```
+copybook.expansion = false 
+copybook.library = (not used)
+```
+
 
