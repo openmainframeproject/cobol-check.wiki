@@ -1,6 +1,6 @@
 [[Home]] -> [[Learning Resources]] 
 
-#### [This site: About Unit Testing]() 
+#### [This site: About Unit Testing](https://github.com/neopragma/cobol-check/wiki/About-Unit-Testing) 
 
 Notes and sample code pertaining to unit testing and TDD.
 
@@ -11,8 +11,6 @@ Notes and sample code pertaining to unit testing and TDD.
 * **Depth:** Basic
 * **Hands-on:** No
 * **Time Investment:** Up to you
-
-
 
 #### [NeoPragma: Getting Started with TDD](https://neopragma.com/training/courses/). 
 
@@ -48,6 +46,8 @@ As far as we know, this is the only TDD course available using Cobol and cobol-c
 
 #### [GeePaw Hill: TDD and the Lump of Coding Fallacy](https://www.geepawhill.org/2018/04/14/tdd-the-lump-of-coding-fallacy/). 
 
+What developers really do all day and how TDD makes their lives better.
+
 * **Format:** Video with text transcript.
 * **Level:** Audience is practicing software developers.
 * **Interaction:** None
@@ -58,6 +58,8 @@ As far as we know, this is the only TDD course available using Cobol and cobol-c
 
 #### [GeePaw Hill: TDD Pro Tip: "No, smaller."](https://www.geepawhill.org/2018/09/14/tdd-pro-tip-no-smaller/). 
 
+Your unit tests are probably too large.
+
 * **Format:** Text with code samples.
 * **Level:** Audience is practicing software developers.
 * **Interaction:** None
@@ -65,5 +67,17 @@ As far as we know, this is the only TDD course available using Cobol and cobol-c
 * **Depth:** Basic
 * **Hands-on:** No
 * **Time Investment:** 6 minute read 
+
+#### [Dave Nicolette: Let the Tests Drive](https://www.youtube.com/watch?v=Bf89rd0o5-0) 
+
+Walkthrough of a simple programming exercise using TDD with comments on the benefits from the developer's perspective.
+
+* **Format:** Video with coding demo.
+* **Level:** Audience is practicing software developers.
+* **Interaction:** None
+* **Price:** Free
+* **Depth:** Basic
+* **Hands-on:** No
+* **Time Investment:** 14 minute video
 
 
