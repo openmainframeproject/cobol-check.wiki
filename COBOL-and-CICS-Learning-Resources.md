@@ -11,3 +11,13 @@ Countless resources are available to help you get started with Cobol programming
 * **Depth:** Basic
 * **Hands-on:** Yes
 * **Time Investment:** Estimated 16 hours
+
+#### [IBM Developer: COBOL Fridays webcast series](https://developer.ibm.com/technologies/cobol/series/cobol-fridays-webinar-videos/) 
+
+* **Format:** Webcast 
+* **Level:** Varies 
+* **Interaction:** None
+* **Price:** Free
+* **Depth:** Varies
+* **Hands-on:** No
+* **Time Investment:** 1 hour per week
