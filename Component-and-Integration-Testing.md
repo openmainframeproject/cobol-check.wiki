@@ -65,7 +65,7 @@ People who have not done much automated testing before often ask about test data
 
 In the end, using production or production-like data doesn't provide the level of confidence people assume it does. Running the same happy-path case a billion times doesn't really provide much useful information.
 
-There are problems that can occur only at scale and only in production. You can't reproduce the conditions for these problems in a small-scale test environment. Besides, they are not caused by the program you want to test, but rather by dynamic conditions in the operating environment. for the narrow purpose of component-level test jobs, we needn't worry about scale. We need to be concerned with functionality.
+There are problems that can occur only at scale and only in production. You can't reproduce the conditions for these problems in a small-scale test environment. Besides, they are not caused by the program you want to test, but rather by dynamic conditions in the operating environment. For the narrow purpose of component-level test jobs, we needn't worry about scale. We need to be concerned with functionality.
 
 The old rule of thumb, _zero, one, many_, is helpful here. Your test data files and database tables only need the data required to exercise the test cases you have designed. In general, if a program can handle zero, one, or many of "something" (for some definition of "something"), then it's probably more-or-less okay. Good enough, anyway, to proceed to the next stage of the CI/CD pipeline. Remember there will be other levels of automated checking as well as "true" testing by skilled humans. The universe doesn't depend solely on this single batch test job.
 
@@ -79,11 +79,16 @@ Some people use SAS or AMASPZAP to generate checksums, but there are limits on t
 
 Commercial products are available that can virtualize CICS, VSAM, DB2, and IMS resources. The main players in this space are IBM Developer for z/OS, Compuware's Topaz Workbench, and Micro Focus' Mainframe Express, as well as a number of service virtualization tools that don't claim to be comprehensive testing tools. 
 
-The first three products mentioned also support unit testing. The problems with them are (a) they can't execute individual Cobol paragraphs in isolation, and (b) they weren't designed to make it easy to write test cases before writing production code. There are no issues using these products for testing "above" the unit level, as depicted in the pyramid diagram. 
+The first three products mentioned also support unit testing. The problems with them are:
+
+* They can't execute individual Cobol paragraphs in isolation, and
+* They weren't designed to make it easy to write test cases before writing production code (indeed, conversations with a few people involved with those products suggest they don't even "get" that TDD implies test-first, which maybe it didn't years and years ago, but that was then and this is now). 
+
+There are no issues using these products for testing "above" the unit level, as depicted in the pyramid diagram. 
 
 If your employer has such a product available, then you're in good shape for testing your CICS applications at the "component" level and above. However, many large companies prioritize spending for emerging technologies and market-differentiating customer-facing technologies above spending to enhance their core legacy systems, even when those systems are critical to business success. In those environments, you're on your own. 
 
-The good news is you don't need any additional tools to run CICS application programs in isolation. You _will_ probably need to invest some "sweat equity" in solving the problem. 
+The good news is you don't need any additional tools to run CICS application programs in isolation. You _will_ probably need to invest some "sweat equity" in solving the problem. Further good news, then, is the fact this sort of work is fun.
 
 Cobol check is intended to support mocking and stubbing CICS calls and DB2 calls in a way that enables you to run your "true" unit tests off-platform, with no running CICS environment. For "component" testing, you need to be in a live CICS environment regardless of the tools you're using. 
 
@@ -91,7 +96,7 @@ Without access to a service virtualization tool, you will have to roll your own 
 
 We have to make the assumption that development teams can spin up their own CICS regions for experimentation, learning, and development. If this is not permitted in your organization, there's a 90% chance the barriers are administrative rather than technical. Ask around and see if you can get at least limited permission to start a single-region CICS environment as a simple batch job, and keep your own CSD file for development and test purposes. 
 
-As you will use the environment to run isolated component-level tests, it does not need access to other CICS environments or to any production data resources. You may need your own DB2 instance, and you will certainly need the ability to create and manage IDCAMS resources independently of the rest of the organiztion. If they can give you a dedicated mid-level qualifier and let you run free with it, you can experiment to discover practical testing solutions without having to stop and ask permission over and over again.
+As you will use the environment to run isolated component-level tests, it does not need access to other CICS environments or to any production data resources. You may need your own DB2 instance, and you will certainly need the ability to create and manage IDCAMS resources independently of the rest of the organization. If they can give you a dedicated mid-level qualifier and let you run free with it, you can experiment to discover practical testing solutions without having to stop and ask permission over and over again.
 
 Generally, the test harness needs the following capabilities:
 
