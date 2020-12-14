@@ -12,6 +12,15 @@
 * **Hands-on:** No
 * **Time Investment:** Hours
 
+#### [IBM z/OS Principles of Operation](http://publibfi.boulder.ibm.com/epubs/pdf/dz9zr011.pdf) 
+
+* **Format:** Text - PDF. This is reference documentation, not a tutorial.
+* **Level:** No previous knowledge of computer architecture or operating systems is assumed.
+* **Interaction:** None 
+* **Price:** Free 
+* **Depth:** Basic
+* **Hands-on:** No
+* **Time Investment:** Years
 
 
 
