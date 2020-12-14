@@ -96,7 +96,7 @@ Without access to a service virtualization tool, you will have to roll your own 
 
 We have to make the assumption that development teams can spin up their own CICS regions for experimentation, learning, and development. If this is not permitted in your organization, there's a 90% chance the barriers are administrative rather than technical. Ask around and see if you can get at least limited permission to start a single-region CICS environment as a simple batch job, and keep your own CSD file for development and test purposes. 
 
-As you will use the environment to run isolated component-level tests, it does not need access to other CICS environments or to any production data resources. You may need your own DB2 instance, and you will certainly need the ability to create and manage IDCAMS resources independently of the rest of the organization. If they can give you a dedicated mid-level qualifier and let you run free with it, you can experiment to discover practical testing solutions without having to stop and ask permission over and over again.
+As you will use the environment to run isolated component-level tests, it does not need access to other CICS environments or to any production data resources. You may need your own DB2 instance, and you will certainly need the ability to create and manage IDCAMS resources independently of the rest of the organization. If they can give you a dedicated mid-level qualifier and some DASD, you can experiment to discover practical testing solutions without having to stop and ask permission over and over again.
 
 Generally, the test harness needs the following:
 
