@@ -1,5 +1,19 @@
 [[Home]] -> [[Learning Resources]] 
 
+#### [This site: About Unit Testing]() 
+
+Notes and sample code pertaining to unit testing and TDD.
+
+* **Format:** Text.
+* **Level:** Practical experience with a programming language is assumed.
+* **Interaction:** None
+* **Price:** Free
+* **Depth:** Basic
+* **Hands-on:** No
+* **Time Investment:** Up to you
+
+
+
 #### [NeoPragma: Getting Started with TDD](https://neopragma.com/training/courses/). 
 
 As far as we know, this is the only TDD course available using Cobol and cobol-check or its [proof of concept](https://github.com/neopragma/cobol-unit-test) predecessor.
