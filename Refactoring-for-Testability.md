@@ -136,6 +136,15 @@ Assuming functionality of cobol-check that hasn't been implemented as of this wr
        and more like this
 ```
 
+At first glance, this doesn't look too bad. Cobol-check can (or will be able to) support our needs. We can mock the SQL call and the write to the output file, and we can supply test values for all the relevant Working-Storage items. 
+
+But there are issues. 
+
+A rule of thumb for unit test case design is that any single case should be concerned only with the elements pertinent to that case. Here, we are setting values for calculating the taxable and non-taxable subtotals on the invoice. That is out of scope for a test of the logic that applies sales tax to the final sale amount. All we really need are the taxable and non-taxable subtotals; it would be better to supply them as inputs to the test case rather than having the code under test calculate them. Doing it this way creates a dependency between the test logic and the production logic. As a result, the test case is slightly less reliable that it could be.
+
+Why do we have to include things that are out of scope for our intended test case? Because the production code doesn't follow certain software design guidelines. 
+
+The most obvious is that the paragraph CALCULATE-FINAL-INVOICE-AMOUNT handles multiple _concerns_; that is, it violates the principle of _separation of concerns_. That single paragraph performs input-output operations as well as invoice calculations. That is the reason we have to mock the SQL call separately in each test case; a requirement that makes the test code harder to read. There may be a small performance hit as well, but that is probably negligigle, and less important than readability anyway.
 
 
 
