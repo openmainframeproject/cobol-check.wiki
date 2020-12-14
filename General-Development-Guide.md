@@ -1,9 +1,10 @@
 [[Home]] -> [[Development Guide]]
 
 * [[Design Goals]]
-* [[Tips and Suggestions]]
 * [[Contributing]]
+* [[Tips and Suggestions]]
 * [[Coding Standards]]
+* [[Copybook Expansion]]
 * [[Versioning]] 
 * [[I/O Handling]]
 * [[Exception Handling]]
