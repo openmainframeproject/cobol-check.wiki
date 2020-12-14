@@ -4,11 +4,12 @@
 
 #### [Learn.IBM.com: Introduction to IBM z/OS](https://www.youracclaim.com/org/ibm/badge/introduction-to-ibm-z-os). 
 
-* Format: Video, several segments, talking-head style.
-* Level: No previous knowledge of computer architecture or operating systems is assumed.
-* Interaction: None 
-* Price: Free 
-* Depth: Overview 
+* **Format:** Video, several segments, talking-head style.
+* **Level:** No previous knowledge of computer architecture or operating systems is assumed.
+* **Interaction:** None 
+* **Price:** Free 
+* **Depth:** Overview 
+* **Time Investment:** Hours
 
 
 
