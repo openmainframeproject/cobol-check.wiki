@@ -8,7 +8,7 @@ The primary audience for cobol-check are developers who fall into one of the fol
 * experienced in mainframe programming, but new to Cobol.
 * experienced in mainframe programming in Cobol, but new to practices such as fine-grained unit testing and test-driven development.
 
-Here we suggest a few self-guided learning resources for Cobol and for IBM z/OS. We have tried to find resources that provide useful, up-to-date information in a clear way and with a practical focus, with a preference for those that do not treat the learner as a complete beginner at software development. 
+Here we suggest a few self-guided learning resources for Cobol, IBM z/OS. and unit testing. We have tried to find resources that provide useful, up-to-date information in a clear way and with a practical focus, with a preference for those that do not treat the learner as a complete beginner at software development. 
 
 We indicate whether a learning resource is self-guided or instructor-led, video or text, hands-on or theoretical, offered at a price or free of charge, and whether it treats the learner as a complete beginner or as a professional who is new to the subject. 
 
