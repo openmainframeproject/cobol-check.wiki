@@ -19,3 +19,35 @@
 * **Depth:** Basic
 * **Hands-on:** Yes, via independent exercises and online forum
 * **Time Investment:** 20 hours of video, plus individual practice time 
+
+#### [GeePaw Hill: TDD and the Lump of Coding Fallacy](https://www.geepawhill.org/2018/04/14/tdd-the-lump-of-coding-fallacy/). 
+
+* **Format:** Video with text transcript.
+* **Level:** Audience is practicing software developers.
+* **Interaction:** None
+* **Price:** Free
+* **Depth:** Basic
+* **Hands-on:** No
+* **Time Investment:** 10 minute video 
+
+#### [GeePaw Hill: TDD and the Lump of Coding Fallacy](https://www.geepawhill.org/2018/04/14/tdd-the-lump-of-coding-fallacy/). 
+
+* **Format:** Video with text transcript.
+* **Level:** Audience is practicing software developers.
+* **Interaction:** None
+* **Price:** Free
+* **Depth:** Basic
+* **Hands-on:** No
+* **Time Investment:** 10 minute video 
+
+#### [GeePaw Hill: TDD Pro Tip: "No, smaller."](https://www.geepawhill.org/2018/09/14/tdd-pro-tip-no-smaller/). 
+
+* **Format:** Text with code samples.
+* **Level:** Audience is practicing software developers.
+* **Interaction:** None
+* **Price:** Free
+* **Depth:** Basic
+* **Hands-on:** No
+* **Time Investment:** 6 minute read 
+
+
