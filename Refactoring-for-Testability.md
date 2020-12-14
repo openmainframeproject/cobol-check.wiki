@@ -154,7 +154,7 @@ Other tools in this space may add refactoring support, or may have already done 
 
 ## Extract Paragraph refactoring 
 
-Whether done manually or with the help of a development tool, we want to separate the four actions of the original paragraph into four separate paragraphs, like this: 
+Whether done manually or with the help of a development tool, we want to separate the four actions of the original paragraph into four paragraphs, each of which performs just one task. The result could look something like this:
 
 ```
        PROCEDURE DIVISION.
@@ -186,7 +186,6 @@ Whether done manually or with the help of a development tool, we want to separat
                GIVING W-TOTAL-SALE-AMOUNT
            END-ADD    
 
-
        LOOKUP-SALES-TAX-RATE.
            EXEC SQL
                SELECT SALES-TAX-RATE
@@ -213,7 +212,6 @@ Whether done manually or with the help of a development tool, we want to separat
                TO W-TOTAL-INVOICE-AMOUNT
            END-ADD    
 
-
        WRITE-INVOICE-RECORD.
            WRITE INVOICE-FILE
                FROM W-INVOICE-RECORD
@@ -221,7 +219,32 @@ Whether done manually or with the help of a development tool, we want to separat
            .           
 ```
 
+With these changes in place, the test suite can be simplified: 
 
+```
+       TESTSUITE "Check final invoice calculation for various tax rates"
+
+       BEFORE-ALL
+           MOVE 18.5 TO W-TAXABLE-AMOUNT
+           MOVE 9.5 TO W-NONTAXABLE-AMOUNT
+       END-BEFORE-ALL
+
+       TESTCASE "Sales tax for Dothan, AL (Houston County)"
+           MOVE 0.09 TO W-SALES-TAX-RATE
+           CALCULATE-TOTAL-INVOICE-AMOUNT 
+           EXPECT W-TOTAL-INVOICE-AMOUNT TO BE NUMERIC 29.67
+
+       TESTCASE "Sales tax for Ogden, UT (Weber County)"    
+           MOVE 0.0725 TO W-SALES-TAX-RATE
+           CALCULATE-FINAL-INVOICE-AMOUNT 
+           EXPECT W-TOTAL-INVOICE-AMOUNT TO BE NUMERIC 29.34
+```
+
+You'll notice the most significant simplification is the elimination of the mocks. It's useful to have support for mocks in a testing tool, especially when we are working with existing applications. However, when we find our test cases depend heavily on mocks, it can be an indication that design improvement is possible. In this example, by separating the four concerns that were handled by the original paragraph under test, we find it's no longer necessary to depend on mocks. 
+
+Another improvement is that we have narrowed the range of Cobol code that is executed in these test cases. In case of a test failure, we will have to examine less source code to understand why the failure occurred. 
+
+Finally, our test cases are more reliable. Should the structure or element names in the REFERENCE.TAXTABLE table change, or the structure or element names in whatever copybook we're pulling in to map the data we get from the SELECT statement, our test cases for sales tax calculation will not be affected. Other tests, equally well-focused on the tax rate lookup functionality, would fail instead, pointing us directly to the problem with less effort and time on our part.
 
 
 
