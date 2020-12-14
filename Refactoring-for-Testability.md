@@ -244,7 +244,105 @@ You'll notice the most significant simplification is the elimination of the mock
 
 Another improvement is that we have narrowed the range of Cobol code that is executed in these test cases. In case of a test failure, we will have to examine less source code to understand why the failure occurred. 
 
-Finally, our test cases are more reliable. Should the structure or element names in the REFERENCE.TAXTABLE table change, or the structure or element names in whatever copybook we're pulling in to map the data we get from the SELECT statement, our test cases for sales tax calculation will not be affected. Other tests, equally well-focused on the tax rate lookup functionality, would fail instead, pointing us directly to the problem with less effort and time on our part.
+It's a rule of thumb to avoid copying and pasting code, but in real life people do copy and paste test cases. The revised test cases are much simpler than the original ones, and therefore less susceptible to copy/paste mistakes. Any such mistakes will be easier to spot, too. 
+
+Finally, the new test cases are more reliable than the original ones. Should the structure or element names in the REFERENCE.TAXTABLE table change, or the structure or element names in whatever copybook we're pulling in to map the data we get from the SELECT statement, our test cases for sales tax calculation will not be affected. Other tests, equally well-focused on the tax rate lookup functionality, would fail instead, pointing us directly to the problem with less effort and time on our part.
+
+## Rename refactoring 
+
+Many legacy Cobol application programs are quite long. Cobol is a verbose language to begin with, and over the years many application programs were designed monolithically; especially batch programs like the one in our example. 
+
+To help themselves locate paragraphs in a long Procedure Division, programmers have adopted naming conventions that include some sort of prefix on the paragraph names. The paragraphs are organized within the source file in the alphabetical or numerical order of the prefixes. This is not something the compiler cares about; it is a convention to make it easier for humans to work with large programs. 
+
+We can perform a _Rename_ refactoring - with or without tool support - to put prefixes on the paragraph names in this program. The result could look something like this, after we organize the paragraphs sequentially: 
+
+```
+       PROCEDURE DIVISION.
+       , , ,
+       3600-FINALIZE-INVOICE.
+           PERFORM 3610-CALCULATE-PRE-TAX-INVOICE-AMOUNT.
+           PERFORM 8100-LOOKUP-SALES-TAX-RATE
+           PERFORM 3630-CALCULATE-TOTAL-INVOICE-AMOUNT
+           PERFORM 8400-WRITE-INVOICE-RECORD
+
+       3610-CALCULATE-PRE-TAX-INVOICE-AMOUNT.    
+           MOVE ZERO TO W-TOTAL-SALE-AMOUNT
+           MOVE ZERO TO W-TAXABLE-AMOUNT
+           MOVE ZERO TO W-NONTAXABLE-AMOUNT
+           PERFORM 
+                   VARYING LINE-ITEM-INDEX FROM 1 BY 1
+                   UNTIL LINE-ITEM-INDEX > W-LINE-ITEM-COUNT
+               IF LINE-ITEM-IS-TAXABLE(LINE-ITEM-INDEX)
+                   ADD LINE-ITEM-EXTENDED-PRICE(LINE-ITEM-INDEX)
+                       TO W-TAXABLE-AMOUNT
+                   END-ADD
+               ELSE
+                   ADD LINE-ITEM-EXTENDED-PRICE (LINE-ITEM-INDEX)
+                       TO W-NONTAXABLE-AMOUNT  
+                   END-ADD
+               END-IF
+           END-PERFORM                
+           ADD W-TAXABLE-AMOUNT W-NONTAXABLE-AMOUNT
+               GIVING W-TOTAL-SALE-AMOUNT
+           END-ADD    
+
+       3630-CALCULATE-TOTAL-INVOICE-AMOUNT
+           ADD 1 TO W-SALES-TAX-RATE
+               GIVING W-SALES-TAX-MULTIPLIER 
+           END-ADD    
+           MULTIPLY W-TAXABLE-AMOUNT
+               BY W-SALES-TAX-MULTIPLIER
+               ROUNDED
+               GIVING W-TOTAL-INVOICE-AMOUNT  
+           END-MULTIPLY    
+           ADD W-NONTAXABLE-AMOUNT
+               TO W-TOTAL-INVOICE-AMOUNT
+           END-ADD    
+
+       8100-LOOKUP-SALES-TAX-RATE.
+           EXEC SQL
+               SELECT SALES-TAX-RATE
+                   INTO :SALES-TAX-RATE
+                   FROM REFERENCE.TAXRATES
+                   WHERE JURISDICTION = W-TAX-AUTHORITY
+           END-EXEC
+           IF SQL-CODE = NOT-FOUND
+               MOVE 0 TO W-SALES-TAX-RATE
+           ELSE
+               MOVE SALES-TAX-RATE TO W-SALES-TAX-RATE 
+           END-IF
+
+       8400-WRITE-INVOICE-RECORD.
+           WRITE INVOICE-FILE
+               FROM W-INVOICE-RECORD
+           END-WRITE
+           .    
+```
+
+The test code has to be changed to use the new paragraph names, as well. Refactoring support in editors and IDEs will not do this for us, as cobol-check test cases are not really Cobol; they are Cobol-ish. 
+
+```
+       TESTSUITE "Check final invoice calculation for various tax rates"
+
+       BEFORE-ALL
+           MOVE 18.5 TO W-TAXABLE-AMOUNT
+           MOVE 9.5 TO W-NONTAXABLE-AMOUNT
+       END-BEFORE-ALL
+
+       TESTCASE "Sales tax for Dothan, AL (Houston County)"
+           MOVE 0.09 TO W-SALES-TAX-RATE
+           3630-CALCULATE-TOTAL-INVOICE-AMOUNT 
+           EXPECT W-TOTAL-INVOICE-AMOUNT TO BE NUMERIC 29.67
+
+       TESTCASE "Sales tax for Ogden, UT (Weber County)"    
+           MOVE 0.0725 TO W-SALES-TAX-RATE
+           3630-CALCULATE-FINAL-INVOICE-AMOUNT 
+           EXPECT W-TOTAL-INVOICE-AMOUNT TO BE NUMERIC 29.34
+```
+
+If you are coming from a background in object-oriented or functional languages, then this convention may be new to you. In procedural languages, it's customary to write high-level code at the top of the source file, and paragraphs/blocks/routines one level below that next, and paragraphs/blocks/routines one level below _that_ next, and so forth. In our example, 3600-FINALIZE-INVOICE would probably not be the top-level logic located at the top of the PROCEDURE DIVISION, but rather some subset of the program's logic.
+
+The paragraph name prefixes and the order in which we shuffled the paragraphs reflect this convention. The prefixes imply that in our hypothetical situation, paragraphs in the 3600 range pertain to invoice calculations, and paragraphs in the 800 range pertain to input-output operations. A real-world program like this would have much more code and perform many more functions, so it is advisable to organize the source code in some rational way to facilitate reading and understanding.
 
 
 
