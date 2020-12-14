@@ -79,7 +79,7 @@ Some people use SAS or AMASPZAP to generate checksums, but there are limits on t
 
 Commercial products are available that can virtualize CICS, VSAM, DB2, and IMS resources. The main players in this space are IBM Developer for z/OS, Compuware's Topaz Workbench, and Micro Focus' Mainframe Express, as well as a number of service virtualization tools that don't claim to be comprehensive testing tools. 
 
-The first three products mentioned also support unit testing. The problems with them are:
+The first three products mentioned also support unit testing. The problems with them stem from a different concept of the meaning of "unit". They issues are:
 
 * They can't execute individual Cobol paragraphs in isolation, and
 * They weren't designed to make it easy to write test cases before writing production code (indeed, conversations with a few people involved with those products suggest they don't even "get" that TDD implies test-first, which maybe it didn't years and years ago, but that was then and this is now). 
