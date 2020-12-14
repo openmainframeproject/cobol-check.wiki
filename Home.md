@@ -25,5 +25,5 @@ Welcome to the cobol-check wiki!
 
 * [[Learning Resources]]
   * [[IBM z/OS Learning Resources]]
-  * [[COBOL Learning Resources]]
-  * [[Unit Testing Learning Resources]]
+  * [[COBOL and CICS Learning Resources]]
+  * [[Unit Testing and TDD Learning Resources]]
