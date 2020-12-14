@@ -148,7 +148,78 @@ The most obvious is that the paragraph CALCULATE-FINAL-INVOICE-AMOUNT handles mu
 
 So, we need to tease the logic apart. We can do it by hand if we must. There are many different development tools one might use to work with Cobol code, and we can't speak for them all. We can note that the IBM editors _Cobol Editor_ and _zSystem LPEX Editor_ support several basic refactoring operations for Cobol source, including _Extract Paragraph_ and _Rename_, which are relevant to our example. 
 
-Reference: [IBM: Refactoring source codes](https://www.ibm.com/support/knowledgecenter/en/SSQ2R2_14.1.0/com.ibm.etools.rdz.language.editors.doc/topics/czdcobolrefactor.html) 
+Reference: [IBM: Refactoring source codes](https://www.ibm.com/support/knowledgecenter/en/SSQ2R2_14.1.0/com.ibm.etools.rdz.language.editors.doc/topics/czdcobolrefactor.html).
+
+Other tools in this space may add refactoring support, or may have already done so by the time you read this. 
+
+## Extract Paragraph refactoring 
+
+Whether done manually or with the help of a development tool, we want to separate the four actions of the original paragraph into four separate paragraphs, like this: 
+
+```
+       PROCEDURE DIVISION.
+       . . .
+       FINALIZE-INVOICE.
+           PERFORM CALCULATE-PRE-TAX-INVOICE-AMOUNT.
+           PERFORM LOOKUP-SALES-TAX-RATE
+           PERFORM CALCULATE-TOTAL-INVOICE-AMOUNT
+           PERFORM WRITE-INVOICE-RECORD
+
+       CALCULATE-PRE-TAX-INVOICE-AMOUNT.    
+           MOVE ZERO TO W-TOTAL-SALE-AMOUNT
+           MOVE ZERO TO W-TAXABLE-AMOUNT
+           MOVE ZERO TO W-NONTAXABLE-AMOUNT
+           PERFORM 
+                   VARYING LINE-ITEM-INDEX FROM 1 BY 1
+                   UNTIL LINE-ITEM-INDEX > W-LINE-ITEM-COUNT
+               IF LINE-ITEM-IS-TAXABLE(LINE-ITEM-INDEX)
+                   ADD LINE-ITEM-EXTENDED-PRICE(LINE-ITEM-INDEX)
+                       TO W-TAXABLE-AMOUNT
+                   END-ADD
+               ELSE
+                   ADD LINE-ITEM-EXTENDED-PRICE (LINE-ITEM-INDEX)
+                       TO W-NONTAXABLE-AMOUNT  
+                   END-ADD
+               END-IF
+           END-PERFORM                
+           ADD W-TAXABLE-AMOUNT W-NONTAXABLE-AMOUNT
+               GIVING W-TOTAL-SALE-AMOUNT
+           END-ADD    
+
+
+       LOOKUP-SALES-TAX-RATE.
+           EXEC SQL
+               SELECT SALES-TAX-RATE
+                   INTO :SALES-TAX-RATE
+                   FROM REFERENCE.TAXRATES
+                   WHERE JURISDICTION = W-TAX-AUTHORITY
+           END-EXEC
+           IF SQL-CODE = NOT-FOUND
+               MOVE 0 TO W-SALES-TAX-RATE
+           ELSE
+               MOVE SALES-TAX-RATE TO W-SALES-TAX-RATE 
+           END-IF
+
+       CALCULATE-TOTAL-INVOICE-AMOUNT
+           ADD 1 TO W-SALES-TAX-RATE
+               GIVING W-SALES-TAX-MULTIPLIER 
+           END-ADD    
+           MULTIPLY W-TAXABLE-AMOUNT
+               BY W-SALES-TAX-MULTIPLIER
+               ROUNDED
+               GIVING W-TOTAL-INVOICE-AMOUNT  
+           END-MULTIPLY    
+           ADD W-NONTAXABLE-AMOUNT
+               TO W-TOTAL-INVOICE-AMOUNT
+           END-ADD    
+
+
+       WRITE-INVOICE-RECORD.
+           WRITE INVOICE-FILE
+               FROM W-INVOICE-RECORD
+           END-WRITE
+           .           
+```
 
 
 
