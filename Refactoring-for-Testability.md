@@ -372,7 +372,7 @@ It might look roughly like this:
            PERFORM 3600-FINALIZE-INVOICE
            . . .
        etc.
-~~~
+```
 
 The paragraph name prefixes and the order in which we shuffled the paragraphs reflect this convention. The prefixes imply that in our hypothetical situation, paragraphs in the 3600 range pertain to invoice calculations, and paragraphs in the 800 range pertain to input-output operations. 
 
