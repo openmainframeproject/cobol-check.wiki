@@ -56,7 +56,7 @@ What developers really do all day and how TDD makes their lives better.
 * **Hands-on:** No
 * **Time Investment:** 10 minute video 
 
-#### [GeePaw Hill: TDD Pro Tip: "No, smaller."](https://www.geepawhill.org/2018/09/14/tdd-pro-tip-no-smaller/). 
+#### [GeePaw Hill: TDD Pro Tip: "No, smaller."](https://www.geepawhill.org/2018/09/14/tdd-pro-tip-no-smaller/)
 
 Your unit tests are probably too large.
 
