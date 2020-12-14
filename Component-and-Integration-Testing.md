@@ -117,6 +117,12 @@ This gives you a practical way to mock different EXEC CICS commands in each test
 
 If your CICS environment is on zOS then you must write the exit program in assembly language. If your CICS environment is on AIX then you must write it in C.
 
+CICS user exits are not usually written by application developers. You may have to explain the reasons for it to the appropriate authorities in your organization. Except for Task-Related User Exits (TRUE), CICS user exits are not particularly complicated. You have to be aware of certain conventions to avoid messing up the flow of control in the CICS environment, but otherwise this is not "heavy" assembly language programming. The details for each user exit are well-documented and you can find sample code that ships with your CICS distribution. 
+
+* Reference: [IBM: Exit XEIIN}(https://www.ibm.com/support/knowledgecenter/en/SSGMCP_5.4.0/reference/user-exits/dfha3df.html).
+* Reference: [IBM: Writing global user exit programs](https://www.ibm.com/support/knowledgecenter/en/SSGMCP_4.2.0/com.ibm.cics.ts.doc/dfha3/topics/dfha33g.html).
+* IBM Redbook: [CICS Transaction Server from Start to Finish](https://www.redbooks.ibm.com/abstracts/sg247952.html).
+
 A Test Runner is a program that initiates the Test Driver from a non-CICS environment where the automated test scripts are triggered across all platforms. How you set this up depends on how you configure your continuous delivery pipeline. Some possible implementations are suggested in the diagram, including
 
 * A batch program on zOS that uses EXCI to start the Test Driver
