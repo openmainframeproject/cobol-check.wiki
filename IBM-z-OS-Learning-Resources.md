@@ -8,7 +8,7 @@
 * **Level:** No previous knowledge of computer architecture or operating systems is assumed.
 * **Interaction:** None 
 * **Price:** Free 
-* **Depth:** Overview 
+* **Depth:** Basic
 * **Time Investment:** Hours
 
 
