@@ -25,7 +25,7 @@ Furthermore, test cases designed to verify the _behavior_ of the code without de
 
 If the tooling and the understanding of refactoring have advanced, then what has been "lost?" 
 
-In making their case for the value of tool support, proponents of TDD and smart IDEs can be so adamant that other developers who might be interested in refactoring their code are simply afraid to try. 
+In making their case for the value of tool support, proponents of TDD and smart IDEs can be so adamant that other developers who might be interested in refactoring their code are simply afraid to try. Proponents emphasize things that are helpful - a safety net of executable test cases, and development tools that perform refactorings safely - and others interpret their enthusiasm to mean it's _impossible_ to refactor unless those things are in place.
 
 The truth is refactoring is not about tools. There are many more "disciplined techniques" for refactoring than are directly supported by IDEs. They are documented mainly in two books: Martin Fowler's _Refactoring: Improving the Design of Existing Code_ (two editions are available, one with examples in Java and the other with examples in JavaScript), and Joshua Kerievsky's _Refactoring to Patterns_. They are also documented online, in Fowler's [Refactoring Catalog](https://refactoring.com/catalog/) and Industrial Logic's [Refactoring to Patterns Catalog](https://www.industriallogic.com/xp/refactoring/catalog.html). 
 
