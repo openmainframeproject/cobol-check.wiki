@@ -10,5 +10,18 @@ If you bring development experience on other systems to the mainframe environmen
 
 A great deal more information about refactoring is available in books, articles, blogs, videos, podcasts, and training courses. We will leave you to discover the resources that help you the most. 
 
+## Concept 
+
+Refactoring is a set of techniques you can follow step-by-step to modify the internal design or structure of source code safely. That simple statement seems to have been lost over the course of tool development in the last decade or so. Many practitioners of refactoring insist there are two hard prerequisites to refactoring code: 
+
+* A suite of well-designed, fine-grained, executable unit test cases; and
+* Built-in IDE support to guarantee "safe" refactorings. 
+
+Those things are certainly helpful. In the test-driven-development (TDD) cycle _red-green-refactor_, the rule of thumb is to refactor only when the test suite is all green. 
+
+Furthermore, test cases designed to verify the _behavior_ of the code without dependency on its _implementation details_ is recommended, as behavior-focused cases will not "break" as a result of refactoring. You will hear people speak of the unit test suite as a "safety net" for refactoring. This is true when the test cases are behavior-focused. 
+
+If the tooling and the understanding of refactoring have advanced, then what has been "lost?" 
+
 
 
