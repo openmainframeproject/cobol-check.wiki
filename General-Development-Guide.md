@@ -3,7 +3,7 @@
 * [[Design Goals]]
 * [[Contributing]]
 * [[Tips and Suggestions]]
-* [[Coding Standards]]
+* [[Java Coding Standards]]
 * [[Copybook Expansion]]
 * [[Versioning]] 
 * [[I/O Handling]]
