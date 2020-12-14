@@ -26,7 +26,6 @@ Should you discover a useful learning resource relevant to these topic areas, pl
 
 * [[IBM z/OS Learning Resources]]
 * [[COBOL and CICS Learning Resources]]
-(https://www.ibm.com/support/knowledgecenter/SSGMCP_5.6.0/documentation/PDF.html#pdf__application_guide)
 * [[Unit Testing and TDD Learning Resources]] 
 
 
