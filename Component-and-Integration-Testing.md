@@ -98,7 +98,7 @@ We have to make the assumption that development teams can spin up their own CICS
 
 As you will use the environment to run isolated component-level tests, it does not need access to other CICS environments or to any production data resources. You may need your own DB2 instance, and you will certainly need the ability to create and manage IDCAMS resources independently of the rest of the organization. If they can give you a dedicated mid-level qualifier and let you run free with it, you can experiment to discover practical testing solutions without having to stop and ask permission over and over again.
 
-Generally, the test harness needs the following capabilities:
+Generally, the test harness needs the following:
 
 * An intuitive DSL for writing test cases. This can be based on the DSL developed for cobol-check, but would be even better if it were language-independent.
 * A test driver to execute the test cases. This would be a straightforward CICS application program.
