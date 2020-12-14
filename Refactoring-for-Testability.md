@@ -140,11 +140,17 @@ At first glance, this doesn't look too bad. Cobol-check can (or will be able to)
 
 But there are issues. 
 
-A rule of thumb for unit test case design is that any single case should be concerned only with the elements pertinent to that case. Here, we are setting values for calculating the taxable and non-taxable subtotals on the invoice. That is out of scope for a test of the logic that applies sales tax to the final sale amount. All we really need are the taxable and non-taxable subtotals; it would be better to supply them as inputs to the test case rather than having the code under test calculate them. Doing it this way creates a dependency between the test logic and the production logic. As a result, the test case is slightly less reliable that it could be.
+A rule of thumb for unit test case design is that any single case should be concerned only with the elements pertinent to that case. Here, we are setting values for calculating the taxable and non-taxable subtotals on the invoice. That is out of scope for a test of the logic that applies sales tax to the final sale amount. All we really need are the taxable and non-taxable subtotals; it would be better to supply them as inputs to the test case rather than having the code under test calculate them. The current implementation creates a dependency between the test logic and the production logic. As a result, the test case is slightly less reliable that it could be.
 
 Why do we have to include things that are out of scope for our intended test case? Because the production code doesn't follow certain software design guidelines. 
 
 The most obvious is that the paragraph CALCULATE-FINAL-INVOICE-AMOUNT handles multiple _concerns_; that is, it violates the principle of _separation of concerns_. That single paragraph performs input-output operations as well as invoice calculations. That is the reason we have to mock the SQL call separately in each test case; a requirement that makes the test code harder to read. There may be a small performance hit as well, but that is probably negligigle, and less important than readability anyway.
+
+So, we need to tease the logic apart. We can do it by hand if we must. There are many different development tools one might use to work with Cobol code, and we can't speak for them all. We can note that the IBM editors _Cobol Editor_ and _zSystem LPEX Editor_ support several basic refactoring operations for Cobol source, including _Extract Paragraph_ and _Rename_, which are relevant to our example. 
+
+Reference: [IBM: Refactoring source codes](https://www.ibm.com/support/knowledgecenter/en/SSQ2R2_14.1.0/com.ibm.etools.rdz.language.editors.doc/topics/czdcobolrefactor.html) 
+
+
 
 
 
