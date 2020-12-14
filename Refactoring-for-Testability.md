@@ -33,5 +33,111 @@ Refactoring is a software engineering practice, and in the opinion of many profe
 
 ## Refactoring for testability 
 
+There is some debate in the software community about the question of refactoring "just" or "merely" to improve testability. The value in having the ability to check the health of the code at any time is high. Even if it were true that no other value was obtained by refactoring with testability in mind, it would be worthwhile (in our view).
+
+But when we refactor to improve testability, it seems there are almost always additional benefits. Code that follows generally-accepted software design principles tends to be testable in small units. When we experience difficulty in isolating small units of code for testing purposes, the reason is usually that the code does not follow sound design principles. 
+
+By restructuring the code to comply more closely with software design principles, we are making it easier to understand and reducing the cost and risk of making changes to the application. The value goes well beyond "merely" testability.
+
+## A Cobol example
+
+Consider this snippet of Cobol code. Let's assume it comes from a batch program that prepares a sequential file containing invoice data for sales transactions. We're examining the parts of the code that compute the final invoice price. At the moment, our goal is to write test cases that verify the functionality for applying sales tax to the total sale amount. That's all. Just that bit of functionality.
+
+Here's what we find to start with:
+
+```
+       . . .
+       PROCEDURE DIVISION.
+       . . .
+       CALCULATE-FINAL-INVOICE-AMOUNT.
+           MOVE ZERO TO W-TOTAL-SALE-AMOUNT
+           MOVE ZERO TO W-TAXABLE-AMOUNT
+           MOVE ZERO TO W-NONTAXABLE-AMOUNT
+           PERFORM 
+                   VARYING LINE-ITEM-INDEX FROM 1 BY 1
+                   UNTIL LINE-ITEM-INDEX > W-LINE-ITEM-COUNT
+               IF LINE-ITEM-IS-TAXABLE(LINE-ITEM-INDEX)
+                   ADD LINE-ITEM-EXTENDED-PRICE(LINE-ITEM-INDEX)
+                       TO W-TAXABLE-AMOUNT
+                   END-ADD
+               ELSE
+                   ADD LINE-ITEM-EXTENDED-PRICE (LINE-ITEM-INDEX)
+                       TO W-NONTAXABLE-AMOUNT  
+                   END-ADD
+               END-IF
+           END-PERFORM                
+           ADD W-TAXABLE-AMOUNT W-NONTAXABLE-AMOUNT
+               GIVING W-TOTAL-SALE-AMOUNT
+           END-ADD    
+           EXEC SQL
+               SELECT SALES-TAX-RATE
+                   INTO :SALES-TAX-RATE
+                   FROM REFERENCE.TAXRATES
+                   WHERE JURISDICTION = W-TAX-AUTHORITY
+           END-EXEC
+           IF SQL-CODE = NOT-FOUND
+               MOVE 1 TO W-SALES-TAX-MULTIPLIER
+           ELSE
+               ADD 1 TO SALES-TAX-RATE 
+               GIVING W-SALES-TAX-MULTIPLIER    
+           END-IF
+           MOVE SALES-TAX-RATE TO INV-SALES-TAX-RATE
+           MULTIPLY W-TAXABLE-AMOUNT
+               BY W-SALES-TAX-MULTIPLIER
+               ROUNDED
+               GIVING W-TOTAL-INVOICE-AMOUNT  
+           END-MULTIPLY    
+           ADD W-NONTAXABLE-AMOUNT
+               TO W-TOTAL-INVOICE-AMOUNT
+           END-ADD    
+           WRITE INVOICE-FILE
+               FROM W-INVOICE-RECORD
+           END-WRITE
+           .    
+```
+
+Assuming functionality of cobol-check that hasn't been implemented as of this writing, but that is in plan for development, we could write a test suite as follows:
+
+```
+       TESTSUITE "Check final invoice calculation for various tax rates"
+
+       BEFORE-ALL
+           MOCK INVOICE-FILE END-MOCK
+           INITIALIZE LINE-ITEMS 
+               REPLACING NUMERIC DATA BY 0
+                         ALPHANUMERIC DATA BY SPACES
+           MOVE 10 TO LINE-ITEM-EXTENDED-PRICE(1) 
+           SET LINE-ITEM-IS-TAXABLE(1) TO TRUE              
+           MOVE 5 TO LINE-ITEM-EXTENDED-PRICE(2) 
+           SET LINE-ITEM-IS-TAXABLE(2) TO FALSE              
+           MOVE 8.5 TO LINE-ITEM-EXTENDED-PRICE(3) 
+           SET LINE-ITEM-IS-TAXABLE(3) TO TRUE              
+           MOVE 4.5 TO LINE-ITEM-EXTENDED-PRICE(4) 
+           SET LINE-ITEM-IS-TAXABLE(4) TO TRUE     
+           MOVE 4 TO W-LINE-ITEM-COUNT         
+       END-BEFORE-ALL
+
+       TESTCASE "Sales tax for Dothan, AL (Houston County)"
+           MOCK SQL TABLE REFERENCE.TAXRATES
+               ON SELECT SALES-TAX-RATE 
+                   MOVE 0.09 TO :SALES-TAX-RATE 
+           END-MOCK
+           CALCULATE-FINAL-INVOICE-AMOUNT 
+           EXPECT W-TOTAL-INVOICE-AMOUNT TO BE NUMERIC 29.67
+
+       TESTCASE "Sales tax for Ogden, UT (Weber County)"    
+           MOCK SQL TABLE REFERENCE.TAXRATES
+               ON SELECT SALES-TAX-RATE 
+                   MOVE 0.0725 TO :SALES-TAX-RATE 
+           END-MOCK
+           CALCULATE-FINAL-INVOICE-AMOUNT 
+           EXPECT W-TOTAL-INVOICE-AMOUNT TO BE NUMERIC 29.34
+       . . .
+       and more like this
+```
+
+
+
+
 
 
