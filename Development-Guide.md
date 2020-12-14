@@ -6,7 +6,7 @@ This information is for developers who want to contribute to the project.
   * [[Design Goals]]
   * [[Tips and Suggestions]]
   * [[Contributing]]
-  * [[Coding Standards]]
+  * [[Java Coding Standards]]
   * [[Versioning]] 
   * [[I/O Handling]]
   * [[Exception Handling]]
