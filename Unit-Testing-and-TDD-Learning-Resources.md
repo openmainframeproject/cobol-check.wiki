@@ -2,6 +2,8 @@
 
 #### [NeoPragma: Getting Started with TDD](https://neopragma.com/training/courses/). 
 
+As far as we know, this is the only TDD course available using Cobol.
+
 * **Format:** Remote (virtual) with live instructor.
 * **Level:** Practical experience with a programming language is assumed.
 * **Interaction:** Heavy
