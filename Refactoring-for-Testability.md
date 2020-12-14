@@ -160,7 +160,7 @@ Whether done manually or with the help of a development tool, we want to separat
        PROCEDURE DIVISION.
        . . .
        FINALIZE-INVOICE.
-           PERFORM CALCULATE-PRE-TAX-INVOICE-AMOUNT.
+           PERFORM CALCULATE-PRE-TAX-INVOICE-AMOUNT
            PERFORM LOOKUP-SALES-TAX-RATE
            PERFORM CALCULATE-TOTAL-INVOICE-AMOUNT
            PERFORM WRITE-INVOICE-RECORD
@@ -260,7 +260,7 @@ We can perform a _Rename_ refactoring - with or without tool support - to put pr
        PROCEDURE DIVISION.
        , , ,
        3600-FINALIZE-INVOICE.
-           PERFORM 3610-CALCULATE-PRE-TAX-INVOICE-AMOUNT.
+           PERFORM 3610-CALCULATE-PRE-TAX-INVOICE-AMOUNT
            PERFORM 8100-LOOKUP-SALES-TAX-RATE
            PERFORM 3630-CALCULATE-TOTAL-INVOICE-AMOUNT
            PERFORM 8400-WRITE-INVOICE-RECORD
