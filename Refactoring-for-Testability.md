@@ -21,7 +21,17 @@ Those things are certainly helpful. In the test-driven-development (TDD) cycle _
 
 Furthermore, test cases designed to verify the _behavior_ of the code without dependency on its _implementation details_ is recommended, as behavior-focused cases will not "break" as a result of refactoring. You will hear people speak of the unit test suite as a "safety net" for refactoring. This is true when the test cases are behavior-focused. 
 
+## Is isn't about tools
+
 If the tooling and the understanding of refactoring have advanced, then what has been "lost?" 
+
+In making their case for the value of tool support, proponents of TDD and smart IDEs can be so adamant that other developers who might be interested in refactoring their code are simply afraid to try. 
+
+The truth is refactoring is not about tools. There are many more "disciplined techniques" for refactoring than are directly supported by IDEs. They are documented mainly in two books: Martin Fowler's _Refactoring: Improving the Design of Existing Code_ (two editions are available, one with examples in Java and the other with examples in JavaScript), and Joshua Kerievsky's _Refactoring to Patterns_. They are also documented online, in Fowler's [Refactoring Catalog](https://refactoring.com/catalog/) and Industrial Logic's [Refactoring to Patterns Catalog](https://www.industriallogic.com/xp/refactoring/catalog.html). 
+
+Refactoring is a software engineering practice, and in the opinion of many professional developers it should be considered a fundamental practice, not an optional or "advanced" one. It is part of our job as software engineers, even if we are using tools that lack direct support for refactoring, and even if there is no executable unit test suite in place.
+
+## Refactoring for testability 
 
 
 
