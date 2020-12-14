@@ -144,7 +144,7 @@ A rule of thumb for unit test case design is that any single case should be conc
 
 Why do we have to include things that are out of scope for our intended test case? Because the production code doesn't follow certain software design guidelines. 
 
-The most obvious is that the paragraph CALCULATE-FINAL-INVOICE-AMOUNT handles multiple _concerns_; that is, it violates the principle of _separation of concerns_. That single paragraph performs input-output operations as well as invoice calculations. That is the reason we have to mock the SQL call separately in each test case; a requirement that makes the test code harder to read. There may be a small performance hit as well, but that is probably negligigle, and less important than readability anyway.
+The most obvious is that the paragraph CALCULATE-FINAL-INVOICE-AMOUNT handles multiple _concerns_; that is, it violates the principle of _separation of concerns_. That single paragraph performs input-output operations as well as invoice calculations. That is the reason we have to mock the SQL call separately in each test case; a requirement that makes the test code harder to read. There may be a small performance hit as well, but that is probably negligible, and less important than readability anyway.
 
 So, we need to tease the logic apart. We can do it by hand if we must. There are many different development tools one might use to work with Cobol code, and we can't speak for them all. We can note that the IBM editors _Cobol Editor_ and _zSystem LPEX Editor_ support several basic refactoring operations for Cobol source, including _Extract Paragraph_ and _Rename_, which are relevant to our example. 
 
