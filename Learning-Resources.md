@@ -15,7 +15,7 @@ We indicate whether a learning resource is self-guided or instructor-led, video 
 The absence of a resource from our list could mean that we are unaware of it, or it could mean we have checked it out and decided it does not meet the needs of our target audience. We are not going to get into any fights by mentioning the latter case explicitly. 
 
 * [[IBM z/OS Learning Resources]]
-  * [Learn.IBM.com: Introduction to IBM z/OS](https://www.youracclaim.com/org/ibm/badge/introduction-to-ibm-z-os). Free, several segments, talking-head presentation, self-guided, theoretical, assumes no prior knowledge.
+  * [Learn.IBM.com: Introduction to IBM z/OS](https://www.youracclaim.com/org/ibm/badge/introduction-to-ibm-z-os). 
 * [[COBOL Learning Resources]]
   * [IBM Knowledge Center: Enterprise COBOL for z/OS V6.3](https://www.ibm.com/support/knowledgecenter/en/SS6SG3_6.3.0/welcome.html)
   * [IBM z/OS Library: CICS Documentation in PDF](https://www.ibm.com/support/knowledgecenter/SSGMCP_5.6.0/documentation/PDF.html#pdf__application_guide)
