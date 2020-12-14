@@ -4,10 +4,10 @@ Countless resources are available to help you get started with Cobol programming
 
 #### [Learning Cobol Programming with VSCode](https://learn.ibm.com/course/view.php?id=7552). 
 
-* **Format:** 
-* **Level:** 
-* **Interaction:** 
+* **Format:** Videos with labs you run on your own and access to a Slack space maintained by the Open Mainframe Project.
+* **Level:** Basic
+* **Interaction:** Not instructor-led, but a degree of interaction _via_ lab exercises and Slack 
 * **Price:** Free 
 * **Depth:** Basic
-* **Hands-on:** No
-* **Time Investment:** Hours
+* **Hands-on:** Yes
+* **Time Investment:** Estimated 16 hours
