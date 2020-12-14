@@ -13,7 +13,7 @@ We are including this section to help people who need to automate checking of
 
 Due to the realities of mainframe languages and technology, the smallest unit of code that has been feasible to test in isolation is a whole executable. In fact, that is the reason for the cobol-check project. 
 
-We consider that level of testing to be _component testing_ rather than _unit testing_. In most cases a Cobol program (or a program in any other language) is a _component_ of a larger application. It may be just one part of a run unit, and the whole run unit may be just one step in a batch job or one piece of a CICS application. 
+We don't regard testing a whole program as "unit" testing; we consider it _component testing_. In most cases a Cobol program (or a program in any other language) is a _component_ of a larger application. It may be just one part of a run unit, and the whole run unit may be just one step in a batch job or one piece of a CICS application. 
 
 Consider the canonical test automation pyramid or triangle, with some typical kinds of testing illustrated:
 
