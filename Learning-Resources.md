@@ -14,6 +14,8 @@ We indicate whether a learning resource is self-guided or instructor-led, video 
 
 The absence of a resource from our list could mean that we are unaware of it, or it could mean we have checked it out and decided it does not meet the needs of our target audience. We are not going to get into any fights by mentioning the latter case explicitly. 
 
+Should you discover a useful learning resource relevant to these topic areas, please share it with us.
+
 * [[IBM z/OS Learning Resources]]
   * [Learn.IBM.com: Introduction to IBM z/OS](https://www.youracclaim.com/org/ibm/badge/introduction-to-ibm-z-os). 
 * [[COBOL and CICS Learning Resources]]
