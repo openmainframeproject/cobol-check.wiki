@@ -9,6 +9,7 @@
 * **Interaction:** None 
 * **Price:** Free 
 * **Depth:** Basic
+* **Hands-on:** No
 * **Time Investment:** Hours
 
 
