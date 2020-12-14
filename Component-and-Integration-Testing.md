@@ -127,10 +127,9 @@ Except for Task-Related User Exits (TRUE), CICS user exits are not particularly 
 
 A Test Runner is a program that initiates the Test Driver from a non-CICS environment where the automated test scripts are triggered across all platforms. How you set this up depends on how you configure your continuous delivery pipeline. Some possible implementations are suggested in the diagram, including
 
-* A batch program on zOS that uses EXCI to start the Test Driver
-* A Java program on Windows, Linux, or Unix that uses TS Gateway to start the Test Driver
-* A .NET program on Windows that uses TS Gateway to start the Test Driver
-* Any program on any platform that uses a put to an MQ Series queue to start the Test Driver
+* A batch program on zOS that uses EXCI to start the Test Driver. Reference: [IBM: External CICS Interface (EXCI)](https://www.ibm.com/support/knowledgecenter/en/SSGMCP_5.3.0/com.ibm.cics.ts.applicationprogramming.doc/topics/dfhp39z.html).
+* A Java or .NET program running on Windows, Unix, Linux, or OS X that uses TS Gateway to start the Test Driver. Reference: [IBM: CICS Transaction Gateway for z/OS](https://www.ibm.com/support/knowledgecenter/SSZHJ2/welcome.html).
+* Any program on any platform that uses a put to an MQ Series queue to start the Test Driver. Reference: [IBM Developer MQ Series](https://developer.ibm.com/components/ibm-mq/series/).
 
 To reiterate, this is not really "unit" testing in the sense we mean the term. It's "component" testing. Useful and important, yes, but not the purpose of cobol-check.
 
