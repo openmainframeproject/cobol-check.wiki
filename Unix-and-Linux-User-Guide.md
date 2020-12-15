@@ -1,6 +1,6 @@
 [[Home]] - [[User Guide]]
 
-This guide is for programmers who want to work off-platform on a Unix or Linux instance.
+This guide is for Cobol programmers who want to work off-platform on a Unix or Linux instance.
 
 * Environment Setup
   * [[Install cobol-check executable (Unix and Linux)]]
