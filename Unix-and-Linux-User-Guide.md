@@ -11,5 +11,6 @@ This guide is for programmers who want to work off-platform on a Unix or Linux i
 * Using Cobol-check
   * [[Configuration Settings]]
   * [[Command-Line Options (Unix and Linux)]]
-* mf
+* Transferring Files to and from z/OS
+  * [[FTP Between z/OS and Unix or Linux]]
   * [[Ensuring Fixed-Length Records for Cobol Source Files (Unix and Linux)]]
