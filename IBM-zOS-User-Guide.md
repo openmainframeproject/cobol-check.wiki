@@ -9,4 +9,4 @@ _Note:_ If you intend to work under Unix System Services (USS), then please foll
   * [[Install cobol-check (zOS)]]
 * [[Running cobol-check in a Batch Job (zOS)]]
 * Cobol-check [[Configuration Settings]]
-* Cobol-check [[Command-Line Options (Unix and Linux)]]
+* [[Passing EXEC PARM values to cobol-check]]
