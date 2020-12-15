@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] 
 
+_Note:_ If you intend to work under the Windows Subsystem for Linux (WSL), then please follow the [[Unix and Linux User Guide]] instead of the Microsoft Windows User Guide.
+
 * Environment Setup (Windows) - different tool stacks are possible
   *  Microsoft VSCode and GnuCOBOL Setup 
      * [[Install VSCode on Windows]] 
