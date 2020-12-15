@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] -> [[General Development Guide]] 
+[[Home]] -> [[User Guide]] -> [[General User Guide]] 
 
 Copybook expansion is a task for compilers. The [proof of concept](https://github.com/neopragma/cobol-unit-test) performs no copybook expansion. Experience with the proof of concept project suggests there are two practical reasons to enable copybook expansion in cobol-check.
 
