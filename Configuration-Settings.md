@@ -32,6 +32,13 @@ or
 application.source.directory = /home/myuser/projects/myapp/src/main/cobol/com/foo/bar/app/copy
 ```
 
+or
+
+```
+# absolute
+application.source.directory = C:\Users\myuser\Documents\myapp\src\main\cobol\com\foo\bar\app\copy
+```
+
 #### application.copybook.directory = path
 
 The path to the root directory where copybooks for the application under test are located. In _config.properties_ this points to the user's application copybooks. Can be an absolute path (starting with /) or a relative path starting at the project root directory. In _testconfig.properties_ it points to the copybooks used in cobol-check's own test suite.
