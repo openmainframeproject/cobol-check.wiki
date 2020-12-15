@@ -1,13 +1,8 @@
 [[Home]] -> [[User Guide]] 
 
-  * [[General User Guide]]
-    * [[A Brief Example]]
-    * [[About Unit Testing]] 
-      * [[Testing vs. Checking]]
-      * [[What is a Unit Test?]]
-      * [[Refactoring for Testability]]
-    * [[Copybook Expansion]]
+Information that is common to all platforms is in the [[General User Guide]]. Platform-specific information is in the various platform-specific guides.
 
+  * [[General User Guide]]
   * [[Unix and Linux User Guide]]
   * [[Microsoft Windows User Guide]]
   * [[Apple OS X User Guide]] 
