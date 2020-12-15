@@ -7,6 +7,7 @@ This section provides general information about unit testing and covers informat
   * [[Testing vs. Checking]]
   * [[What is a Unit Test?]]
   * [[Refactoring for Testability]]
+* [[Configuration Settings]]
 * [[Copybook Expansion]]
 
 
