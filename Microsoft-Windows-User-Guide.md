@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] 
 
+This guide is for programmers who want to work off-platform on a Microsoft Windows instance.
+
 _Note:_ If you intend to work under the Windows Subsystem for Linux (WSL), then please follow the [[Unix and Linux User Guide]] instead of the Microsoft Windows User Guide.
 
 * Environment Setup (Windows) - different tool stacks are possible
