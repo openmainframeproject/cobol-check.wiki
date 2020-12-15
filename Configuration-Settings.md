@@ -14,6 +14,8 @@ Example:
 application.copybook.filename.suffix = CBL
 ```
 
+The default is _none_, and if the property is not present in the config file cobol-check will assume "none".
+
 #### application.source.directory = path
 
 The path to the root directory where source files for the application under test are located. In _config.properties_ this points to the user's application source. Can be an absolute path (starting with /) or a relative path starting at the project root directory. In _testconfig.properties_ it points to the Cobol sources used in cobol-check's own test suite.
