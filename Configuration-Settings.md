@@ -2,31 +2,33 @@ By default, configuration settings are in a file named config.properties located
 
 ## Keys and values 
 
+#### application.source.directory = fullpath
+
+The absolute path to the root directory where source files for the application under test are located. In _config.properties_ this points to the user's application source. In _testconfig.properties_ it points to the Cobol sources used in cobol-check's own test suite.
+
+#### application.copybook.directory = fullpath
+
+The absolute path to the root directory where copybooks for the application under test are located. In _config.properties_ this points to the user's application copybooks. In _testconfig.properties_ it points to the copybooks used in cobol-check's own test suite.
+
+#### cobolcheck.copybook.directory = copybooks 
+
+The relative path starting from resources.directory where the cobol-check copybooks to be inserted into test programs are located. These are the Working-Storage (ZUTZPCWS) and Procedure Division (ZUTZPCPD) copybooks injected into the copy of the program under test.
+
 #### config.loaded = production | test
 
-This is for the tool to check itself to see if it has been initialized as expected. Generally you should leave the setting alone. 
+This is for the tool to check itself to see if it has been initialized as expected. In _config.properties_ this will be set to _production_. In _testconfig.properties_ it will be set to _test_. Users who create additional environments where cobol-check needs to run are free to define any value they wish for this property. 
+
+#### copybook.expansion = false | true
+
+This controls whether cobol-check expands Cobol copybooks in the application under test. In some situations, it may be necessary for cobol-check to expand copybooks, as the merge of test code and production code occurs prior to compilation. See [[Copybook Expansion]] for more information.
 
 #### resources.directory = (no default)
 
-The relative path on the project classpath (during development) where resource files are located. Typically a value such as src/main/resources.
-
-#### copybook.directory = copybooks 
-
-The relative path starting from resources.directory where the Cobol copybooks to be inserted into test programs are located. These are the Working-Storage and Procedure Division copybooks injected into the copy of the program under test to support paragraph-level microtest cases.
+The relative path on the project classpath (during development) where resource files are located for cobol-check's own development and testing. Typically this will be a value such as src/main/resources or src/test/resources.
 
 #### locale.language, locale.country, locale.variant = (commented out by default)
 
 You can set these to cause the tool to use a different default Locale than the system default, if desired. You can set all three, or language and country, or just language. When omitted, the tool uses the system default Locale for localizing messages on exceptions and log entries.
-
-#### test.cobol.sources 
-
-The path to the test Cobol files relative to the project root. This is not used in production. Note this is the path to test files used in testing the tool itself, not for testing Cobol programs _using_ the tool. 
-
-Example: 
-
-If the project root is "/home/username/projects/cobol-check" and the test Cobol sources are located in directory "/home/username/projects/cobol-check/src/test/resources/com/neopragma/cobolcheck/testcobolsources", then the entry will be:
-
-test.cobol.sources = src/test/resources/neopragma/cobol/cobolcheck/testcobolsources
 
 ## "Computed" property 
 
@@ -34,7 +36,7 @@ This not set manually in the properties file. It is computed when the Config cla
 
 #### default.locale = Locale(...) 
 
-If you specify values for locale.language, locale.country, and/or locale.variant, the Config class creates a Locale object and stores it in the runtime configuration for convenience. 
+If you specify values for locale.language, locale.country, and/or locale.variant, the load() method of the Config class creates a Locale object and stores it in the runtime configuration for convenience. 
 
 
 
