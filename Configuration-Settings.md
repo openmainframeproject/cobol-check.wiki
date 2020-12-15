@@ -1,3 +1,5 @@
+[[Home]] -> [[User Guide]] -> [[General User Guide]]
+
 By default, configuration settings are in a file named config.properties located in the project root directory. The path and filename can be given as command-line arguments to the main class. See usage documentation for details. (link TBD)
 
 ## Keys and values 
