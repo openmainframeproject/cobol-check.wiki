@@ -10,7 +10,6 @@ This guide is for Cobol programmers who want to work off-platform on a Unix or L
   * [[Install VSCode Extensions for Cobol (Unix and Linux)]]
   * [[Install Microsoft VSCode Editor (Unix and Linux)]]
 * Using Cobol-check
-  * [[Configuration Settings]]
   * [[Command-Line Options (Unix and Linux)]]
 * Transferring Files to and from z/OS
   * [[FTP Between z/OS and Unix or Linux]]
