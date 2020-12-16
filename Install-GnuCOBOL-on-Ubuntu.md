@@ -1,5 +1,8 @@
+[[Home]] -> [[User Guide]] -> [[Unix and Linux User Guide]] -> [[Install GnuCOBOL (Unix and Linux)]]
 
-##### Install prerequisite packages
+This information is for Ubuntu Linux and similar variants using apt-get.
+
+## 1. Install prerequisite packages
 
 ```shell
 sudo apt-get -y -f install \
@@ -14,11 +17,13 @@ sudo apt-get -y -f install \
     libncurses-dev
 ```
 
-##### Install Berkeley DB
+## 2. Install Berkeley DB
 
 Follow the instructions at http://www.linuxfromscratch.org/blfs/view/svn/server/db.html.
 
-##### Install GNU Cobol
+## 3. Install GNU Cobol
+
+Check SourceForge for the latest version of GnuCOBOL and substitute the filename accordingly.
 
 ```shell
 mkdir -p "$HOME/.cobol"
