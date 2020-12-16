@@ -1,4 +1,4 @@
-[[Home]] -> [[General Information]] 
+[[Home]] -> [[General Information]] ->
 
 ## General observations
 
