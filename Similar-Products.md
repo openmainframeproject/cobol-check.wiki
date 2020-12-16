@@ -2,7 +2,7 @@
 
 ## General observations
 
-We have not discovered a unit-level test harness for Cobol that has the following characteristics:
+We have not discovered a unit-level test harness for Cobol that has _all_ the following characteristics:
 
 * Intuitive _for Cobol programmers_, not necessarily for transplanted Java programmers
 * Able to exercise individual Cobol paragraphs in isolation from the rest of the program under test
