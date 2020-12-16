@@ -48,6 +48,12 @@ IBM reference documentation on EXCI, the facility for starting CICS transactions
 
 Modernized enterprise development environment for z/OS from CA. 
 
+## -G- 
+
+#### [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
+
+Google's Java coding conventions.
+
 ## -M- 
 
 #### [Mainframe Express Overview (Micro Focus)](https://www.microfocus.com/en-us/products/mainframe-express-enterprise-edition/overview)
