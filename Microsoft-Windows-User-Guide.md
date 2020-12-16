@@ -6,11 +6,17 @@ _Note:_ If you intend to work under the Windows Subsystem for Linux (WSL), then 
 
 * Environment Setup (Windows) - different tool stacks are possible
   *  Microsoft VSCode and GnuCOBOL Setup 
+     * [[Install Java runtime on Windows]]
      * [[Install VSCode on Windows]] 
      * [[Install GnuCOBOL on Windows]] 
   * [[IBM zIDE and COBOL Editor Setup]]
   * [[Micro Focus Mainframe Express Setup]]
   * [[Compuware Topaz Workbench Setup]]
   * [[CA Development Environment for Z Systems Setup]]
-* Cobol-check [[Command-Line Options (Windows)]]
-* [[Ensuring Fixed-Length Records for Cobol Source Files (Windows)]]
+* Cobol-check Setup (Windows)
+  * [[Install cobol-check executable (Windows)
+  * [[Cobol-check project directory layout (Windows)]]
+  * [[Shell scripts and environment variables (Windows)]]
+* Using cobol-check
+  * Cobol-check [[Command-Line Options (Windows)]]
+  * [[Ensuring Fixed-Length Records for Cobol Source Files (Windows)]]
