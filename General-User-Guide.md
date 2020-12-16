@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]]
+[[Home]] -> [[User Guide]] ->
 
 This section provides general information about unit testing and covers information about using cobol-check that is not platform-specific.
 
