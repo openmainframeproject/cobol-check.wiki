@@ -14,7 +14,7 @@ _Note:_ If you intend to work under the Windows Subsystem for Linux (WSL), then 
   * [[Compuware Topaz Workbench Setup]]
   * [[CA Development Environment for Z Systems Setup]]
 * Cobol-check Setup (Windows)
-  * [[Install cobol-check executable (Windows)
+  * [[Install cobol-check executable (Windows)]]
   * [[Cobol-check project directory layout (Windows)]]
   * [[PowerShell scripts and environment variables (Windows)]]
 * Using cobol-check
