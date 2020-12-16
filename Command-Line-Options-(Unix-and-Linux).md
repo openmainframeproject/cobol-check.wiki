@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[Unix and Linux User Guide]]
+[[Home]] -> [[User Guide]] -> [[Unix and Linux User Guide]] ->
 
 #### -c | --config-file _path-to-config-file_
 
