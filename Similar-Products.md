@@ -105,4 +105,4 @@ It also was not designed from the perspective of a test-driven development pract
 
 Organizations that already have an investment in CA products might find this toolset easier to integrate than others. 
 
-Reference: [CA: Development Environment for Z Systems](https://techdocs.broadcom.com/us/en/ca-mainframe-software/devops/ca-development-environment-for-z-systems/14-0/quick-start.html
+Reference: [CA: Development Environment for Z Systems](https://techdocs.broadcom.com/us/en/ca-mainframe-software/devops/ca-development-environment-for-z-systems/14-0/quick-start.html)
