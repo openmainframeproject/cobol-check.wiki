@@ -10,7 +10,7 @@ Mainframers use the term _compilation unit_ to refer to the set of sources that 
 
 When unit testing code in Java, C#, Python, Ruby, and other object-oriented languages, we consider a single _method_ to be a _unit_, and a single logical path through that method to be a suitable _unit test case_. For functional languages and general languages that have functional programming features, like JavaScript or F#, a _module_ or a single _function_ might be considered a _unit_ of code.
 
-Unit test code can invoke a single method or function alone, and check the result of the call. Cobol does not offer a built-in way to do the equivalent: To invoke a single paragraph alone, and check the result of the perform.
+Unit test code can invoke a single method or function alone, without running the whole program, and with no need to set up the program's usual execution environment, and check the result of the call. Cobol does not offer a built-in way to do the equivalent: To invoke a single paragraph alone, and check the result of the perform.
 
 ## What is a unit test?
 
