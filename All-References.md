@@ -8,6 +8,10 @@ All the references mentioned in the documentation.
 
 User-contributed software for IBM mainframe systems.
 
+#### [CICS Transaction Gateway](https://www.ibm.com/support/knowledgecenter/SSZHJ2/welcome.html)
+
+IBM reference documentation on the CICS TS Gateway, the facility for accessing CICS from off-platform.
+
 #### [CICS Transaction Server from Start to Finish](https://www.redbooks.ibm.com/abstracts/sg247952.html)
 
 IBM Redbook about CICS.
