@@ -1,0 +1,10 @@
+[[Home]] -> [[User Guide]] -> [[Common Testing Scenarios]] ->
+
+```
+       TESTSUITE 'Stub a paragraph so it does nothing' 
+
+       TESTCASE 'Invoice cannot be finalized without sales tax calculation' 
+           MOCK PARAGRAPH CALCULATE-SALES-TAX END-MOCK
+           PERFORM FINALIZE-INVOICE
+           EXPECT INV-ERROR-CODE TO BE '13'
+```
