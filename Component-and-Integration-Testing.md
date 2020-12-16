@@ -1,4 +1,4 @@
-[[Home]] -> [[General Information]] 
+[[Home]] -> [[General Information]] ->
 
 This section is not about cobol-check. Cobol-check is strictly for unit testing (see [[What is a Unit Test?]] for more information).
 
