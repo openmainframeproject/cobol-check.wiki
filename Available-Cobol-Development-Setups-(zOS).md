@@ -16,7 +16,7 @@ For text editing, you have a wide range of options, including:
 * commercial products that run under Microsoft Windows with a live connection to a z/OS instance (see [[Microsoft Windows User Guide]])
 * Open Source Cobol or commercial compiler for Windows, OS X, Unix, or Linux and any editor or IDE of your choice, working off-platform and using FTP to transfer files to/from z/OS (see [[Microsoft Windows User Guide]], [[Apple OS X User Guide]], and [[Unix and Linux User Guide]].
 
-For scripting cobol-check builds and unit test runs, you can use the z/OS shell or the tcsh on-platform, or any tools of your choice off-platform, using FTP to move sources between platforms. You can also create scripts to tie into your Windows-based commercial z/OS development tooling, if that level of customization is supported. 
+For scripting cobol-check builds and unit test runs, you can use the z/OS shell or the tcsh on-platform; JCL using IBM-supplied facilities to initiate Java programs from the MVS side; or any tools of your choice off-platform, using FTP to move sources between platforms. You can also create scripts to tie into your Windows-based commercial z/OS development tooling or your preferred open-source editor or IDE, if that level of customization is supported. 
 
 
 
