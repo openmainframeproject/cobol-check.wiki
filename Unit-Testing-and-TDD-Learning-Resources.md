@@ -1,4 +1,4 @@
-[[Home]] -> [[Learning Resources]] 
+[[Home]] -> [[Learning Resources]] ->
 
 #### [This site: About Unit Testing](https://github.com/neopragma/cobol-check/wiki/About-Unit-Testing) 
 
