@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] 
+[[Home]] -> 
 
 Information that is common to all platforms is in the [[General User Guide]]. Platform-specific information is in the various platform-specific guides.
 
