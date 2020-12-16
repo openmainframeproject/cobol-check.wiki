@@ -1,4 +1,4 @@
-[[Home]] -> [[Learning Resources]] 
+[[Home]] -> [[Learning Resources]] ->
 
 #### [Learn.IBM.com: Introduction to IBM z/OS](https://www.youracclaim.com/org/ibm/badge/introduction-to-ibm-z-os). 
 
