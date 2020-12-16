@@ -58,6 +58,10 @@ Modernized enterprise development environment for z/OS from Micro Focus.
 
 A unit testing framework to accompany Micro Focus Mainframe Express.
 
+#### [MQ Series](https://developer.ibm.com/components/ibm-mq/series/)
+
+MQ Series learning resources on the IBM Developer site.
+
 ## -O- 
 
 #### [Open Mainframe Project](https://www.openmainframeproject.org/) 
