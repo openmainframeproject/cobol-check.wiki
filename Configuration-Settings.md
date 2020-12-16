@@ -53,6 +53,16 @@ The relative path starting from resources.directory where the cobol-check copybo
 
 This is for the tool to check itself to see if it has been initialized as expected. In _config.properties_ this will be set to _production_. In _testconfig.properties_ it will be set to _test_. Users who create additional environments where cobol-check needs to run are free to define any value they wish for this property. 
 
+#### copy.replacing.patterns = pattern1, pattern2...
+
+If you want cobol-check to expand application copybooks (copybook.expansion = true) and your application uses COPY with the REPLACING option to assign prefixes to data element names, in the style of "COPY CONTACT REPLACING ==(PRFX)== BY ==CUST==.", then specify the text replacement pattern(s) found in the application code. Otherwise, cobol-check will not know how to expand copybooks that use this feature. Use "X" to represent the text to be replaced (like PRFX in the previous sentence).
+
+Example:
+
+```
+copy.replacing.patterns = ==(X)==, ::X::
+```
+
 #### copybook.expansion = false | true
 
 This controls whether cobol-check expands Cobol copybooks in the application under test. In some situations, it may be necessary for cobol-check to expand copybooks, as the merge of test code and production code occurs prior to compilation. See [[Copybook Expansion]] for more information.
