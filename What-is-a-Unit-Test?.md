@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[General User Guide]] -> [[About Unit Testing]]
+[[Home]] -> [[User Guide]] -> [[General User Guide]] -> [[About Unit Testing]] ->
 
 The term _unit test_ has no standard definition. Different people have different ideas in mind when they use the term. 
 
