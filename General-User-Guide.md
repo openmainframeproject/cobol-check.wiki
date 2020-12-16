@@ -11,6 +11,7 @@ This section provides general information about unit testing and covers informat
 * [[Assertion Style]]
 * [[Mocks and Stubs]]
 * [[Configuration Settings]]
+* Command-line options - please see platform-specific guides
 * [[Copybook Expansion]]
 
 
