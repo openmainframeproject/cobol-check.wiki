@@ -1,4 +1,4 @@
-[[Home]] -> [[General Information]]
+[[Home]] -> [[General Information]] ->
 
 Cobol-check began life in July, 2014, when a group of technical coaches at a large US bank was facilitating a coding dojo for software engineers who worked at the bank. They were doing the FizzBuzz exercise in a test-first fashion in Java. One of the engineers asked if test-driven development (TDD) was possible only for Java, or if the same approach could be used with other languages. A coach answered that it is possible for most languages, but probably impossible for Cobol. 
 
