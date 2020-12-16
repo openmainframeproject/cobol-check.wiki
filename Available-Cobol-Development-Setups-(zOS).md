@@ -5,7 +5,7 @@ There are many alternatives for working with Cobol applications on a z/OS system
 * submit batch jobs to compile, bind, and test Cobol programs 
 * access USS resources from the MVS side
 * access MVS resources from the USS side 
-* (possibly) transfer files between Windows and z/OS or between off-platform Unix/Linux and z/OS 
+* (possibly) transfer files between Windows and z/OS or between off-platform OS X/Unix/Linux and z/OS 
 * execute Java applications on-platform (cobol-check is a Java application) 
 
 For text editing, you have a wide range of options, including:
