@@ -3,9 +3,9 @@
 #### Example 1
 
 ```
-       TESTSUITE 'Audit file should be written exactly once' 
+       TESTSUITE 'Lots of important business stuff' 
 
-       TESTCASE 'Update ' 
+       TESTCASE 'Audit file should be written exactly one time' 
            MOCK FILE AUDIT-FILE
                ON WRITE STATUS IS OK
            END-MOCK
