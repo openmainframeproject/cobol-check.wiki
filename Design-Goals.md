@@ -21,7 +21,9 @@ Possibly because the term _unit_ lacks a standard definition, people often ask h
 
 ## Design approach 
 
-Other test frameworks for mainframe Cobol have been based on the xUnit architecture, as developed by Kent Beck starting with SUnit. It is a popular architecture for unit testing frameworks. However, experience has shown it to be counterintuitive for most mainframe Cobol developers, as it is based on object-oriented thinking to support object-oriented languages. Despite supporting some object-oriented features in recent releases, Cobol is a procedural language. Experience has also shown that developers will set aside a tool they find cumbersome or confusing, as they want to focus their efforts on solving problems and not on wrangling tools. 
+Other test frameworks for mainframe Cobol have been based on the xUnit architecture, as developed by Kent Beck starting with SUnit. It is a popular architecture for unit testing frameworks. However, experience has shown it to be counterintuitive for most mainframe Cobol developers, as it is based on object-oriented thinking to support object-oriented languages. 
+
+Despite supporting some object-oriented features in recent releases, Cobol is a procedural language. Experience has also shown that developers will set aside a tool they find cumbersome or confusing, as they want to focus their efforts on solving problems and not on wrangling tools. 
 
 With that in mind, cobol-check asks developers to write test cases in Cobol-like syntax and save test suites in the form of Cobol copybooks. They need no other tooling and no other work to create and maintain test suites. 
 
