@@ -8,4 +8,4 @@ If you are not a Java developer, then you will need at least a runtime (JRE) to 
 
 You can download an official Java runtime package from Oracle: [Java Downloads for Windows](https://java.com/en/download/windows_manual.jsp). 
 
-You can also download OpenJDK from the OpenJDK site: [How to download and install prebuilt OpenJDK packages](https://openjdk.java.net/install/).
+As an alternative, you can download OpenJDK from the OpenJDK site: [How to download and install prebuilt OpenJDK packages](https://openjdk.java.net/install/).
