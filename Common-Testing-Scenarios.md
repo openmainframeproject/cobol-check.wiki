@@ -12,3 +12,5 @@
 * [[Mock an EXEC CICS statement and raise a condition]]
 * [[Mock an EXEC SQL statement and provide fake results]]
 * [[Mock an EXEC SQL statement and provide a fake error]]
+* [[Perform setup before each test case]]
+* [[Perform one-time setup at the start of a test suite]]
