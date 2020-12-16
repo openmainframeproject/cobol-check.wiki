@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[zOS User Guide]] ->
+[[Home]] -> [[User Guide]] -> [[IBM zOS User Guide]] ->
 
 There are many alternatives for working with Cobol applications on a z/OS system. To incorporate cobol-check with your development work flow, you will need to create a setup (or adjust your existing setup) that enables you to: 
 
