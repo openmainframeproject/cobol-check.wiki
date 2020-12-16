@@ -6,7 +6,7 @@ We have not discovered a unit-level test harness for Cobol that has _all_ the fo
 
 * Intuitive _for Cobol programmers_, not necessarily for transplanted Java programmers
 * Able to exercise individual Cobol paragraphs in isolation from the rest of the program under test
-* Works across zOS, Windows, Linux, and Unix
+* Works across zOS, Windows, Linux, Unix, and OS X
 * Able to mock or stub external resources such as CICS calls, DB2 calls, and datasets, as opposed to _virtualizing_ or _simulating_ them
 * Does not require additional servers or other resources besides the developer's editor or IDE * 
 * Designed with the mindset of a TDD practitioner rather than a test-after developer *
