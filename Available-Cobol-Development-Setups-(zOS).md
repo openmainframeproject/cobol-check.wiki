@@ -1,6 +1,8 @@
 [[Home]] -> [[User Guide]] -> [[IBM zOS User Guide]] ->
 
-There are many alternatives for working with Cobol applications on a z/OS system. To incorporate cobol-check with your development work flow, you will need to create a setup (or adjust your existing setup) that enables you to: 
+There are many alternatives for working with Cobol applications on a z/OS system. There is no single set of instructions to provide and no single tool stack to recommend. 
+
+To incorporate cobol-check with your development work flow, you will need to create a setup (or adjust your existing setup) so that you can: 
 
 * submit batch jobs from USS to compile, bind, and test Cobol programs 
 * access USS resources from the MVS side
