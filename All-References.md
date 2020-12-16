@@ -76,6 +76,10 @@ Compuware's testing framework for Topaz Workbench.
 
 ## -Z- 
 
+#### [z/OS UNIX System Services User's Guide](https://www.ibm.com/support/knowledgecenter/en/SSLTBW_2.1.0/com.ibm.zos.v2r1.bpxa400/toc.htm)
+
+IBM reference documentation on USS.
+
 #### [zUnit - Z/OS Automated Unit Testing Framework (IBM)](https://www.ibm.com/support/knowledgecenter/en/SSQ2R2_14.1.0/com.ibm.etools.rdz.zunit.doc/topics/c_zunit_samples.html) 
 
 IBM's testing framework for the zDeveloper tool suite.
