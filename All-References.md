@@ -8,6 +8,10 @@ All the references mentioned in the documentation.
 
 User-contributed software for IBM mainframe systems.
 
+#### [CICS Transaction Server from Start to Finish](https://www.redbooks.ibm.com/abstracts/sg247952.html)
+
+IBM Redbook about CICS.
+
 #### [CICS User Exit XEIIN](https://www.ibm.com/support/knowledgecenter/en/SSGMCP_5.4.0/reference/user-exits/dfha3df.html)
 
 IBM reference documentation for CICS User Exit XEIIN.
