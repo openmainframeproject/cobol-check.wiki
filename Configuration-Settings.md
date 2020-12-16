@@ -60,7 +60,7 @@ If you want cobol-check to expand application copybooks (copybook.expansion = tr
 Example:
 
 ```
-copy.replacing.patterns = ==(X)==, ::X::
+copy.replacing.patterns = ==((X))==, ::X::
 ```
 
 #### copybook.expansion = false | true
