@@ -18,7 +18,7 @@ Rune Christensen. Fork of cobol-unit-test with some fixes and enhancements.
 
 ## -D- 
 
-#### [Development Environment for Z Systems (CA)](https://techdocs.broadcom.com/us/en/ca-mainframe-software/devops/ca-development-environment-for-z-systems/14-0/quick-start.html0
+#### [Development Environment for Z Systems (CA)](https://techdocs.broadcom.com/us/en/ca-mainframe-software/devops/ca-development-environment-for-z-systems/14-0/quick-start.html)
 
 Modernized enterprise development environment for z/OS from CA. 
 
