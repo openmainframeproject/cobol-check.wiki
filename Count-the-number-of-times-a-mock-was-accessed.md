@@ -1,0 +1,28 @@
+[[Home]] -> [[User Guide]] -> [[Common Testing Scenarios]] ->
+
+#### Example 1
+
+```
+       TESTSUITE 'Audit file should be written exactly once' 
+
+       TESTCASE 'Update ' 
+           MOCK FILE AUDIT-FILE
+               ON WRITE STATUS IS OK
+           END-MOCK
+           PERFORM IMPORTANT-BUSINESS-STUFF
+           VERIFY FILE AUDIT-FILE WRITE HAPPENED ONCE
+```
+
+#### Example 2
+
+```
+       TESTSUITE 'Holiday pay calculation' 
+
+       TESTCASE 'Holiday pay should not apply to contractors' 
+           MOCK SQL TABLE EMPLOYEE.BENEFITS
+               ON SELECT STATUS IS OK
+           END-MOCK
+           SET EMP-TYPE-CONTRACTOR TO TRUE
+           PERFORM CALCULATE-HOLIDAY-PAY
+           VERIFY FILE SQL TABLE EMPLOYEE.BENEFITS SELECT NEVER HAPPENED
+```
