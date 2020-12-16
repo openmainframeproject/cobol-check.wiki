@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[General User Guide]] -> [[About Unit Testing]]
+[[Home]] -> [[User Guide]] -> [[General User Guide]] -> [[About Unit Testing]] ->
 
 If you bring development experience on other systems to the mainframe environment and the Cobol language, then you are probably familiar with the idea of _refactoring_. In case this is unfamiliar to you, here are a couple of definitions and some advice:
 
