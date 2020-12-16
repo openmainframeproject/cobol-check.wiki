@@ -78,6 +78,12 @@ An effort to rationalize and support various open source projects targeting the 
 
 Oracle's official guide to writing Javadoc comments.
 
+## -S- 
+
+#### [Semantic Versioning](https://semver.org/)
+
+Semantic Versioning site. For cobol-check contributors.
+
 ## -T- 
 
 #### [Topaz for Total Test (Compuware)](https://www.compuware.com/topaz-for-total-test-automation/)
