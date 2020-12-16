@@ -2,6 +2,7 @@
 
 * [[Paragraph with no input values]]
 * [[Set input values before invoking paragraph]] 
+* [[Stub another paragraph so it does nothing]]
 * [[Mock another paragraph and provide fake results]] 
 * [[Count the number of times a mock was accessed]]
 * [[Mock a CALL statement and provide fake results]]
