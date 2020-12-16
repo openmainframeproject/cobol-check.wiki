@@ -1,0 +1,3 @@
+[[Home]] -> [[User Guide]] -> [[Microsoft Windows User Guide]] ->
+
+Compuware Topaz Workbench is a commercial product your employer or client will have purchased or subscribed from Compuware. Your organization will have a standard installation method for developers. Please consult those in your organization who manage that program for help with installing and configuring the tools. General documentation is available here: [Compuware Topaz Workbench](https://www.compuware.com/workbench-mainframe-modernization/).
