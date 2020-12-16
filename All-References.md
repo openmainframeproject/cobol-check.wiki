@@ -2,3 +2,53 @@
 
 All the references mentioned in the documentation. 
 
+## -C- 
+
+#### [COBOL Unit](https://sites.google.com/site/cobolunit/) 
+
+Also known as CBU. An open source Cobol unit testing framework.
+
+#### [cobol-unit-test](https://github.com/neopragma/cobol-unit-test)
+
+Dave Nicolette.The proof-of-concept on which cobol-check is based. 
+
+#### [cobol-unit-test](https://github.com/Rune-Christensen/cobol-unit-test) 
+
+Rune Christensen. Fork of cobol-unit-test with some fixes and enhancements. 
+
+## -D- 
+
+#### [Development Environment for Z Systems (CA)](https://techdocs.broadcom.com/us/en/ca-mainframe-software/devops/ca-development-environment-for-z-systems/14-0/quick-start.html 
+
+Modernized enterprise development environment for z/OS from CA. 
+
+## -M- 
+
+#### [Mainframe Express Overview (Micro Focus)](https://www.microfocus.com/en-us/products/mainframe-express-enterprise-edition/overview)
+
+Modernized enterprise development environment for z/OS from Micro Focus.
+
+#### [Micro Focus Unit Testing Framework](https://www.microfocus.com/documentation/enterprise-developer/ed231/Eclipse/GUID-56868D50-F836-4FA3-9255-8BCE6F895D1B.html)
+
+A unit testing framework to accompany Micro Focus Mainframe Express.
+
+## -O- 
+
+#### [Open Mainframe Project](https://www.openmainframeproject.org/) 
+
+An effort to rationalize and support various open source projects targeting the IBM zSeries platform. 
+
+## -T- 
+
+#### [Topaz for Total Test (Compuware)](https://www.compuware.com/topaz-for-total-test-automation/)
+
+Compuware's testing framework for Topaz Workbench.
+
+## -Z- 
+
+#### [zUnit - Z/OS Automated Unit Testing Framework (IBM)](https://www.ibm.com/support/knowledgecenter/en/SSQ2R2_14.1.0/com.ibm.etools.rdz.zunit.doc/topics/c_zunit_samples.html) 
+
+IBM's testing framework for the zDeveloper tool suite.
+
+
+
