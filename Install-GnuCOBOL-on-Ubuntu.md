@@ -23,7 +23,7 @@ Follow the instructions at http://www.linuxfromscratch.org/blfs/view/svn/server/
 
 ## 3. Install GNU Cobol
 
-Check SourceForge for the latest version of GnuCOBOL and substitute the filename accordingly.
+Check SourceForge for the latest version of GnuCOBOL and substitute the filenames accordingly.
 
 ```shell
 mkdir -p "$HOME/.cobol"
