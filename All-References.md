@@ -34,7 +34,7 @@ Rune Christensen. Fork of cobol-unit-test with some fixes and enhancements.
 
 ## -E- 
 
-#### [External CICS Interface (EXCI)](https://www.ibm.com/support/knowledgecenter/en/SSGMCP_5.3.0/com.ibm.cics.ts.applicationprogramming.doc/topics/dfhp39z.html 
+#### [External CICS Interface (EXCI)](https://www.ibm.com/support/knowledgecenter/en/SSGMCP_5.3.0/com.ibm.cics.ts.applicationprogramming.doc/topics/dfhp39z.html)
 
 IBM reference documentation on EXCI, the facility for starting CICS transactions from z/OS batch processes.
 
