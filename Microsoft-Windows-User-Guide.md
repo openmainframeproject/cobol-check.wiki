@@ -16,7 +16,7 @@ _Note:_ If you intend to work under the Windows Subsystem for Linux (WSL), then 
 * Cobol-check Setup (Windows)
   * [[Install cobol-check executable (Windows)
   * [[Cobol-check project directory layout (Windows)]]
-  * [[Shell scripts and environment variables (Windows)]]
+  * [[PowerShell scripts and environment variables (Windows)]]
 * Using cobol-check
   * Cobol-check [[Command-Line Options (Windows)]]
   * [[Ensuring Fixed-Length Records for Cobol Source Files (Windows)]]
