@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] 
+[[Home]] -> [[User Guide]] ->
 
 This guide is for programmers who want to work off-platform on a Microsoft Windows instance.
 
