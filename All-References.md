@@ -8,6 +8,10 @@ All the references mentioned in the documentation.
 
 User-contributed software for IBM mainframe systems.
 
+#### [CICS User Exit XEIIN](https://www.ibm.com/support/knowledgecenter/en/SSGMCP_5.4.0/reference/user-exits/dfha3df.html)
+
+IBM reference documentation for CICS User Exit XEIIN.
+
 #### [COBOL Unit](https://sites.google.com/site/cobolunit/) 
 
 Also known as CBU. An open source Cobol unit testing framework.
