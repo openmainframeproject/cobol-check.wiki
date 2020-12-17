@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] ->
+[[Home]] -> [[User Guide]] -> [[General User Guide]] ->
 
 _Note:_ Most of this functionality is not in place yet. Code is in progress. As of December, 2020, these examples serve as specifications rather than documentation. As development proceeds, this page will be updated to reflect which functionality has been implemented, as well as any changes we make to the syntax. At least this provides a general idea of the direction the tool is going. Feedback is welcome.
 
