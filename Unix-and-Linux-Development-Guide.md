@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]]
+[[Home]] -> [[Development Guide]] ->
 
 This guide is for people who want to contribute to the cobol-check project and are working on a Unix or Linux system.
 
