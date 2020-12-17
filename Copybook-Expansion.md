@@ -37,7 +37,7 @@ copybook.library = (not used)
 If the application under tests replaces full words in copybooks, the configuration settings above will suffice. If the application replaces pseudo-text, then you will need to tell cobol-check how to recognize the pseudo text: 
 
 ```
-copy.replacing.patterns = ==(X)==, ::X::
+copy.replacing.patterns = ==X==, ::X::
 ```
 
 The sample values reflect this sort of code in the application under test (sample code borrowed from the IBM documentation).
