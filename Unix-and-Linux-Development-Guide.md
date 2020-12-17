@@ -7,4 +7,5 @@ This guide is for people who want to contribute to the cobol-check project and a
 * Transferring Files to and from z/OS
   * [[FTP Between z/OS and Unix or Linux]]
   * [[Ensuring Fixed-Length Records for Cobol Source Files (Unix and Linux)]]
-* [[Gradle Notes]]
+* Build Notes 
+  * [[Gradle integration test setup issue]]
