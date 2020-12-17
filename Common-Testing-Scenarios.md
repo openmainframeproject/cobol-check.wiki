@@ -10,7 +10,7 @@ _Note:_ Most of this functionality is not in place yet. Code is in progress. As 
 * [[Mock a CALL statement and provide fake results]]
 * [[Mock a batch file READ and provide a fake record]]
 * [[Mock a batch file OPEN and provide a fake STATUS CODE]]
-* [[Mock an CICS file read and provide fake results]]
+* [[Mock a CICS file read and provide fake results]]
 * [[Mock an EXEC CICS statement and raise a condition]]
 * [[Mock an EXEC SQL statement and provide fake results]]
 * [[Mock an EXEC SQL statement and provide a fake error]]
