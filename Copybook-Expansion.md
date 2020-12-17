@@ -12,6 +12,8 @@ Cobol-check implements mocks by commenting out selected source code lines and op
 
 In standard Cobol, nested COPY statements with the REPLACING option are not supported because there is a possibility of infinite recursion, depending on exactly what values end up in the final version of the copied code. IBM supports nested COPY REPLACING statements, because they have implemented an algorithm to determine whether infinite recursion will actually occur, or to err on the side of caution when the algorithm cannot make that determination definitively. 
 
+Current IBM documentation for enterprise Cobol states nested COPY REPLACING is not supported, but we have seen this in the field in older applications, so it may yet be a factor for supporting existing applications.
+
 This functionality does not exist in compilers for other platforms. As cobol-check is meant to enable Cobol development on other platforms, targeting the zOS platform, we have to support nested COPY REPLACING statements. A compiler such as, for instance, GnuCOBOL, does not support this, and compilation of the test program will fail. 
 
 ## Optional copybook expansion 
