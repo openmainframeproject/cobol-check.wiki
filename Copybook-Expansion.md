@@ -18,7 +18,7 @@ Current IBM documentation for enterprise Cobol states nested COPY REPLACING is n
 
 ## Optional copybook expansion 
 
-In many cases, the code under test will not use nested COPY REPLACING statements or contain COPY code that affects cobol-check mocks. Therefore, we don't want to expand copybooks all the time. The default behavior of cobol-check is _not_ to expand copybooks.
+In many cases, the code under test will not use nested COPY REPLACING statements or contain COPY code that affects cobol-check mocks. Therefore, we don't want to expand copybooks all the time. 
 
 When copybook expansion is needed, users can specify the following configuration settings:
 
@@ -34,7 +34,7 @@ copybook.expansion = false
 copybook.library = (not used)
 ```
 
-If the application under tests replaces full words in copybooks, the configuration settings above will suffice. If the application replaces pseudo-text, then you will need to tell cobol-check how to recognize the pseudo text: 
+If the application under test replaces full words in copybooks, the configuration settings above will suffice. If the application replaces pseudo-text, then you will need to tell cobol-check how to recognize the pseudo text: 
 
 ```
 copy.replacing.patterns = ==X==, ::X::
