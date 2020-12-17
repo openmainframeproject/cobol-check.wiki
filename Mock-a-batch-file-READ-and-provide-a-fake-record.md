@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[Common Testing Scenarios]] ->
+[[Home]] -> [[User Guide]] -> [[Common Test Case Patterns]] ->
 
 ```
        TESTSUITE 'Batch program handles input record correctly' 
