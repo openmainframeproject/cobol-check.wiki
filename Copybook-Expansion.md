@@ -34,4 +34,37 @@ copybook.expansion = false
 copybook.library = (not used)
 ```
 
+If the application under tests replaces full words in copybooks, the configuration settings above will suffice. If the application replaces pseudo-text, then you will need to tell cobol-check how to recognize the pseudo text: 
+
+```
+copy.replacing.patterns = ==(X)==, ::X::
+```
+
+The sample values reflect this sort of code in the application under test (sample code borrowed from the IBM documentation).
+
+Library code:
+
+```
+01  AA-DATA.
+  10  AA-ID      PIC X(9).
+  10  AA-TYPE    PIC X(1).
+```
+
+COPY statement:
+
+```
+COPY TEXTA REPLACING ==01 AA-DATA== BY ==05 EE-DATA==.
+                         ==AA-ID==      BY ==EE-ID==.
+                         ==AA-TYPE==    BY ==EE-TYPE==.
+```
+
+Result:
+
+```
+05  EE-DATA.
+  10  EE-ID      PIC X(9).
+  10  EE-TYPE    PIC X(1).
+```
+
+Reference: [IBM: COPY REPLACING with pseudo-text](https://www.ibm.com/support/knowledgecenter/ssw_ibm_i_73/rzasb/cpy1rep.htm)
 
