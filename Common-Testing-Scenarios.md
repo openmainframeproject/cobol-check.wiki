@@ -13,7 +13,7 @@ _Note:_ Most of this functionality is not in place yet. Code is in progress. As 
 * [[Mock a CICS file read and provide fake results]]
 * [[Mock a CICS file read and raise a condition]]
 * [[Mock a CICS file read and set EIBRESP and EIBRESP2]]
-* [[Mock an EXEC SQL statement and provide fake results]]
+* [[Mock a SQL SELECT and provide fake results]]
 * [[Mock an EXEC SQL statement and provide a fake error]]
 * [[Perform setup before each test case]]
 * [[Perform one-time setup at the start of a test suite]]
