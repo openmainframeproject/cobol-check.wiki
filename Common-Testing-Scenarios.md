@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] ->
 
+_Note:_ Most of this functionality is not in place yet. Code is in progress.
+
 * [[Paragraph with no input values]]
 * [[Set input values before invoking paragraph]] 
 * [[Stub a paragraph so it does nothing]]
