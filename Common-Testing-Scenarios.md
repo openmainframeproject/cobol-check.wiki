@@ -14,3 +14,4 @@
 * [[Mock an EXEC SQL statement and provide a fake error]]
 * [[Perform setup before each test case]]
 * [[Perform one-time setup at the start of a test suite]]
+* [[Parameterized test case]]
