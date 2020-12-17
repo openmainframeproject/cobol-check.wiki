@@ -36,6 +36,10 @@ Dave Nicolette.The proof-of-concept on which cobol-check is based.
 
 Rune Christensen. Fork of cobol-unit-test with some fixes and enhancements. 
 
+#### [COPY REPLACING with pseudo-text](https://www.ibm.com/support/knowledgecenter/ssw_ibm_i_73/rzasb/cpy1rep.htm) 
+
+IBM documentation about Cobol COPY REPLACING with pseudo-text.
+
 ## -E- 
 
 #### [External CICS Interface (EXCI)](https://www.ibm.com/support/knowledgecenter/en/SSGMCP_5.3.0/com.ibm.cics.ts.applicationprogramming.doc/topics/dfhp39z.html)
