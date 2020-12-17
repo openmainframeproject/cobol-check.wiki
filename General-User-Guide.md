@@ -13,7 +13,7 @@ This section provides general information about unit testing and covers informat
 * [[Configuration Settings]]
 * Command-line options - please see platform-specific guides
 * [[Copybook Expansion]]
-* [[Common Testing Scenarios]]
+* [[Common Test Case Patterns]]
 
 
 
