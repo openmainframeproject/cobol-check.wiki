@@ -40,7 +40,7 @@ If the application under test replaces full words in copybooks, the configuratio
 copy.replacing.patterns = ==X==, ::X::
 ```
 
-The sample values reflect this sort of code in the application under test (sample code borrowed from the IBM documentation).
+The sample values reflect the follow sort of code in the application under test (sample code borrowed from the IBM documentation).
 
 Library code:
 
