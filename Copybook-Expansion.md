@@ -18,7 +18,7 @@ Current IBM documentation for enterprise Cobol states nested COPY REPLACING is n
 
 ## Optional copybook expansion 
 
-In many cases, the code under test will not use nested COPY REPLACING statements or contain COPY code that affects cobol-check mocks. Therefore, we don't want to expand copybooks all the time. 
+In many cases, the code under test will not use nested COPY REPLACING statements or contain COPY code that affects cobol-check mocks. Therefore, we don't want to expand copybooks all the time. The default behavior of cobol-check is _not_ to expand copybooks.
 
 When copybook expansion is needed, users can specify the following configuration settings:
 
