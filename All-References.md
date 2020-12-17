@@ -56,7 +56,7 @@ Modernized enterprise development environment for z/OS from CA.
 
 #### [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
 
-Google's Java coding conventions.
+Google's Java coding conventions. For cobol-check contributors.
 
 ## -M- 
 
