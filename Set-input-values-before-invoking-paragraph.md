@@ -1,7 +1,7 @@
 [[Home]] -> [[User Guide]] -> [[Common Testing Scenarios]] ->
 
 ```
-       TESTSUITE 'Set input values before invoking paragraph' 
+       TESTSUITE 'Look up state names based on USPS abbreviations' 
 
        TESTCASE 'Get full name of Arizona based on its USPS abbreviation' 
            MOVE 'AZ' TO WS-STATE-ABBR
