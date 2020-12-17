@@ -80,7 +80,7 @@ An effort to rationalize and support various open source projects targeting the 
 
 #### [Oracle Javadoc Guide](https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html) 
 
-Oracle's official guide to writing Javadoc comments.
+Oracle's official guide to writing Javadoc comments. For cobol-check contributors.
 
 ## -S- 
 
