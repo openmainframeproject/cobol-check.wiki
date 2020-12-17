@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[Common Testing Scenarios]] ->
+[[Home]] -> [[User Guide]] -> [[Common Test Case Patterns]] ->
 
 _Note_: It's possible this cannot be implemented in a way that will work properly outside the context of a live CICS environment. There are games we could play, but we are not convinced the resulting implementation would provide useful information for a functional check. It would be better to refactor the application code so that the EXEC CICS READ DATASET command is contained in a separate paragraph, and then mock that paragraph. But there may be cases when such refactoring is not feasible, so we will try to implement this pattern.
 
