@@ -49,6 +49,13 @@ Reference: [IBM Code Page Support](https://www.ibm.com/support/knowledgecenter/e
 
 When transferring test datasets for off-platform integration testing, you must be aware of which fields in the records contain binary data and prevent EBCDIC-ASCII translation for those areas of each record. 
 
+You may also have to ensure that logical fields within each record are left-shifted or right-shifted and padded appropriately for upload. 
+
+Unfortunately, there is no standard or off-the-shelf way to handle these issues. 
+
+The most typical case is a VSAM KSDS dataset. This type of dataset can be represented on other systems by an indexed file manager such as BerkeleyDB. The similarities are often sufficient to enable off-platform testing of Cobol programs that access such files. Be aware you may need to deal with file conversion details yourself, through some sort of program or script. 
+
+
 
 
 
