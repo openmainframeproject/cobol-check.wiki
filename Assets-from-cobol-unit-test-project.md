@@ -43,7 +43,7 @@ To run the sample unit tests from the proof of concept project:
 Edit _envvars_ and adjust the settings for your local development environment.
 
 ```shell 
-cd cobol-assets 
+cd cobol-unit-test
 . envvars
 compile ZUTZCPC 
 compile SUBPROGD
