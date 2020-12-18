@@ -40,17 +40,23 @@ Rune Christensen. Fork of cobol-unit-test with some fixes and enhancements.
 
 IBM documentation about Cobol COPY REPLACING with pseudo-text.
 
+## -D- 
+
+#### [Development Environment for Z Systems (CA)](https://techdocs.broadcom.com/us/en/ca-mainframe-software/devops/ca-development-environment-for-z-systems/14-0/quick-start.html)
+
+Modernized enterprise development environment for z/OS from CA. 
+
 ## -E- 
 
 #### [External CICS Interface (EXCI)](https://www.ibm.com/support/knowledgecenter/en/SSGMCP_5.3.0/com.ibm.cics.ts.applicationprogramming.doc/topics/dfhp39z.html)
 
 IBM reference documentation on EXCI, the facility for starting CICS transactions from z/OS batch processes.
 
-## -D- 
+## -F- 
 
-#### [Development Environment for Z Systems (CA)](https://techdocs.broadcom.com/us/en/ca-mainframe-software/devops/ca-development-environment-for-z-systems/14-0/quick-start.html)
+#### FTP [IBM: Transferring Files Using FTP](https://www.ibm.com/support/knowledgecenter/en/SSLTBW_2.3.0/com.ibm.zos.v2r3.halz002/ftp.htm) 
 
-Modernized enterprise development environment for z/OS from CA. 
+Information about using FTP to transfer files between your development system and a z/OS instance.
 
 ## -G- 
 
