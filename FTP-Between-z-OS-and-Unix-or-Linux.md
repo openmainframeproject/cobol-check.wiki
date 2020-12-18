@@ -23,7 +23,7 @@ Password:
 ftp>
 . . .
 ```
-You will need to learn where datasets are located on the z/OS system, what naming conventions are used, and any other details as are locally defined. We have no way of knowing exactly what those will be in your case. 
+You will need to learn where datasets are located on the z/OS system, what naming conventions are used, and any other details that are controlled on the z/OS side. We have no way of knowing exactly what those will be in your case. 
 
 Through the FTP connection you can browse, edit, create, and delete datasets; examine the output from batch jobs; and submit jobs, depending on your access rights. 
 
