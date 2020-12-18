@@ -4,10 +4,10 @@ This guide is for people who want to contribute to the cobol-check project and a
 
 * Development Environment Setup
   * [[Tools and Versions (Unix and Linux)]]
-  * [[Cloning the cobol-check repository (Unix and Linux)]]
-  * [[Installing Gradle (Unix and Linux)]]
-  * [[Installing GnuCOBOL (Unix and Linux)]]
-  * [[Installing VSCode and Extensions (Unix and Linux)]]
+  * [[Clone the cobol-check repository (Unix and Linux)]]
+  * [[Install Gradle (Unix and Linux)]]
+  * [[Install GnuCOBOL (Unix and Linux)]]
+  * [[Install VSCode and Extensions (Unix and Linux)]]
 * Build Notes
   * [[Build Notes (Unix and Linux)]]
   * [[Helper Scripts (Unix and Linux)]]
