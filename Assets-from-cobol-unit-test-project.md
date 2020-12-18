@@ -5,7 +5,7 @@ Files from the proof-of-concept project https://github.com/neopragma/cobol-unit-
 ```
 ./cobol-check/
   |
-  +-- cobol-assets/
+  +-- cobol-unit-test/
         |
         +-- [shell scripts]
         |
