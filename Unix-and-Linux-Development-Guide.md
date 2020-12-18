@@ -3,6 +3,7 @@
 This guide is for people who want to contribute to the cobol-check project and are working on a Unix or Linux system.
 
 * Development Environment Setup
+  * [[Tools and Versions (Unix and Linux)]]
   * [[Cloning the cobol-check repository (Unix and Linux)]]
   * [[Installing Gradle (Unix and Linux)]]
   * [[Installing GnuCOBOL (Unix and Linux)]]
