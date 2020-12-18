@@ -1,20 +1,20 @@
 [[Home]] -> [[Development Guide]] -> [[Unix and Linux Development Guide]] -> 
 
-Gradle build 
+## Gradle build 
 
-List all tasks
+#### List all tasks
 
 ```
 ./gradlew tasks --all
 ```
 
-Run unit tests only 
+#### Run unit tests only 
 
 ```
 ./gradlew unitTest
 ```
 
-Run integration tests only
+#### Run integration tests only
 
 ```
 ./gradlew integrationTest
