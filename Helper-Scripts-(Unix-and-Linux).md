@@ -26,3 +26,9 @@ Run any other Gradle command
 run taskname
 ```
 
+Run the cobol-check application (after creating the jar with _run fatJar_). This script assumes it is running from the project root and the executable jar is located in build/libs.
+
+```shell
+cobolcheck
+```
+
