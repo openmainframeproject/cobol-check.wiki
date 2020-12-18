@@ -3,7 +3,7 @@
 Files from the proof-of-concept project https://github.com/neopragma/cobol-unit-test are included in this project:
 
 ```
-./\[project-root\]/
+./cobol-check/
   |
   +-- cobol-assets/
         |
