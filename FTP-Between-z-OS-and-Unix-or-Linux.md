@@ -29,4 +29,16 @@ Through the FTP connection you can browse, edit, create, and delete datasets; ex
 
 ## Character set translation issues 
 
+Default translation is between IBMLatin-1 EBCDIC on the z/OS side and (probably) ISO-8859-1 Latin on your development system. But there are many more possibilities than those, and you should check to see how the z/OS files are stored so you can transfer files without corrupting the data. 
+
+On the client side of the FTP connection, you can set the code pages to be used for duration of your session with:
+
+```
+SITE SBD=(_ibm_codepage_,ISO8859-1)
+```
+
+Reference: [IBM Code Page Support](https://www.ibm.com/support/knowledgecenter/en/SSAL2T_8.1.0/com.ibm.cics.tx.doc/reference/r_code_pg_sprt.html)
+
+
+
 
