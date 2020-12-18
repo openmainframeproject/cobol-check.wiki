@@ -6,3 +6,4 @@
 * Java 14 with preview features enabled
 * Gnu Cobol 3.1
 * IDE or editor - your choice
+* Git client - your choice
