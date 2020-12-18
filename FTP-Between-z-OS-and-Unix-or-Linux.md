@@ -4,7 +4,7 @@ Your off-platform development environment needs an FTP client, and the z/OS inst
 
 Most companies will allow developers to have FTP access to development resources on the mainframe. If that is not permitted in the company where you're working, then ask the appropriate people what mechanisms are available for transferring files for off-platform development. 
 
-A number of different configurations are possible for FTP on z/OS, and they affect the form of the hostname to which you will connect. Therefore, we cannot tell you precisely what to enter when you connect to z/OS. Your employer will be able to provide you with that information. 
+A number of different configurations are possible for FTP on z/OS, and they affect some of the details of how you must connect. Therefore, we cannot tell you precisely what to enter when you connect to z/OS. Your employer will be able to provide you with that information. 
 
 They will also provide you with an IP address and login credentials for the z/OS system. These will be the same credentials you use when you log in directly. 
 
