@@ -7,7 +7,7 @@ Files from the proof-of-concept project https://github.com/neopragma/cobol-unit-
   |
   +-- cobol-assets/
         |
-        +-- \[shell scripts\]
+        +-- [shell scripts]
         |
         +-- src/
               |
@@ -15,7 +15,7 @@ Files from the proof-of-concept project https://github.com/neopragma/cobol-unit-
               |     | 
               |     +-- cobol/ 
               |           | 
-              |           +-- \[sample programs\] 
+              |           +-- [sample programs] 
               |           | 
               |           +-- ZUTZCPC.CBL 
               |           | 
@@ -31,5 +31,23 @@ Files from the proof-of-concept project https://github.com/neopragma/cobol-unit-
                     | 
                     +-- resources/ 
                           | 
-                          +-- \[files for sample tests\] 
+                          +-- [files for sample tests] 
 ```
+
+The cobol-assets directory contains a copy of the proof-of-concept project as of its most recent update. It may be useful as a check against the original functionality during the present state of development of cobol-check. 
+
+The project depends on Bash 4 and Gnu getopt.
+
+To run the sample unit tests from the proof of concept project: 
+
+Edit _envvars_ and adjust the settings for your local development environment.
+
+```shell 
+cd cobol-assets 
+. envvars
+compile ZUTZCPC 
+compile SUBPROGD
+compile CICSDRIV 
+run-examples 
+```
+We can use the same example Cobol programs to verify the functionality in cobol-check works as expected. 
