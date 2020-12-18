@@ -19,3 +19,9 @@
 ```
 ./gradlew integrationTest
 ```
+
+#### Run all tests
+
+```
+./gradlew test
+```
