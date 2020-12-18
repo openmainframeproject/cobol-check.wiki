@@ -54,7 +54,7 @@ IBM reference documentation on EXCI, the facility for starting CICS transactions
 
 ## -F- 
 
-#### FTP [IBM: Transferring Files Using FTP](https://www.ibm.com/support/knowledgecenter/en/SSLTBW_2.3.0/com.ibm.zos.v2r3.halz002/ftp.htm) 
+#### FTP - [IBM: Transferring Files Using FTP](https://www.ibm.com/support/knowledgecenter/en/SSLTBW_2.3.0/com.ibm.zos.v2r3.halz002/ftp.htm) 
 
 Information about using FTP to transfer files between your development system and a z/OS instance.
 
