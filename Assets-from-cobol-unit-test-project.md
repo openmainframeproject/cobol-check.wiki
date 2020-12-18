@@ -34,7 +34,7 @@ Files from the proof-of-concept project https://github.com/neopragma/cobol-unit-
                           +-- [files for sample tests] 
 ```
 
-The cobol-assets directory contains a copy of the proof-of-concept project as of its most recent update. It may be useful as a check against the original functionality during the present state of development of cobol-check. 
+The cobol-unit-test directory contains a copy of the proof-of-concept project as of its most recent update. It may be useful as a check against the original functionality during the present state of development of cobol-check. 
 
 The project depends on Bash 4 and Gnu getopt.
 
