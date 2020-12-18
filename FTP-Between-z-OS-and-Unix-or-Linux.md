@@ -10,7 +10,7 @@ They will also provide you with an IP address and login credentials for the z/OS
 
 Apart from the fact you must become familiar with z/OS naming conventions and how to navigate around on the system, the experience of using FTP with z/OS is very similar to using it on any other platform. You will see something more-or-less like this: 
 
-```shell 
+```
 ftp> open demomvs.demopkg.ibm.com
 
 Connected to some.name.somewhere.com.
