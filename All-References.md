@@ -102,6 +102,12 @@ Semantic Versioning site. For cobol-check contributors.
 
 Compuware's testing framework for Topaz Workbench.
 
+## -U-
+
+#### [Using VSCode and Gradle for z/OS Java Development](https://medium.com/@kalebporter/using-vscode-and-gradle-for-z-os-java-development-b1e52e744c73) 
+
+Article on _Medium_ by Kaleb Porter containing useful information about an off-platform development setup, including integrating ftp with Gradle for convenience.
+
 ## -Z- 
 
 #### [z/OS UNIX System Services User's Guide](https://www.ibm.com/support/knowledgecenter/en/SSLTBW_2.1.0/com.ibm.zos.v2r1.bpxa400/toc.htm)
