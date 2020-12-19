@@ -57,7 +57,7 @@ The most typical case is a VSAM KSDS dataset. This type of dataset can be repres
 
 ## Gradle ftp task 
 
-Kaleb Porter worked out a praactical way to use VSCode with Gradle for off-platform development of z/OS Java applications. His Medium article is here: https://medium.com/@kalebporter/using-vscode-and-gradle-for-z-os-java-development-b1e52e744c73. 
+Kaleb Porter worked out a practical way to use VSCode with Gradle for off-platform development of z/OS Java applications. His Medium article is here: https://medium.com/@kalebporter/using-vscode-and-gradle-for-z-os-java-development-b1e52e744c73. 
 
 He describes a Gradle ftp task that he developed to move Java files to z/OS. Something like this may be useful for general transfer of Cobol source files and other resource files between your off-platform development system and a z/OS host. 
 
