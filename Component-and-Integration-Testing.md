@@ -77,7 +77,7 @@ Some people use SAS or AMASPZAP to generate checksums, but there are limits on t
 
 ## Testing CICS programs 
 
-Commercial products are available that can virtualize CICS, VSAM, DB2, and IMS resources. The main players in this space are IBM Developer for z/OS, Compuware's Topaz Workbench, and Micro Focus' Mainframe Express, as well as a number of service virtualization tools that don't claim to be comprehensive testing tools. 
+Commercial products are available that can virtualize CICS, VSAM, DB2, and IMS resources. The main players in this space are IBM Developer for z/OS, Compuware's Topaz Workbench, Micro Focus' Mainframe Express, and CA Development Environment for Z Systems, as well as a number of service virtualization tools that don't claim to be comprehensive testing tools. 
 
 The first three products mentioned also support unit testing. They have a different concept of the meaning of "unit" than we usually mean by it. They also tend to have different assumptions about _when_ unit test cases are written during the development cycle. The issues for unit testing are:
 
