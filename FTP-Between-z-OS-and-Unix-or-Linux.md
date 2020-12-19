@@ -55,7 +55,26 @@ Unfortunately, there is no standard or off-the-shelf way to handle these issues.
 
 The most typical case is a VSAM KSDS dataset. This type of dataset can be represented on other systems by an indexed file manager such as BerkeleyDB. The similarities are often sufficient to enable off-platform testing of Cobol programs that access such files. Be aware you may need to deal with file conversion details yourself, through some sort of program or script. 
 
+## Gradle ftp task 
 
+Kaleb Porter worked out a praactical way to use VSCode with Gradle for off-platform development of z/OS Java applications. His Medium article is here: https://medium.com/@kalebporter/using-vscode-and-gradle-for-z-os-java-development-b1e52e744c73. 
+
+He describes a Gradle ftp task that he developed to move Java files to z/OS. Something like this may be useful for general transfer of Cobol source files and other resource files between your off-platform development system and a z/OS host. 
+
+```
+task ftp << {
+    ant {
+        taskdef(
+            name: 'ftp',
+            classname: 'org.apache.tools.ant.taskdefs.optional.net.FTP',
+            classpath: configurations.ftpAntTask.asPath
+        )
+        ftp(server: "host", userid: "user", password: "password", remoteDir: "dir") {
+            fileset(dir: "project/src") 
+        }
+    }
+}
+```
 
 
 
