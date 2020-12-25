@@ -49,6 +49,10 @@ The path to the root directory where copybooks for the application under test ar
 
 The relative path starting from resources.directory where the cobol-check copybooks to be inserted into test programs are located. These are the Working-Storage (ZUTZPCWS) and Procedure Division (ZUTZPCPD) copybooks injected into the copy of the program under test.
 
+#### cobolcheck.prefix = UT
+
+Prefix for field names and paragraph names in the test management code that cobol-check inserts into programs to be tested. The default is "UT". If this conflicts with names in the programs to be tested, you can override it with a value you specify here. The value of cobolcheck.prefix will be used in COPY REPLACING statements when cobol-check inserts its test management code into the program under test.
+
 #### config.loaded = production | test
 
 This is for the tool to check itself to see if it has been initialized as expected. In _config.properties_ this will be set to _production_. In _testconfig.properties_ it will be set to _test_. Users who create additional environments where cobol-check needs to run are free to define any value they wish for this property. 
