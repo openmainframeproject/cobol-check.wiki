@@ -12,7 +12,6 @@ _Note:_ Most of this functionality is not in place yet. Code is in progress. As 
 * [[Mock a batch file OPEN and provide a fake STATUS CODE]]
 * [[Mock a CICS file read and provide fake results]]
 * [[Mock a CICS file read and raise a condition]]
-* [[Mock a CICS file read and set EIBRESP]]
 * [[Mock a SQL resource and provide fake results for SELECT]]
 * [[Mock a SQL resource and provide a fake error]]
 * [[Perform setup before each test case]]
