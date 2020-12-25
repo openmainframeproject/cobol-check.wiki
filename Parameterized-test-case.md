@@ -9,7 +9,7 @@
               ROW 'KY', 'Kentucky'
               ROW 'XX', '*Undefined*'
 
-       TESTCASE PROVIDER StateNames "Get full name of #{Name} based on its USPS abbreviation" 
+       TESTCASE USING StateNames "Get full name of #{Name} based on its USPS abbreviation" 
            MOVE #{Abbreviation} TO WS-STATE-ABBR
            PERFORM 0100-GET-STATE-NAME
            EXPECT WS-STATE-NAME TO BE #{Name}
