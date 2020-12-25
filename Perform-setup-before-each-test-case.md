@@ -1,5 +1,6 @@
+[[Home]] -> [[User Guide]] -> [[Common Test Case Patterns]] ->
 
-
+_Note:_ This is the same as the proof-of-concept functionality. Planned for the 0.0.1 release.
 
 ```
     TESTSUITE 'description'
