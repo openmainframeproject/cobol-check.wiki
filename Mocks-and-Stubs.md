@@ -83,6 +83,13 @@ For mocks of CICS commands, the proof of concept tries to identify the specific 
             CONDITION IS DUPREC
     END-MOCK
 
+* You can use less-verbose syntax if you prefer
+
+    MOCK DATASET 'foo' 
+        ON READ CONDITION NOTFND 
+        ON WRITE DUPREC
+    END-MOCK
+
 * This mocks EXEC CICS READ DATASET 'foo' with a specific key value specified in RIDFLD 
 
     MOCK DATASET 'foo' 
