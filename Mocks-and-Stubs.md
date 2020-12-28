@@ -74,6 +74,15 @@ For mocks of CICS commands, the proof of concept tries to identify the specific 
             etc. 
     END-MOCK 
 
+* You can specify conditions to be raised
+
+    MOCK DATASET 'foo' 
+        ON READ 
+            CONDITION IS NOTFND 
+        ON WRITE
+            CONDITION IS DUPREC
+    END-MOCK
+
 * This mocks EXEC CICS READ DATASET 'foo' with a specific key value specified in RIDFLD 
 
     MOCK DATASET 'foo' 
