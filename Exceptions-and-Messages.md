@@ -74,6 +74,24 @@ It is also possible you typed two arguments in succession and forgot to include 
 
 This means the Cobol source file for the code under test was empty.
 
+#### ERR008: %1$s expected to find a copybook name following COPY verb in <%2$s>.
+
+During copybook expansion, cobol-check encountered a COPY statement that was not followed by the name of a copybook. The run is aborted.
+
+#### ERR009: Undefined keyword <%1$s> was encountered while parsing a test suite.
+
+At a point in the a suite where cobol-check expected to find one of its own keywords, it found something else (or nothing) instead. The run is aborted. The offending token might be a valid keyword, but was found in a context where it makes no sense. This can happen when we mis-type something, like this: 
+
+```
+EXPECT TO BE 'value'
+```
+
+or 
+
+```
+EXPECT WS-FIELDNAME FALSE
+```
+
 #### INF001: Attempting to load config from _configFilePath_.
 
 Class Config method load() logs this message at the _info_ level just before it tries to load the configuration data. 
