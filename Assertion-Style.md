@@ -13,7 +13,7 @@ The line "EXPECT TEXT-OUT-1 TO BE 'SOMETHING'" means the framework will compare 
 
 Developers who are accustomed to a particular assertion style when working with other unit test frameworks may want cobol-check to support their preferred style. Developers unfamiliar with unit test frameworks may be surprised at the number of assertion styles that are used in various frameworks. 
 
-A variety of different assertion styles are possible, and none of them provides any real functionality that the others do not. The differences are a matter of personal preference. Preferences are often defended on the basis of intuitive assumptions about how particular English words trigger our thinking. 
+A variety of different assertion styles are possible, and none of them provides any real functionality that the others do not. The differences are a matter of personal preference. Preferences are often defended on the basis of intuitive assumptions about how particular English words trigger our thinking. There is no science behind such assumptions, as far as we know.
 
 You may have a strong personal preference regarding assertion style. It is feasible to support additional assertion styles with this framework. Feel free to open an [issue](/neopragma/cobol-check/issues) to request support for your preferred style, and/or initiate a discussion about it on the [cobol-check forum](https://groups.google.com/g/cobol-check).
 
