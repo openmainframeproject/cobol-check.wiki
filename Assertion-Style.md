@@ -1,0 +1,5 @@
+[[Home]] -> [[User Guide]] -> [[General User Guide]] -> 
+
+Cobol-check supports an "expect" assertion style, similar to [RSpec](https://github.com/rspec/rspec-expectations) for Ruby, [Jasmine](https://www.npmjs.com/package/jasmine-expect) for JavaScript, or the Kotest [Expect Spec](https://kotest.io/docs/framework/testing-styles.html/#expect-spec) style for Kotlin. 
+
+Developers who are accustomed to a particular assertion style when working with other unit test frameworks may want cobol-check to support their preferred style. Developers unfamiliar with unit test frameworks may be surprised at the number of assertion styles that are used in various frameworks. A variety of different assertion styles are possible, and none of them provides any real functionality that the others do not. The differences are a matter of personal preference. Preferences are often defended on the basis of intuitive assumptions about how particular English words trigger our thinking. 
