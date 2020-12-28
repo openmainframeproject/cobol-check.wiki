@@ -15,6 +15,6 @@ Developers who are accustomed to a particular assertion style when working with 
 
 A variety of different assertion styles are possible, and none of them provides any real functionality that the others do not. The differences are a matter of personal preference. Preferences are often defended on the basis of intuitive assumptions about how particular English words trigger our thinking. 
 
-You may have a strong personal preference regarding assertion style. It is feasible to support additional assertion styles with this framework. Feel free to open an [issue](/neopragma/cobol-check/issues) to request support for your preferred style, and/or to initiate a discussion about it on the [cobol-check forum](https://groups.google.com/g/cobol-check).
+You may have a strong personal preference regarding assertion style. It is feasible to support additional assertion styles with this framework. Feel free to open an [issue](/neopragma/cobol-check/issues) to request support for your preferred style, and/or initiate a discussion about it on the [cobol-check forum](https://groups.google.com/g/cobol-check).
 
 However, as it does not affect functionality, and cobol-check is currently at an early stage of development, please understand we will not address requests to support additional assertion styles for some time to come. 
