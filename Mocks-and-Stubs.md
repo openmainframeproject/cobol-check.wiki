@@ -22,22 +22,77 @@ So, a stub looks like this:
 
 ```
     MOCK FILE MY-FILE
-        ON OPEN STATUS IS FILE-NOT-FOUND
     END-MOCK
 ``` 
 
-and a mock looks like this:
+and mocks look like this:
 
 ```
-    MOCK FILE MY-FILE
+    MOCK FILE FIRST-FILE
+        ON OPEN 
+            STATUS IS FILE-NOT-FOUND
+        ON CLOSE
+            STATUS IS NOT-OPEN
+    END-MOCK
+
+    MOCK FILE SECOND-FILE
         ON READ
-            MOVE 'AAAAABBBBBCCCCCDDDDDEEEEE' TO WS-RECORD
+            MOVE 'AAAAABBBBBCCCCCDDDDDEEEEE' TO WS-RECORD-AREA
     END-MOCK
 ```
 
 ## Should we use mocks? 
 
+Proponents of sound software engineering practices often remind us excessive use of mocks in test cases may be an indicator the code under test needs to be refactored. In particular, the code under test is likely to violate the principle of [_Separation of Concerns_](https://en.wikipedia.org/wiki/Separation_of_concerns).
 
+If you want more background information about this topic, Vasily Zukanov provides a good summary of the ongoing debate about mocks in his 2020 article, [To Mock, or Not to Mock, That is the Question](https://www.techyourchance.com/mocks-in-unit-testing/).
 
+Cobol-check is mainly aimed at developers who must support existing Cobol business applications in an IBM mainframe environment. In that context, we are likely to find very large procedural programs designed monolithically. As a practical matter, there will be many situations in which we have no choice but to mock or stub resources that are outside the immediate scope of a unit-level check. 
 
+When our test cases seem to be heavy with mocks, we may take it as a cue to refactor the code under test. We should go ahead and do so if we can, but refactoring may not always be feasible due to limitations in available tooling, time, or organizational constraints. 
 
+Many of those who argue against the use of mocks live in a world where refactoring is well-supported by IDEs and code bases are not so very old that they may contain hidden business logic that is important to the enterprise. These factors are quite different in the mainframe world. So, we think this is not the best context for arguing against the use of mocks. Use mocks as needed, and refactor when you can.
+
+## Lessons from the proof of concept project 
+
+As of this writing, cobol-check does not yet support mocks at all. The current stage of development is to re-implement the basic functionality of the [proof of concept project](https://github.com/neopragma/cobol-unit-test). In some areas, we are implementing the functionality differently than the proof of concept, due to lessons learned. Support for mocks is one of those areas. 
+
+The proof of concept has some issues with respect to mocking files in batch mode. The main issue is storage allocation for file record areas. If the program under test reads a file directly into the area defined in File Control, then storage for that area is allocated when the file is opened. Running the program off-platform, when we mock the file it is never really opened. Memory for that area may or may not be allocated, depending on the compiler. When running on-platform, we know the storage will not be allocated when we mock the file. 
+
+Cobol-check must implement batch file mocks in a way that ensures we have storage allocated for record areas. 
+
+For mocks of CICS commands, the proof of concept tries to identify the specific command by looking at all the arguments. This has proven to be a clumsy way to handle it. Cobol-check will mock the CICS resource, and then allow the user to specify behavior for each access to that resource using syntax like this: 
+
+```
+* This mocks every EXEC CICS READ DATASET command for dataset 'foo'
+
+    MOCK DATASET 'foo' 
+        ON READ  
+            MOVE... 
+            MOVE...
+            SET...
+            etc. 
+    END-MOCK 
+
+* This mocks EXEC CICS READ DATASET 'foo' with a specific key value specified in RIDFLD 
+
+    MOCK DATASET 'foo' 
+        ON READ RIDFLD('keyvalue') 
+            MOVE... 
+            MOVE...
+            SET...
+            etc. 
+    END-MOCK 
+
+* This mocks EXEC CICS READNEXT DATASET 'foo' 
+* Note EXEC CICS STARTBR DATASET 'foo' is also stubbed, because
+* the resource 'foo' is the thing mocked, not just the READNEXT call.
+
+    MOCK DATASET 'foo' 
+        ON READNEXT RIDFLD(WS-FOO-KEY)     
+            MOVE... 
+            MOVE...
+            SET...
+            etc. 
+    END-MOCK 
+```
