@@ -10,7 +10,7 @@ Cobol doesn't have _methods_ in the same sense as object-oriented languages (not
 
 There is some nuanced discussion in the software community about what constitutes a stub vs. a mock. For instance, as of this writing the Wikipedia entry for [Method_stub](https://en.wikipedia.org/wiki/Method_stub) shows an example of a stubbed method that returns the value 28, not zero. This is not "wrong." It reflects the fact the definitions are not firm.
 
-For our purposes, we will keep the definitions very basic. In cobol-check, stubs and mocks are essentially the same. The difference is that a mock includes some behavior (Cobol statements) that a test case wants to happen as part of the conditions surrounding the test. 
+For our purposes, we will keep the definitions very basic. In cobol-check, stubs and mocks are the same. There is only one keyword, MOCK. There is no keyword, STUB. The conceptual difference is that a mock includes some behavior (Cobol statements) that a test case wants to happen as part of the conditions surrounding the test. 
 
 In addition, in cobol-check a mock keeps track of the number of times the code under test invokes it. Our test cases can then check whether the result is as expected, as well as whether the mocked resource has been invoked some particular number of times during test execution. 
 
