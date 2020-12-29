@@ -92,6 +92,10 @@ or
 EXPECT WS-FIELDNAME FALSE
 ```
 
+#### ERR010: Generator.parseTestSuite() empty input stream (testSuiteReader).
+
+The Generator found no data in the test suite input source. This is probably an internal logic error in cobol-check, as the Generator should not be invoked at all when the test suite is empty.
+
 #### INF001: Attempting to load config from _configFilePath_.
 
 Class Config method load() logs this message at the _info_ level just before it tries to load the configuration data. 
