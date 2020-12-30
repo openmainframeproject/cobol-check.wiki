@@ -10,6 +10,10 @@ The Generator caught an IOException trying to read the Cobol source file while m
 
 There was a problem processing the command line arguments passed to the tool. The associated message provides more information. 
 
+#### EmptyTestSuiteException 
+
+The input files(s) or stream(s) for test suite input contained no data. 
+
 #### ExpectedConfigSettingNotFoundException
 
 The config file does not contain an entry that is necessary for correct functioning of the application. The exception will have a message that identifies the path to the config file and the key value it's looking for (message INT002).
