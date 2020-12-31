@@ -107,3 +107,20 @@ Class Config method load() logs this message at the _info_ level just before it 
 #### INF002: Config loaded successfully from _configFilePath_. 
 
 Class Config method load() logs this message on completion of loading and computing the configuration settings.
+
+#### INF003: Cobol-Check starting 
+
+Informational message emitted when Cobol Check starts batch execution. 
+
+#### INF004: Cobol-Check terminating 
+
+Informational message emitted when Cobol Check ends batch execution.
+
+#### INF005: Log level is FATAL | ERROR | WARN | INFO | DEBUG | TRACE
+
+Informational message emitted during batch startup when the log level is INFO or higher.
+
+#### INF006: Configuration settings: production | test | user-defined 
+
+Informational message emitted during batch startup when the log level is INFO or higher. Indicates which configuration file was read. Echoes the value of config.loaded in that config file.
+
