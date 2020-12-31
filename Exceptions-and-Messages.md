@@ -104,6 +104,10 @@ EXPECT WS-FIELDNAME FALSE
 
 The Generator found no data in the test suite input source. This is probably an internal logic error in cobol-check, as the Generator should not be invoked at all when the test suite is empty.
 
+#### ERR011: Test suite input file not found: _filename_. Define in config as test.suite.path or on command line as --test-suite-path.
+
+A test suite file specified in the configuration setting test.suite.path or on the command-line option --test-suite-path was not found. The filename may have been mis-keyed or the file may not be located where specified.
+
 #### INF001: Attempting to load config from _configFilePath_.
 
 Class Config method load() logs this message at the _info_ level just before it tries to load the configuration data. 
