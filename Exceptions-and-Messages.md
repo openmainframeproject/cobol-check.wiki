@@ -22,6 +22,10 @@ The config file does not contain an entry that is necessary for correct function
 
 The Config class caught an IOException while trying to load configuration settings from config.properties. The cause is the IOException.
 
+#### TestSuiteInputFileNotFoundException 
+
+A test suite file specified in the configuration setting test.suite.path or on the command-line option --test-suite-path was not found. The filename may have been mis-keyed or the file may not be located where specified.
+
 ## Exception that should not be seen in the field
 
 This exception is not supposed to be seen by users. It indicates an internal logic error in the application code. It is intended to help with debugging and to provide early warning during testing that we have "broken" something, and assistance with tracking down the cause. 
