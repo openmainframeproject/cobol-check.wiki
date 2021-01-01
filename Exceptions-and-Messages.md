@@ -10,6 +10,10 @@ The Generator caught an IOException trying to read the Cobol source file while m
 
 There was a problem processing the command line arguments passed to the tool. The associated message provides more information. 
 
+#### ConcatenatedTestSuiteIOException
+
+When creating or loading the concatenated test suite file based on multiple test suite input files, an IOException was caught. The cause may be a lack of write permission on the file or a directory in its path, limited space on the output device, or another output file related condition.
+
 #### EmptyTestSuiteException 
 
 The input files(s) or stream(s) for test suite input contained no data. 
@@ -107,6 +111,10 @@ The Generator found no data in the test suite input source. This is probably an 
 #### ERR011: Test suite input file not found: _filename_. Define in config as test.suite.path or on command line as --test-suite-path.
 
 A test suite file specified in the configuration setting test.suite.path or on the command-line option --test-suite-path was not found. The filename may have been mis-keyed or the file may not be located where specified.
+
+#### ERR012: There was a problem creating or writing the concatenated test suite input file: _path_.
+
+Multiple test suite input files are concatenated into a single file which is passed along to the Generator to be merged with the program under test. When an exception occurs during creation of this concatenated file, Cobol Check throws ConcatenatedTestSuiteIOException with this message. The most likely cause is permission settings on the file or a directory on its path. 
 
 #### INF001: Attempting to load config from _configFilePath_.
 
