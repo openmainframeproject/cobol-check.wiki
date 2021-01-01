@@ -140,3 +140,6 @@ Informational message emitted during batch startup when the log level is INFO or
 
 Informational message emitted during batch startup when the log level is INFO or higher. Indicates which configuration file was read. Echoes the value of config.loaded in that config file.
 
+#### INF007: Concatenating test suite input file _path-to-a-test-suite-file_ to _path-to-concatenated-test-suite-file_.
+
+During startup, Cobol Check concatenates test suite input files into a single file to pass along to the Generator. This is an informational message to state which input file is about to be concatenated. In case of problems creating the concatenated file, this message may help with debugging. 
