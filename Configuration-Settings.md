@@ -73,6 +73,8 @@ The relative path on the project classpath (during development) where resource f
 
 Relative and/or absolute paths for test suites to be included in this run. These are concatenated to the end of the list specified in command-line option --test-suite-path. Value can be a colon-delimited list. Globs are not supported!
 
+Note the default value ./ALLTESTS is a filename, not a directory name.
+
 ## "Computed" property 
 
 This not set manually in the properties file. It is computed when the Config class loads the property values at runtime.
