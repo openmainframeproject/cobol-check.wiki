@@ -61,13 +61,17 @@ This is for the tool to check itself to see if it has been initialized as expect
 
 This controls whether cobol-check expands Cobol copybooks in the application under test. In some situations, it may be necessary for cobol-check to expand copybooks, as the merge of test code and production code occurs prior to compilation. See [[Copybook Expansion]] for more information.
 
+#### locale.language, locale.country, locale.variant = (commented out by default)
+
+You can set these to cause the tool to use a different default Locale than the system default, if desired. You can set all three, or language and country, or just language. When omitted, the tool uses the system default Locale for localizing messages on exceptions and log entries.
+
 #### resources.directory = (no default)
 
 The relative path on the project classpath (during development) where resource files are located for cobol-check's own development and testing. Typically this will be a value such as src/main/resources or src/test/resources.
 
-#### locale.language, locale.country, locale.variant = (commented out by default)
+#### test.suite.path = ./ALLTESTS 
 
-You can set these to cause the tool to use a different default Locale than the system default, if desired. You can set all three, or language and country, or just language. When omitted, the tool uses the system default Locale for localizing messages on exceptions and log entries.
+Relative and/or absolute paths for test suites to be included in this run. These are concatenated to the end of the list specified in command-line option --test-suite-path. Value can be a colon-delimited list. Globs are not supported!
 
 ## "Computed" property 
 
