@@ -18,6 +18,10 @@ The value can be any one of the following, case insensitive:
 
 Default is _info_.
 
+#### -t | --test-suite-path 
+
+Path to test suite(s). Can take colon-delimited list. Can take globs.
+
 #### -h | --help 
 
 Displays usage help and does not run the preprocessor.
