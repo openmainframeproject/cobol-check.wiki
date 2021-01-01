@@ -21,7 +21,8 @@ Welcome to the cobol-check wiki!
   * [[IBM zOS Development Guide]]
   * [[Mainframe Glossary]]
 
-* [[Exceptions and Messages]]
+* [[Exceptions]]
+* [[Messages]]
 
 * [[Learning Resources]]
   * [[IBM z/OS Learning Resources]]
