@@ -32,6 +32,7 @@ your-project-root/                                      config settings
       
 ## Example 
 
+```
 project-root/ 
   | 
   +-- cobolcheck/ 
