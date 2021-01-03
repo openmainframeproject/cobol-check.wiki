@@ -10,6 +10,17 @@ Cobol doesn't have _methods_ in the same sense as object-oriented languages (not
 
 There is some nuanced discussion in the software community about what constitutes a stub vs. a mock. For instance, as of this writing the Wikipedia entry for [Method_stub](https://en.wikipedia.org/wiki/Method_stub) shows an example of a stubbed method that returns the value 28, not zero. This is not "wrong." It reflects the fact the definitions are not firm.
 
+## All I/O is stubbed 
+
+Cobol-check replaces all I/O-related Cobol statements with comments in the program under test. You can specify a mock in your test suite when you want specific behavior to occur when the program under test attempts an I/O operation, such as: 
+
+- populating a Working-Storage area with the contents of a fake file record;
+- simulating an I/O error, such as a "file not found" condition; 
+- simulating a successful write operation; or
+- counting the number of times the program under test attempted a particular I/O operation.
+
+You may wonder how you can test against files when we stub all I/O operations. The answer is that tests that operate against files are not "unit" tests; they are functional tests of some sort, but they are at a higher level of abstraction than unit tests. See [[What is a Unit Test?]] for more information.
+
 ## Mocks in cobol-check
 
 For our purposes, we will keep the definitions very basic. In cobol-check, stubs and mocks are the same. There is only one keyword, MOCK. There is no keyword, STUB. The conceptual difference is that a mock includes some behavior (Cobol statements) that a test case wants to happen as part of the conditions surrounding the test. 
