@@ -9,7 +9,7 @@ Cobol-check replaces all I/O-related Cobol statements with comments in the progr
 
 You may wonder how you can test against files when we stub all I/O operations. The answer is that tests that operate against files are not "unit" tests; they are functional tests of some sort, but they are at a higher level of abstraction than unit tests. See [[What is a Unit Test?]] for more information.
 
-You don't need a special tool like cobol-check to run tests against files and databases. 
+You don't need a special tool like cobol-check to run tests against files and databases. Unit-level checking as supported by cobol-check is a missing piece of the puzzle for Cobol, but other levels of checking are already feasible using existing tools. See [[Component ]] for more information.
 
 ## Mocks in cobol-check
 
