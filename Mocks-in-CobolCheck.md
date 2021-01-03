@@ -41,3 +41,17 @@ and mocks look like this:
             MOVE 'AAAAABBBBBCCCCCDDDDDEEEEE' TO WS-RECORD-AREA
     END-MOCK
 ```
+
+## Why use a stub? 
+
+If we stub all I/O statements anyway, then why bother specifying a file mock that doesn't inject any behavior into the program under test? The reason is to use the VERIFY keyword to check the number of accesses to the stubbed resource, like this: 
+
+```
+    MOCK FILE SALES_TAX_FILE 
+        ON READ TALLY ACCESSES 
+    END-MOCK
+    PERFORM 4000-APPLY-SALES-TAX THRU 4999-END 
+    VERIFY SALES_TAX_FILE WAS READ AT LEAST ONCE 
+```
+
+
