@@ -69,11 +69,9 @@ You can set these to cause the tool to use a different default Locale than the s
 
 The relative path on the project classpath (during development) where resource files are located for cobol-check's own development and testing. Typically this will be a value such as src/main/resources or src/test/resources.
 
-#### test.suite.path = ./ALLTESTS 
+#### test.suite.directory = (no default) 
 
-Relative and/or absolute paths for test suites to be included in this run. These are concatenated to the end of the list specified in command-line option --test-suite-path. Value can be a colon-delimited list. Globs are not supported!
-
-Note the default value ./ALLTESTS is a filename, not a directory name.
+The directory under which all test suites are located.
 
 ## "Computed" property 
 
