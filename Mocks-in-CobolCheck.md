@@ -50,8 +50,12 @@ If we stub all I/O statements anyway, then why bother specifying a file mock tha
     MOCK FILE SALES_TAX_FILE 
         ON READ TALLY ACCESSES 
     END-MOCK
+    MOCK FILE ERROR_LOG
+        ON WRITE TALLY ACCESSES
+    END-MOCK
     PERFORM 4000-APPLY-SALES-TAX THRU 4999-END 
     VERIFY SALES_TAX_FILE WAS READ AT LEAST ONCE 
+    VERIFY ERROR-LOG WAS NEVER WRITTEN
 ```
 
 
