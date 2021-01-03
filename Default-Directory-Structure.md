@@ -4,7 +4,7 @@ Cobol-check makes a copy of the program under test and inserts test code into th
 
 You can organize your source code however you please. Tell cobol-check where to find your Cobol source programs and copybooks using config settings _application.source.directory_ and _application.copybook.directory_. 
 
-Cobol-check expects to find all the testsuites under the same directory. Tell cobol-check what this directory is using config sessing _test.suite.path_. 
+Cobol-check expects to find all the testsuites under the same directory. Tell cobol-check what this directory is using config setting _test.suite.path_. 
 
 Under the directory specified as _test.suite.path_, cobol-check expects to find subdirectories named after the programs you will test. For example, if you have a program named ABCXYZ4 and you specified _test.suite.path=mytests_, then cobol-check will look for testsuites pertaining to program ABCXYZ4 under directory _project-root/mytests/ABCXYZ4_. 
 
