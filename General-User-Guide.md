@@ -10,6 +10,7 @@ This section provides general information about unit testing and covers informat
 * [[How cobol-check works]] 
 * [[Assertion Style]]
 * [[Mocks and Stubs]]
+  * [[What are Mocks and Stubs?]] 
 * [[Configuration Settings]]
 * Command-line options - please see platform-specific guides
 * [[Copybook Expansion]]
