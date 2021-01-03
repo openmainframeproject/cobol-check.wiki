@@ -4,9 +4,9 @@ Cobol-check makes a copy of the program under test and inserts test code into th
 
 You can organize your source code however you please. Tell cobol-check where to find your Cobol source programs and copybooks using config settings _application.source.directory_ and _application.copybook.directory_. 
 
-Cobol-check expects to find all the testsuites under the same directory. Tell cobol-check what this directory is using config setting _test.suite.path_. 
+Cobol-check expects to find all the testsuites under the same directory. Tell cobol-check what this directory is using config setting _test.suite.directory_. 
 
-Under the directory specified as _test.suite.path_, cobol-check expects to find subdirectories named after the programs you will test. For example, if you have a program named ABCXYZ4 and you specified _test.suite.path=mytests_, then cobol-check will look for testsuites pertaining to program ABCXYZ4 under directory _project-root/mytests/ABCXYZ4_. 
+Under the directory specified as _test.suite.directory_, cobol-check expects to find subdirectories named after the programs you will test. For example, if you have a program named ABCXYZ4 and you specified _test.suite.directory=mytests_, then cobol-check will look for testsuites pertaining to program ABCXYZ4 under directory _project-root/mytests/ABCXYZ4_. 
 
 ```
 your-project-root/                                      config settings
@@ -23,7 +23,7 @@ your-project-root/                                      config settings
   |                 |
   |                 +-- PROGRAM2.CBL
   |
-  +-- your-test-src-tree/                            <- test.suite.path (or --test-suite-path option)
+  +-- your-test-src-tree/                            <- test.suite.directory
         |
         +-- PROGRAM1/ 
         |     | 
@@ -69,7 +69,7 @@ project-root/
         |       
         +--test/  
              |
-             +-- cobol/                         <- test.suite.path = src/test/cobol
+             +-- cobol/                         <- test.suite.directory = src/test/cobol
                    | 
                    +-- PROGRAM1/ 
                    |     |
