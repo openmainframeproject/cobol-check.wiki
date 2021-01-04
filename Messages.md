@@ -86,6 +86,10 @@ An IOException was thrown during Files.walkFileTree() when the TestSuiteConcaten
 
 An IOException was thrown while reading test suite files under directory _test_suite_directory. This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
 
+#### ERR015: TestSuiteConcatenator.concatenateTestSuites() caught IOException while converting the concatenated testsuite file from WRITER to READER.
+
+An IOException was thrown while creating a concatenated testsuite file. This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
+
 ### WRNxxx
 
 #### WRN001: No test suite directory for program %1$s was found under directory %2$s.
