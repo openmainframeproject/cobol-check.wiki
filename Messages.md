@@ -82,6 +82,10 @@ Multiple test suite input files are concatenated into a single file which is pas
 
 An IOException was thrown during Files.walkFileTree() when the TestSuiteConcatenator is looking for test suite files that match an argument passed on the --tests command-line option. This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
 
+#### ERR014: TestSuiteConcatenator.concatenateTestSuites() caught IOException while reading testsuite files under directory _test_suite_directory_.
+
+An IOException was thrown while reading test suite files under directory _test_suite_directory. This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
+
 ### WRNxxx
 
 #### WRN001: No test suite directory for program %1$s was found under directory %2$s.
