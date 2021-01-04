@@ -74,6 +74,24 @@ A test suite file specified in the configuration setting test.suite.path or on t
 
 Multiple test suite input files are concatenated into a single file which is passed along to the Generator to be merged with the program under test. When an exception occurs during creation of this concatenated file, Cobol Check throws ConcatenatedTestSuiteIOException with this message. The most likely cause is permission settings on the file or a directory on its path. 
 
+#### WRN001: No test suite directory for program %1$s was found under directory %2$s.
+
+A program name was specified in command-line option --programs for which a corresponding subdirectory does not exist under the test suite directory given in config option test.suite.directory. 
+
+For example, if you specify this config setting:
+
+```
+test.suite.directory = src/test/cobol
+```
+
+and execute cobol-check with this command line:
+
+```
+cobolcheck -p ALPHA 
+``` 
+
+then cobol-check will look for test suite files in a directory named [project-root]/src/test/cobol/ALPHA.
+
 #### INF001: Attempting to load config from _configFilePath_.
 
 Class Config method load() logs this message at the _info_ level just before it tries to load the configuration data. 
