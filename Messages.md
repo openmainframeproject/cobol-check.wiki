@@ -98,6 +98,10 @@ cobolcheck -p ALPHA
 
 then cobol-check will look for test suite files in a directory named [project-root]/src/test/cobol/ALPHA.
 
+#### WRN002: No test suite files were found under directory [directory-name] 
+
+A test suite subdirectory was found for a program name given in command-line option --programs, but it contained no test suite files that matched the filename glob given in --tests, or no test suite files at all if the --tests option was not given on the command line. 
+
 ### INFxxx
 
 #### INF001: Attempting to load config from _configFilePath_.
