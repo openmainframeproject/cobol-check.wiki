@@ -4,6 +4,10 @@ By default, configuration settings are in a file named config.properties located
 
 ## Keys and values 
 
+#### application.copybook.directory = path
+
+The path to the root directory where copybooks for the application under test are located. In _config.properties_ this points to the user's application copybooks. Can be an absolute path (starting with /) or a relative path starting at the project root directory. In _testconfig.properties_ it points to the copybooks used in cobol-check's own test suite.
+
 #### application.copybook.filename.suffix = none 
 
 If the application copybook filenames have a suffix, specify it here without the period. 
@@ -41,9 +45,14 @@ or
 application.source.directory = C:\Users\myuser\Documents\myapp\src\main\cobol\com\foo\bar\app\copy
 ```
 
-#### application.copybook.directory = path
+#### application.source.filename.suffix = _none_
 
-The path to the root directory where copybooks for the application under test are located. In _config.properties_ this points to the user's application copybooks. Can be an absolute path (starting with /) or a relative path starting at the project root directory. In _testconfig.properties_ it points to the copybooks used in cobol-check's own test suite.
+If the downloaded application source files are stored on your local system with a filename suffix, specify the suffix here without the perior or dot. The value is case-sensitive. Example: 
+
+```
+application.source.filename.suffix = CBL
+```
+
 
 #### cobolcheck.copybook.directory = copybooks 
 
