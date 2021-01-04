@@ -78,6 +78,10 @@ A test suite file specified in the configuration setting test.suite.path or on t
 
 Multiple test suite input files are concatenated into a single file which is passed along to the Generator to be merged with the program under test. When an exception occurs during creation of this concatenated file, Cobol Check throws ConcatenatedTestSuiteIOException with this message. The most likely cause is permission settings on the file or a directory on its path. 
 
+#### ERR013: TestSuiteConcatenator.concatenateTestSuites() caught IOException while processing _test_suite_glob_.
+
+An IOException was thrown during Files.walkFileTree() when the TestSuiteConcatenator is looking for test suite files that match an argument passed on the --tests command-line option. This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
+
 ### WRNxxx
 
 #### WRN001: No test suite directory for program %1$s was found under directory %2$s.
