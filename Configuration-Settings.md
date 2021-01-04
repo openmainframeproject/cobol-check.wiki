@@ -15,7 +15,7 @@ If the application copybook filenames have a suffix, specify it here without the
 Example:
 
 ```
-application.copybook.filename.suffix = CBL
+application.copybook.filename.suffix = CPY
 ```
 
 The default is _none_, and if the property is not present in the config file cobol-check will assume "none".
