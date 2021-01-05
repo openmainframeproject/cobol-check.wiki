@@ -118,6 +118,9 @@ This "should not" (magic words) be possible unless a modification to the cobol-c
 
 This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
 
+#### ERR023: Process failed to start with arguments: _scriptname_, _programname_.
+
+A ProcessLauncher instance tried to start an OS process as defined in config setting xxxx.process, passing the name of the script and the name of the test program to be compiled and executed, but the process could not be started. This may be caused by a mis-named config setting, a script file in a different directory than specified in config setting cobolcheck.script.directory, a permissions problem, or a programming error. 
 
 ### WRNxxx
 
