@@ -8,5 +8,19 @@ The cobol-check DSL is _mostly_ free-form, except that you place an asterisk in 
 
 When the pre-processor interprets test suite input files, it reads them character-by-character rather than line-by-line. That means you have a degree of freedom for source format. In particular, it means you needn't worry about writing continuation lines for long alphanumeric literals. The pre-processor will insert those lines into the test program source in the appropriate way. You can code long, descriptive names for test suites and test cases without worrying about over-running column 72. 
 
+Most of the sample code is written in uppercase letters. This is not required. These are equivalent: 
+
+```
+           TestCase "When message type is greeting it returns 'Hello, World!'"
+           SET MESSAGE-IS-GREETING TO TRUE
+           PERFORM 2000-SPEAK
+           Expect WS-GREETING To Be "Hello, World     !"
+
+           testCASE "When message type is farewell it returns See you later, alligator!"
+           SET MESSAGE-IS-FAREWELL TO TRUE
+           PERFORM 2000-SPEAK
+           expect WS-FAREWELL to be "See you later, alligator!"
+```
+
 More info TBD.
 
