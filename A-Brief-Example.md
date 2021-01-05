@@ -87,7 +87,7 @@ The second sample test case also follows the _Arrange-Act-Assert_ pattern. In th
                END-MOCK    
 ```
 
-To set up this test case, cobol-check replaces the code that opens file INPUT-FILE with the two lines shown between MOCK and END-MOCK. 
+To set up this test case, cobol-check comments the code that opens file INPUT-FILE and moves '35' to the file status item.  
 
 The _Act_ step consists of this code: 
 
