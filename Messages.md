@@ -94,6 +94,18 @@ An IOException was thrown while creating a concatenated testsuite file. This "sh
 
 An IOException was thrown while creating the WRITER to create the test copy of program _programname_. This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression. 
 
+#### ERR017: Driver caught IOException while closing the WRITER for test program _programname_ after returning from merge.
+
+An IOException was thrown when the Driver attempted to close the WRITER it had just written to. This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
+
+#### ERR018: Driver caught IOException attempting to create READER for the program under test _programname_.
+
+An IOException was thrown when the Driver attempted to create a READER to read the source of the program under test. This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
+
+#### ERR019: 
+
+ This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
+
 
 ### WRNxxx
 
