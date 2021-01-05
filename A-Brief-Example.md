@@ -110,7 +110,7 @@ Test cases can contain an arbitrary amount of code consisting of standard Cobol 
 
 ### Notes
 
-The precompiler recognizes certain keywords and substitutes test code, so that you need not code a lot of boilerplate code manually. Please see the wiki for syntax details.
+The precompiler recognizes certain keywords and substitutes test code, so that you need not write a lot of boilerplate code manually. Clearly, you could write equivalent code in plain Cobol. We believe there is value in the DSL as it makes the test cases shorter and more revealing of their intent than the equivalent code in plain Cobol. Please see the wiki for syntax details.
 
 TESTSUITE - Provides a description for a series of test cases. The description is echoed in the output from the test run.
 
