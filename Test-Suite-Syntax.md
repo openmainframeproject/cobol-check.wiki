@@ -8,6 +8,10 @@ The cobol-check DSL is _mostly_ free-form, except that you place an asterisk in 
 
 When the pre-processor interprets test suite input files, it reads them character-by-character rather than line-by-line. That means you have a degree of freedom for source format. In particular, it means you needn't worry about writing continuation lines for long alphanumeric literals. The pre-processor will insert those lines into the test program source in the appropriate way. You can code long, descriptive names for test suites and test cases without worrying about over-running column 72. 
 
+## Capitalization
+
+Cobol-check is case-agnostic.
+
 Most of the sample code is written in uppercase letters. This is not required. These are equivalent: 
 
 ```
