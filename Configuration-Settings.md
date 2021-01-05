@@ -62,6 +62,10 @@ The relative path starting from resources.directory where the cobol-check copybo
 
 Prefix for field names and paragraph names in the test management code that cobol-check inserts into programs to be tested. The default is "UT". If this conflicts with names in the programs to be tested, you can override it with a value you specify here. The value of cobolcheck.prefix will be used in COPY REPLACING statements when cobol-check inserts its test management code into the program under test.
 
+#### cobolcheck.test.program.suffix = T.CBL 
+
+For each program under test in a given run, cobol-check creates a copy of the program with test code inserted into it. The value specified here is appended to the original program name to produce the test program name. E.g., given suffix "T.CBL" the generated test program for production program ABCXYZ4 will be ABCXYZ4T.CBL.
+
 #### config.loaded = production | test
 
 This is for the tool to check itself to see if it has been initialized as expected. In _config.properties_ this will be set to _production_. In _testconfig.properties_ it will be set to _test_. Users who create additional environments where cobol-check needs to run are free to define any value they wish for this property. 
