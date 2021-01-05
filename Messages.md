@@ -102,9 +102,21 @@ An IOException was thrown when the Driver attempted to close the WRITER it had j
 
 An IOException was thrown when the Driver attempted to create a READER to read the source of the program under test. This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
 
-#### ERR019: 
+#### ERR019: Driver caught IOException while walking the testsuite directory tree for the program under test _programname_.
 
- This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
+This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
+
+#### ERR020: LinuxProcessLauncher was invoked without a test program name.
+
+This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
+
+#### ERR021: No script name found in config for key %1$s.
+
+This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
+
+#### ERR022: No script directory name found in config for key %1$s.
+
+This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
 
 
 ### WRNxxx
