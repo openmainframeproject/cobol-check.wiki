@@ -90,6 +90,11 @@ An IOException was thrown while reading test suite files under directory _test_s
 
 An IOException was thrown while creating a concatenated testsuite file. This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression.
 
+#### ERR016: Driver.prepareInputAndOutputFiles() caught IOException while creating the WRITER to produce the test program for _programname_.
+
+An IOException was thrown while creating the WRITER to create the test copy of program _programname_. This "should not" (magic words) be possible unless a modification to the cobol-check code caused a regression. 
+
+
 ### WRNxxx
 
 #### WRN001: No test suite directory for program %1$s was found under directory %2$s.
