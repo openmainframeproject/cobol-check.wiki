@@ -24,14 +24,13 @@ When copybook expansion is needed, users can specify the following configuration
 
 ```
 copybook.expansion = true 
-copybook.library = full-path-to-the-application's-copybooks
+application.copybook.directory = path-to-the-application's-copybooks
 ``` 
 
 By default, cobol-check will assume:
 
 ```
 copybook.expansion = false 
-copybook.library = (not used)
 ```
 
 ## Pseudo-text replacement is supported
