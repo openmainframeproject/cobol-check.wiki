@@ -19,6 +19,7 @@ This section provides general information about unit testing and covers informat
 * Command-line options - please see platform-specific guides
 * [[Copybook Expansion]]
 * [[Common Test Case Patterns]]
+* [[Test Suite Syntax]]
 
 
 
