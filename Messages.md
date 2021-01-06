@@ -175,3 +175,12 @@ Informational message emitted during batch startup when the log level is INFO or
 #### INF007: Concatenating test suite input file _path-to-a-test-suite-file_ to _path-to-concatenated-test-suite-file_.
 
 During startup, Cobol Check concatenates test suite input files into a single file to pass along to the Generator. This is an informational message to state which input file is about to be concatenated. In case of problems creating the concatenated file, this message may help with debugging. 
+
+#### INF008: About to launch process: _processname_, _programname_ 
+
+The Driver is about to launch an OS process to compile and execute a test program.  
+
+#### INF009: Process _processname_ ended with exit code _exitcode_.
+
+The OS process to compile and execute a test program has finished. Exit code 0 (zero) means all test cases passed. Exit code 4 means at least one test case failed. Any other value indicates an error and should be investigated.
+
