@@ -178,7 +178,7 @@ During startup, Cobol Check concatenates test suite input files into a single fi
 
 #### INF008: About to launch process: _processname_, _programname_ 
 
-The Driver is about to launch an OS process to compile and execute a test program.  
+The Driver is about to launch an OS process to compile and execute a test program that the Generator produced by merging testsuites with the program to be tested.
 
 #### INF009: Process _processname_ ended with exit code _exitcode_.
 
