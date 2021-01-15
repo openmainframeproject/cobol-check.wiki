@@ -27,7 +27,7 @@ Despite supporting some object-oriented features in recent releases, Cobol is fu
 
 Experience has also shown that developers will set aside a tool they find cumbersome or confusing, as they want to focus their efforts on solving problems and not on wrangling tools. 
 
-With that in mind, cobol-check asks developers to write test cases in Cobol-like syntax. They need no other tooling and no other work to create and maintain test suites. Test cases look similar to the following: 
+With that in mind, cobol-check asks developers to write test cases in a Cobol-like syntax. They need no other tooling and no other work to create and maintain test suites. Test cases look similar to the following: 
 
 ```
            TESTSUITE
