@@ -44,7 +44,7 @@ With that in mind, cobol-check asks developers to write test cases in Cobol-like
            SET MESSAGE-IS-FAREWELL TO TRUE
            MOVE "James" TO WS-FRIEND
            PERFORM 2000-SPEAK
-           EXPECT WS-FAREWELL TO BE "See you later, James!"    
+           EXPECT WS-FAREWELL TO BE "Goodbye, James!"    
 ```
 
 The tool emits output that looks like this:
@@ -54,7 +54,7 @@ TESTSUITE:
 Greeting includes the user name when it is provided
      PASS:   1. When message type is greeting it returns Hello, James!                          
 **** FAIL:   2. When message type is farewell it returns Goodbye, James!                        
-    EXPECTED <See you later, James!>, WAS <See you later, James    !>
+    EXPECTED <Goodbye, James!>, WAS <See you later, James!>
  
   2 TEST CASES WERE EXECUTED
   1 PASSED
