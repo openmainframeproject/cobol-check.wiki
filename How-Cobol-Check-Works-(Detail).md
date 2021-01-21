@@ -43,6 +43,15 @@ project-root/
               +-- testfile2-2 
 ```
 
+Optionally, you can set different values in ```config.properties``` to control where cobol-check looks for files: 
+
+``` 
+application.source.directory 
+application.
+test.suite.directory
+```
+
+
 
 ## Cobol coding styles 
 
