@@ -10,6 +10,40 @@ Test suites are coded in a Cobol-like DSL (domain-specific language) that is mea
 ![cobol-check-diagram](https://user-images.githubusercontent.com/3238886/103220362-4fe03c80-48dd-11eb-977c-6108551b0c46.png)
 
 
+## Convention over configuration 
+
+The simplest way to set up downloaded programs for testing is to place them in the directories where cobol-check expects to find them by default.  
+
+``` 
+project-root/ 
+  |
+  +-- src/main/cobol/
+  |     |
+  |     +-- copy/         <- copybooks
+  |     | 
+  |     +-- program1/ 
+  |     |     |
+  |     |     +-- program1.cbl 
+  |     +-- PROGRAM2/ 
+  |           |
+  |           +-- PROGRAM2.CBL 
+  |
+  +-- src/test/cobol/ 
+        |
+        +-- program1/ 
+        |     |
+        |     +-- testfile1-1  
+        |     | 
+        |     +-- testfile1-2 
+        |
+        +-- PROGRAM2/ 
+              |
+              +-- testfile2-1  
+              | 
+              +-- testfile2-2 
+```
+
+
 ## Cobol coding styles 
 
 One of the strengths of the IBM zSeries family of computers and the z/OS operating system is backward compatibility. However, a downside to backward compatibility is that organizations have not usually kept their Cobol code up to date as the language has evolved over the years. As a result, we find every style of Cobol source code that has ever existed still in production in most large organizations.
