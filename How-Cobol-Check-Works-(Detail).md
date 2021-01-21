@@ -9,6 +9,15 @@ Test suites are coded in a Cobol-like DSL (domain-specific language) that is mea
 
 ![cobol-check-diagram](https://user-images.githubusercontent.com/3238886/103220362-4fe03c80-48dd-11eb-977c-6108551b0c46.png)
 
+
+## Cobol coding styles 
+
+One of the strengths of the IBM zSeries family of computers and the z/OS operating system is backward compatibility. However, a downside to backward compatibility is that organizations have not usually kept their Cobol code up to date as the language has evolved over the years. As a result, we find every style of Cobol source code that has ever existed still in production in most large organizations.
+
+In addition, mainframes are used in very large organizations, both public and private, in which privacy and security are high priorities. The working environment of mainframe programmers has been "closed" as opposed to the "open" world of the Internet and Open Source. A result of that is different coding conventions and norms were developed in different organizations. 
+
+Any tool intended for general use with existing Cobol source programs has to be able to handle any and all possible Cobol coding conventions. It is not acceptable for us to require the user to change their source code to accommodate any particular coding style. This means cobol-check has to work with variations in case and handle programs that have a period at the end of each sentence as well as those that have a period only at the end of each paragraph or only at the end of the Procedure Division. 
+
 ## All batch I/O is stubbed 
 
 Consistent with the guideline that a _unit test_ or _microtest_ does not touch any files or databases (or indeed _any_ external dependencies of the code under test), Cobol Check removes all I/O-related code from the program under test. As test cases may refer to data items defined in the File Section, Working-Storage Section, Local-Storage Section, or Linkage Section that describe record layouts, we must ensure such data items are accessible to the generated test program at run time. 
