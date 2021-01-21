@@ -15,7 +15,26 @@ Consistent with the guideline that a _unit test_ or _microtest_ does not touch a
 
 ### Environment Division, Input-Output Section
 
-The Select clause of the File-Control paragraph specifies the internal and external identifiers of each file. Cobol-check does not need the external identifier, as no actual file I/O will occur during a test run. However, we need to capture the internal name as well as the name of the FILE STATUS data item for each file. Test cases may refer to the File Status item to set preconditions, to check expected results, or to specify the behavior of mocks. 
+The Select clause of the File-Control paragraph specifies the internal and external identifiers of each file. It has contents like this: 
+
+```
+       FILE-CONTROL.
+           SELECT INPUT-FILE ASSIGN TO INFILE
+               ORGANIZATION SEQUENTIAL
+               ACCESS MODE SEQUENTIAL
+               FILE STATUS INPUT-FILE-STATUS.
+           SELECT
+               OUTPUT-FILE
+               ASSIGN TO OUTFILE
+               ORGANIZATION SEQUENTIAL
+               ACCESS MODE SEQUENTIAL
+               FILE STATUS IS
+                   OUTPUT-FILE-STATUS.
+```
+
+Cobol-check does not need the external identifier, as no actual file I/O will occur during a test run. However, we need to capture the internal name as well as the name of the FILE STATUS data item for each file. Test cases may refer to the File Status item to set preconditions, to check expected results, or to specify the behavior of mocks. 
+
+When working on the parsing logic, bear in mind the File Status sentence may or may not include the word "is," and may or may not be coded on a single source line. The Select sentence may also be coded across multiple source lines.
 
 In most programs, the File Status item will be coded in the Working-Storage Section of the Data Division. However, in some cases a program may not have a Working-Storage Section, and the File Status item may be coded in the Local-Storage Section or Linkage Section. In such cases, cobol-check inserts a Working-Storage Section header and copies the File Status item there. 
 
@@ -72,5 +91,5 @@ In addition, some programs will use lower-case or mixed-case. Cobol-check must r
 
 We copy these definitions into the Working-Storage Section of the generated test program. Storage is allocated for the Working-Storage area when the program is loaded. If the program under test has no Working-Storage Section, cobol-check adds the Working-Storage header. 
 
-For recursive programs that have Local-Storage but not Working-Storage, it is safe to add a Working-Storage Section because the purpose of cobol-check is to exercise individual paragraphs. Cobol-check will not run the entire program recursively, so the behavior of a paragraph under test will not be any different when the data items it refers to are located in the Working-Storage Section. 
+For recursive programs that have Local-Storage but not Working-Storage, it is safe to add a Working-Storage Section because the purpose of cobol-check is to exercise individual paragraphs. Cobol-check will not run the entire program recursively, so the behavior of a paragraph under test will not be any different when the data items it refers to are located in the Working-Storage Section. The only difference between Working-Storage and Local-Storage is that memory for Local-Storage is allocated separately for each invocation of a recursive program. The program will not be loaded that way during unit test runs. 
 
