@@ -20,6 +20,10 @@ Any tool intended for general use with existing Cobol source programs has to be 
 
 Cobol-check cannot have an "opinion" about any of these differences in coding style. It cannot overlook any tokens when parsing a source program because of such differences in style.
 
+## Copybook expansion 
+
+Cobol-check generates the test copy of the program under test before the Cobol compiler runs. That means Copy statements are not expanded at the time cobol-check parses the source code. For many test suites, this will cause no issues. However, if a test case refers to a data item that is defined in a copybook, or exercises code that is defined in a copybook, cobol-check needs those copybooks expanded prior to compilation. This is the reason for the copybook expansion option in config.properties. 
+
 ## All batch I/O is stubbed 
 
 Consistent with the guideline that a _unit test_ or _microtest_ does not touch any files or databases (or indeed _any_ external dependencies of the code under test), Cobol Check removes all I/O-related code from the program under test. As test cases may refer to data items defined in the File Section, Working-Storage Section, Local-Storage Section, or Linkage Section that describe record layouts, we must ensure such data items are accessible to the generated test program at run time. 
