@@ -53,3 +53,7 @@ application.copybook.filename.suffix
 test.suite.directory
 ```
 
+## Testing a subprogram 
+
+To test a subprogram, it is necessary for the user to write a trivial driver (a main program) to call the subprogram. Cobol-check does not attempt to build a driver automatically or to deal with the Linkage Section in any special way. That level of manipulation of the code under test might result in unintended behaviors that yield unreliable test results. 
+
