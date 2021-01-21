@@ -1,0 +1,76 @@
+[[Home]] -> [[Development Guide]] -> [[General Development Guide Guide]] -> 
+
+Cobol-check runs as a precompiler. It merges the source code of the program under test with one or more test suites and test case management logic to produce a copy of the program under test that has all the test code embedded in it. The copy is then compiled and executed. 
+
+Test case management code is inserted at the top of the Procedure Division of the program under test. It executes selected paragraphs within the program under test, as called-for in the test cases. In that way, cobol-check is able to exercise individual paragraphs without running the entire program. 
+
+Test suites are coded in a Cobol-like DSL (domain-specific language) that is meant to be intuitive for Cobol programmers. Thus, test case syntax looks different from test cases written for xUnit-style frameworks in other programming languages. This is not an xUnit-style framework, as that approach will not work for mainframe-based procedural languages. 
+
+
+![cobol-check-diagram](https://user-images.githubusercontent.com/3238886/103220362-4fe03c80-48dd-11eb-977c-6108551b0c46.png)
+
+## All batch I/O is stubbed 
+
+Consistent with the guideline that a _unit test_ or _microtest_ does not touch any files or databases (or indeed _any_ external dependencies of the code under test), Cobol Check removes all I/O-related code from the program under test. As test cases may refer to data items defined in the File Section, Working-Storage Section, Local-Storage Section, or Linkage Section that describe record layouts, we must ensure such data items are accessible to the generated test program at run time. 
+
+### Environment Division, Input-Output Section
+
+The Select clause of the File-Control paragraph specifies the internal and external identifiers of each file. Cobol-check does not need the external identifier, as no actual file I/O will occur during a test run. However, we need to capture the internal name as well as the name of the FILE STATUS data item for each file. Test cases may refer to the File Status item to set preconditions, to check expected results, or to specify the behavior of mocks. 
+
+In most programs, the File Status item will be coded in the Working-Storage Section of the Data Division. However, in some cases a program may not have a Working-Storage Section, and the File Status item may be coded in the Local-Storage Section or Linkage Section. In such cases, cobol-check inserts a Working-Storage Section header and copies the File Status item there. 
+
+### Data Division, File Section 
+
+Storage is allocated for data items coded in the File Section when each file is opened. As we are stubbing I/O operations, the files will never be opened during a test run. Therefore, cobol-check must copy the source lines for any 01-level (and subordinate) data items coded under an FD statement into a part of the program that is guaranteed to have storage allocated at run time. 
+
+The File Section may contain entries that look like these examples: 
+
+```
+       FD  INPUT-FILE
+       . . .
+       01  INPUT-RECORD           PIC X(40).
+```
+
+```
+       FD  INPUT-FILE
+       . . .
+       01  INPUT-RECORD.
+           05 INPUT-FIELD         PIC X(20). 
+       etc.    
+```
+
+```
+       FD  INPUT-FILE
+       . . .
+       01  INPUT-RECORD.
+           COPY INREC. 
+```
+
+```
+       FD  INPUT-FILE
+       . . .
+       01  INPUT-RECORD.
+           COPY INREC REPLACING ==:A:== BY ==IN-==.
+```
+
+```
+       FD  INPUT-FILE
+       . . .
+       01  INPUT-RECORD.
+           COPY INREC REPLACING ==:A:== BY ==IN-==.
+       01  ALT-RECORD REDEFINES INPUT-RECORD.
+           COPY INREC REPLACING ==:A:== BY ==ALT-==. 
+```
+
+```
+       FD  INPUT-FILE
+       . . .
+       COPY INREC.
+```
+
+In addition, some programs will use lower-case or mixed-case. Cobol-check must recognize and handle all these variations gracefully. 
+
+We copy these definitions into the Working-Storage Section of the generated test program. Storage is allocated for the Working-Storage area when the program is loaded. If the program under test has no Working-Storage Section, cobol-check adds the Working-Storage header. 
+
+For recursive programs that have Local-Storage but not Working-Storage, it is safe to add a Working-Storage Section because the purpose of cobol-check is to exercise individual paragraphs. Cobol-check will not run the entire program recursively, so the behavior of a paragraph under test will not be any different when the data items it refers to are located in the Working-Storage Section. 
+
