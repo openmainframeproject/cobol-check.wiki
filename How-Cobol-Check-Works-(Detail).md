@@ -104,5 +104,5 @@ For recursive programs that have Local-Storage but not Working-Storage, it is sa
 
 ### Procedure Division 
 
-All batch I/O statements are commented out. 
+All batch I/O statements are commented out. The statements are propagated to the generated test program in case something unexpected happens and the user wants to review the generated code. 
 
