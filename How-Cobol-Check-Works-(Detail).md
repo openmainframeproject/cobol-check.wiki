@@ -20,10 +20,6 @@ Any tool intended for general use with existing Cobol source programs has to be 
 
 Cobol-check cannot have an "opinion" about any of these differences in coding style. It cannot overlook any tokens when parsing a source program because of such differences in style.
 
-## Testing a subprogram 
-
-To test a subprogram, it is necessary for the user to write a trivial driver (a main program) to call the subprogram. Cobol-check does not attempt to build a driver automatically or to deal with the Linkage Section in any special way. That level of manipulation of the code under test might result in unintended behaviors that yield unreliable test results. 
-
 ## Copybook expansion 
 
 Cobol-check generates the test copy of the program under test before the Cobol compiler runs. That means Copy statements are not expanded at the time cobol-check parses the source code. For many test suites, this will cause no issues. However, if a test case refers to a data item that is defined in a copybook, or exercises code that is defined in a copybook, cobol-check needs those copybooks expanded prior to compilation. This is the reason for the ```copybook-expansion``` option in config.properties. 
