@@ -8,7 +8,7 @@ This section provides general information about unit testing and covers informat
   * [[What is a Unit Test?]]
   * [[Refactoring for Testability]]
 * [[Default Directory Structure]]
-* [[How cobol-check works]] 
+* [[How Cobol Check Works (Overview)]] 
 * [[Assertion Style]]
 * [[Mocks and Stubs]]
   * [[What are Mocks and Stubs?]] 
