@@ -32,7 +32,7 @@ The Select clause of the File-Control paragraph specifies the internal and exter
                    OUTPUT-FILE-STATUS.
 ```
 
-Cobol-check does not need the external identifier, as no actual file I/O will occur during a test run. However, we need to capture the internal name as well as the name of the FILE STATUS data item for each file. Test cases may refer to the File Status item to set preconditions, to check expected results, or to specify the behavior of mocks. 
+Cobol-check does not need the external identifier, as no actual file I/O will occur during a test run. However, we need to capture the internal name as well as the name of the File Status data item for each file. Test cases may refer to the File Status item to set preconditions, to check expected results, or to specify the behavior of mocks. 
 
 When working on the parsing logic, bear in mind the File Status sentence may or may not include the word "is," and may or may not be coded on a single source line. The Select sentence may also be coded across multiple source lines.
 
