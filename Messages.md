@@ -10,7 +10,9 @@ Messages prefixed with "ERR" cause the tool to stop.
 - [WRN messages](#WRNxxx)
 - [INF messages](#INFxxx)
 
-### ERRxxx
+### ERRxxx 
+
+Cobol Check halts 
 
 #### ERR001: _variableName_ is null on entry to _classname_._methodName_() method.
 
@@ -122,7 +124,13 @@ This "should not" (magic words) be possible unless a modification to the cobol-c
 
 A ProcessLauncher instance tried to start an OS process as defined in config setting xxxx.process, passing the name of the script and the name of the test program to be compiled and executed, but the process could not be started. This may be caused by a mis-named config setting, a script file in a different directory than specified in config setting cobolcheck.script.directory, a permissions problem, or a programming error. 
 
-### WRNxxx
+#### ERR024: Generator.insertExpandedCopyStatements() copyTokens list is empty or 1st entry is not COPY. 
+
+This cannot be caused by user error. It indicates logic in the Generator class has a regression. When the Generator encounters a COPY statement under an FD in the program under test, it expands the copybook and copies the source lines to Working-Storage. This message means the method that performs the copy expansion was called with a list of tokens (from the source line(s) containing the COPY statement) that is empty or whose first entry is not the word, "COPY". Report this to the project maintainers. 
+
+### WRNxxx 
+
+Cobol-check does not halt, but it may not be doing what you think it's doing. 
 
 #### WRN001: No test suite directory for program %1$s was found under directory %2$s.
 
