@@ -102,3 +102,7 @@ We copy these definitions into the Working-Storage Section of the generated test
 
 For recursive programs that have Local-Storage but not Working-Storage, it is safe to add a Working-Storage Section because the purpose of cobol-check is to exercise individual paragraphs. Cobol-check will not run the entire program recursively, so the behavior of a paragraph under test will not be any different when the data items it refers to are located in the Working-Storage Section. The only difference between Working-Storage and Local-Storage is that memory for Local-Storage is allocated separately for each invocation of a recursive program. The program will not be loaded that way during unit test runs. 
 
+### Procedure Division 
+
+All batch I/O statements are commented out. 
+
