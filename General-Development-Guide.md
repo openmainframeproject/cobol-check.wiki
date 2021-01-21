@@ -1,7 +1,7 @@
 [[Home]] -> [[Development Guide]]
 
 * [[Design Goals]]
-* [[How Cobol Check Works - Detail]]
+* [[How Cobol Check Works (Detail)]]
 * [[Contributing]]
 * [[Issues and Commit Messages]]
 * [[Tips and Suggestions]]
