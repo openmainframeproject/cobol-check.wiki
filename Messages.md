@@ -128,6 +128,10 @@ A ProcessLauncher instance tried to start an OS process as defined in config set
 
 This cannot be caused by user error. It indicates logic in the Generator class has a regression. When the Generator encounters a COPY statement under an FD in the program under test, it expands the copybook and copies the source lines to Working-Storage. This message means the method that performs the copy expansion was called with a list of tokens (from the source line(s) containing the COPY statement) that is empty or whose first entry is not the word, "COPY". Report this to the project maintainers. 
 
+#### ERR025: Unknown command line argument _value_ was passed.
+
+The user entered a command-line option that is not defined for cobol-check. Try ```cobolcheck --help``` for information about command-line options. 
+
 ### WRNxxx 
 
 Cobol-check does not halt, but it may not be doing what you think it's doing. 
