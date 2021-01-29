@@ -6,7 +6,9 @@ We want to take a slightly different approach than was taken in the proof of con
 
 Here are some examples of how users might code Mocks in Cobol Check (subject to change as development continues).
 
-#### Mocking a batch input file and specifying behaviors for particular I/O operations:
+#### Mocking a batch input file and specifying behaviors for particular operations
+
+Hypothetical scenario: A batch update of taxpayer information for a government agency that processes tax returns. We want to check that the program populates the correct "error code" values (as defined for that application) when the inbound sequential update file is not found, and another case when an input record doesn't have a postal code for the taxpayer's street address. 
 
 ``` 
     TestCase "It handles file-not-found"
@@ -27,6 +29,8 @@ Here are some examples of how users might code Mocks in Cobol Check (subject to 
         perform 1500-validate-in-rec 
         expect ws-error-code to be "TUFNOPOST" 
 ```
+
+#### Mocking a CICS resource and specifying behaviors for specific operations
 
 
         
