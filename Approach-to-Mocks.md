@@ -52,11 +52,11 @@ Maybe the program has CICS commands like these:
 
     . . .
 
-EXEC CICS START
-     TRANSID(TRANS-TO-START) 
-     FROM(REQUEST-DATA)
-     LENGTH(LENGTH OF REQUEST-DATA) 
-     REQID("TCPWORKER")
+    EXEC CICS START
+         TRANSID(TRANS-TO-START) 
+         FROM(REQUEST-DATA)
+         LENGTH(LENGTH OF REQUEST-DATA) 
+         REQID("TCPWORKER")
 
     . . .
 ```
