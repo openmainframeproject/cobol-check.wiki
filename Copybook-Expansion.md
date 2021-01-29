@@ -2,6 +2,8 @@
 
 Copybook expansion is a task for compilers. The [proof of concept](https://github.com/neopragma/cobol-unit-test) performs no copybook expansion. Experience with the proof of concept project suggests there are two practical reasons to enable copybook expansion in cobol-check.
 
+Cobol Check supports copybook expansion, including nested copybooks and the REPLACING option, as of January, 2021. 
+
 ## Mock support 
 
 Production Cobol code typically contains many COPY statements. Programmers use copybooks to describe data layouts in the Data Division and to achieve a degree of source-level code reuse in the Procedure Division. Cobol-check operates on the source code before it is compiled, when COPY statements have not yet been expanded. 
