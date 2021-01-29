@@ -2,7 +2,7 @@
 
 This information is for Ubuntu Linux and similar variants using apt-get. 
 
-This is up to date as of January 2021 for installing GnuCOBOL 3+. GnuCOBOL is now included in the Ubuntu universe. The _focal_ distro (20.04) includes GnuCOBOL 2.2-5. Eventually the current version of GnuCOBOL will be installable via apt. 
+This is up to date as of January 2021 for installing GnuCOBOL 3+. GnuCOBOL is now included in the Ubuntu universe. The _focal_ distro (20.04) includes GnuCOBOL 2.2-5. Eventually the current version of GnuCOBOL will be installable via apt. See [https://packages.ubuntu.com/focal/devel/gnucobol](https://packages.ubuntu.com/focal/devel/gnucobol) for package info.
 
 ## 1. Install prerequisite packages
 
