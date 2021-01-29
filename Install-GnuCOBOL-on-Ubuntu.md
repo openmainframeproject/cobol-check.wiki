@@ -21,7 +21,7 @@ sudo apt-get -y -f install \
 
 ## 2. Install Berkeley DB
 
-Follow the instructions at http://www.linuxfromscratch.org/blfs/view/svn/server/db.html.
+Berkeley DB is not strictly necessary for Cobol Check. If you want it, follow the instructions at http://www.linuxfromscratch.org/blfs/view/svn/server/db.html.
 
 ## 3. Install GNU Cobol
 
