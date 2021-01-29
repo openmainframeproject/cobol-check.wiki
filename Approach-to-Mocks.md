@@ -71,7 +71,7 @@ We might mock the Temp Storage Queue as follows. This assumes the READQ TS comma
 
 ```
     TestCase "It chooses transaction RTB4 to handle message type "X209" 
-        Mock QUEUE("TCPREQUEST") 
+        Mock QUEUE "TCPREQUEST"  
           on READQ
               move "X209" to REQUEST-DATA(1:4) 
         End-Mock 
@@ -79,7 +79,7 @@ We might mock the Temp Storage Queue as follows. This assumes the READQ TS comma
         Expect TRANS-TO-START to be "RTB4" 
 
     TestCase "It chooses transaction RTB5 to handle message type "X211" 
-        Mock QUEUE("TCPREQUEST") 
+        Mock QUEUE "TCPREQUEST" 
           on READQ
               move "X211" to REQUEST-DATA(1:4) 
         End-Mock 
