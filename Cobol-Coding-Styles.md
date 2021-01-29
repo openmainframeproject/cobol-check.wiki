@@ -26,7 +26,7 @@ This is the original style of Cobol source code. In early versions of Cobol, low
 
 At one point in Cobol's development, the requirement to terminate each sentence with a period was lifted. Compilers still support the original style, but they also allow a style in which a period is required only at the end of each paragraph and each section (if sections are used). When the end of a statement might be ambiguous, explicit END-xxx keywords are available. 
 
-Some organizations adopted this standard for new code while leaving existing programs alone. In other organizations, developers have been free to code in any style, and they have different individual preferences. Cobol Check cannot make assumptions about it.
+Some organizations adopted this standard for new code while leaving existing programs alone. In other organizations, developers have been free to code in any style, and they have different individual preferences. In general the Cobol code that Cobol Check generates follows this style, although this may change as we continue developing the tool. Cobol Check cannot make assumptions about this with regard to the programs it parses.
 
 ```
     CALC-EXT-PRICE.
