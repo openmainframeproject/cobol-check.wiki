@@ -86,3 +86,37 @@ We might mock the Temp Storage Queue as follows. This assumes the READQ TS comma
         perform GET-NEXT-REQUEST 
         Expect TRANS-TO-START to be "RTB5" 
 ```
+
+## One resource, multiple behaviors 
+
+Some programs contain multiple references to an external resource in the same paragraph. Consider the following hypothetical code snippet: 
+
+``` 
+    EXEC CICS STARTBR
+         FILE(WS-FILENAME) 
+         RIDFLD(WS-PRIMARY-KEY)
+         KEYLENGTH(LENGTH OF WS-PRIMARY-KEY) 
+         GTEQ
+    END-EXEC 
+    PERFORM WITH TEST BEFORE 
+        VARYING TABLE-IX
+             FROM 1 BY 1
+             UNTIL TABLE-IX > TABLE-MAX 
+        EXEC CICS READNEXT 
+             FILE(WS-FILENEXT) 
+             RIDFLD(WS-PRIMARY-KEY) 
+             KEYLENGTH(LENGTH OF WS-PRIMARY-KEY) 
+             INTO(WS-RECORD-AREA) 
+             NOSUSPEND
+        END-EXEC
+        IF EIBRESP = ZERO 
+             PERFORM PROCESS-RECORD 
+        ELSE 
+             PERFORM BAD-RECORD
+        END-IF 
+    END-PERFORM
+    EXEC CICS ENDBR
+         FILE(WS-FILENAME) 
+    END-EXEC     
+    .
+```
