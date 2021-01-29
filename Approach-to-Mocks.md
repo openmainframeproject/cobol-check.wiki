@@ -128,6 +128,7 @@ Let's say we want to check the program's behavior in the event the STARTBR and R
 
 ```
     TestCase "It handles IOERR gracefully" 
+        Move 1 to TABLE-MAX
         Mock FILE WS-FILENAME 
             On STARTBR 
                 EIBRESP is ZERO 
