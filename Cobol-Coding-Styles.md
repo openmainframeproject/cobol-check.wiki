@@ -1,9 +1,94 @@
-[[Home]] -> [[Development Guide]] -> 
+[[Home]] -> [[Development Guide]] -> [[Implementation Notes]] ->
 
-One of the strengths of the IBM zSeries family of computers and the z/OS operating system is backward compatibility. However, a downside to backward compatibility is that organizations have not usually kept their Cobol code up to date as the language has evolved over the years. As a result, we find every style of Cobol source code that has ever existed still in production in most large organizations.
+Cobol's source coding rules and developers' personal preferences have changed over the years. Cobol Check cannot have an "opinion" about any of these differences in coding style. It cannot overlook any tokens when parsing a source program because of such differences in style. 
 
-In addition, mainframes are used in very large organizations, both public and private, in which privacy and security are high priorities. The working environment of mainframe programmers has been "closed" as opposed to the "open" world of the Internet and Open Source. A result of that is different coding conventions and norms were developed in different organizations. 
+When you make changes to Cobol Check, please take care to ensure the new and previously-working functionality handles all the various coding styles that may be found in an enterprise environment. 
 
-Any tool intended for general use with existing Cobol source programs has to be able to handle any and all possible Cobol coding conventions. It is not acceptable for us to require the user to change their source code to accommodate any particular coding style. This means cobol-check has to work with variations in case and handle programs that have a period at the end of each sentence as well as those that have a period only at the end of each paragraph or only at the end of the Procedure Division. Yet another difference is the use of Copy statements in the Procedure Division. In some organizations, this is considered a bad practice, while in others it is considered normal and a practical way to achieve source-level code re-use. 
+Some of the stylistic differences for Procedure Division code are illustrated below: 
 
-Cobol-check cannot have an "opinion" about any of these differences in coding style. It cannot overlook any tokens when parsing a source program because of such differences in style.
+#### Style 1: All capital letters and a period after each sentence 
+
+This is the original style of Cobol source code. In early versions of Cobol, lower-case letters were not supported, and a period was mandatory as the statement terminator in the Procedure Division. 
+
+```
+    CALC-EXT-PRICE.
+        MULTIPLY UNIT-PRICE(LINE-ITEM) 
+            BY QUANTITY(LINE-ITEM) 
+            GIVING EXTENDED-PRICE(LINE-ITEM).
+        MOVE LINE-ITEM-DATA(LINE-ITEM) TO OUT-LINE-ITEM.
+        IF LINE-ITEM IS GREATER THAN MAX-LINE-ITEMS
+            WRITE OUTPUT-FILE FROM OUTPUT-RECORD.
+    NEXT-PARAGRAPH.
+        . . . 
+``` 
+
+#### Style 2: All capital letters with periods optional. 
+
+At one point in Cobol's development, the requirement to terminate each sentence with a period was lifted. Compilers still support the original style, but they also allow a style in which a period is required only at the end of each paragraph and each section (if sections are used). When the end of a statement might be ambiguous, explicit END-xxx keywords are available. 
+
+```
+    CALC-EXT-PRICE.
+        MULTIPLY UNIT-PRICE(LINE-ITEM) 
+            BY QUANTITY(LINE-ITEM) 
+            GIVING EXTENDED-PRICE(LINE-ITEM)
+        END-MULTIPLY
+        MOVE LINE-ITEM-DATA(LINE-ITEM) TO OUT-LINE-ITEM
+        IF LINE-ITEM IS GREATER THAN MAX-LINE-ITEMS
+            WRITE OUTPUT-FILE FROM OUTPUT-RECORD
+        END-IF 
+        .
+    NEXT-PARAGRAPH.
+        . . . 
+```
+
+#### Style 3: Mixed case 
+
+More recent versions of Cobol support mixed case source code. Cobol is not case sensitive; it is case agnostic. The following Cobol identifiers all refer to the same Data Division item: 
+
+``` 
+        ACCOUNT-NUMBER 
+        account-number 
+        AccountNumber
+        accountNumber
+        aCcOuNt-NuMbEr 
+``` 
+
+The sample snippet in this style using a camel case naming convention: 
+
+```
+    CalculateExtendedPrice.
+        multiply unitPrice(lineItem) 
+            by quantity(lineItem) 
+            giving extendedPrice(lineItem)
+        end-multiply
+        move lineItemData(lineItem) to outLineItem
+        if lineItem is greater than maxLineItems
+            write outputFile from outputRecord
+        end-if
+        .
+    NextParagraph.
+        . . . 
+```
+
+The sample snippet in this style using dashes in Data Division item references, capitals for Cobol keywords, and symbols for greater than and less than phrases: 
+
+```
+    Calculate-Extended-Price.
+        MULTIPLY unit-price(line-item) 
+            BY quantity(line-item) 
+            GIVING extended-price(line-item)
+        END-MULTIPLY
+        MOVE line-item-data(line-item) TO out-line-item
+        IF line-item > max-line-items
+            WRITE output-file FROM output-record
+        END-IF
+        .
+    Next-Paragraph.
+        . . . 
+```
+
+A wide range of coding conventions have been developed in different organizations. 
+
+
+
+
