@@ -6,7 +6,7 @@ We want to take a slightly different approach than was taken in the proof of con
 
 Here are some examples of how users might code Mocks in Cobol Check (subject to change as development continues).
 
-#### Mocking a batch input file and specifying behaviors for particular operations
+## Mocking a batch file
 
 Hypothetical scenario: A batch update of taxpayer information for a government agency that processes tax returns. We want to check that the program populates the correct "error code" values (as defined for that application) when the inbound sequential update file is not found, and another case when an input record doesn't have a postal code for the taxpayer's street address. 
 
@@ -34,7 +34,7 @@ When Cobol Check reaches the point in the program where it reads the file (somew
         expect ws-error-code to be "TUFNOPOST" 
 ```
 
-#### Mocking a CICS resource and specifying behaviors for specific operations
+## Mocking a CICS resource
 
 Hypothetical scenario: A CICS application functions as a TCP/IP server. When a message arrives on the input port, CICS populates an item in a CICS Temp Storage Queue. A CICS task (the COBOL program we test in this example) performs a blocking read on the queue, and CICS dispatches the task whenever an item becomes available to read from the queue. The program processes items from the queue in a loop until the queue is once again empty, and the task is suspended. 
 
