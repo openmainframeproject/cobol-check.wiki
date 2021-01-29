@@ -4,10 +4,6 @@
 * [[Compiler Compatibility]]
 * [[Copybook Expansion]]
 * [[Approach to Mocks]]
-* [[Handling Batch I/O Statements]] 
-* [[Handling CICS Commands]] 
-* [[Handling SQL Commands]]
-
 
 
 ## Copybook expansion 
