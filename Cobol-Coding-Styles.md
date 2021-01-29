@@ -89,7 +89,9 @@ The sample snippet in this style using dashes in Data Division item references, 
         . . . 
 ```
 
-A wide range of coding conventions have been developed in different organizations. 
+#### Style 4: Free-form source code 
+
+Contemporary Cobol compilers support free-form source code, in which the programmer need not conform to the rules about Area A, Area B, and reserved columns for line continuation, comments, line numbers, or identifying information. However, in mainframe systems the original special meanings of particular columns in each source line still prevail. Therefore, Cobol Check assumes the programs it parses follow the original Cobol specification. Capitalization and periods are a matter of coding style, but this is not. 
 
 
 
