@@ -1,6 +1,6 @@
 [[Home]] -> [[Development Guide]] -> [[Implementation Notes]] ->
 
-As of January 2021, support for mocks has not been implemented in Cobol Check. 
+As of January 2021, support for mocks has not been implemented in Cobol Check. Aiming for release 0.0.2 for basic mock support.
 
 We want to take a slightly different approach than was taken in the proof of concept project, cobol-unit-test. In that project, a mock represented behavior, such as reading a file or calling a subprogram. 
 
