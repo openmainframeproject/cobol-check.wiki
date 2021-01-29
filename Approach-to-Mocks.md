@@ -32,5 +32,49 @@ Hypothetical scenario: A batch update of taxpayer information for a government a
 
 #### Mocking a CICS resource and specifying behaviors for specific operations
 
+Hypothetical scenario: A CICS application functions as a TCP/IP server. When a message arrives on the input port, TCP populates an item in a CICS Temp Storage Queue. A CICS task (the COBOL program we test in this example) performs a blocking read on the queue, and CICS dispatches the task whenever an item becomes available to read from the queue. The program looks at the first 4 bytes of the item to determine what sort of request it is, and starts another CICS task to process the request and send the response to the client. We want to write unit test cases to check whether the program initiates the correct CICS task based on particular values it finds in the first 4 bytes of the request. 
+
+Maybe the program has CICS commands like these:
+
+```
+    . . .
+    EXEC CICS READQ TS
+         QUEUE("TCPREQUEST")
+         SET(ADDRESS OF REQUEST-DATA)
+         LENGTH(256)
+         NEXT
+
+    . . .
+
+EXEC CICS START
+     TRANSID(TRANS-TO-START) 
+     FROM(REQUEST-DATA)
+     LENGTH(LENGTH OF REQUEST-DATA) 
+     REQID("TCPWORKER")
+
+    . . .
+```
+
+We might mock the Temp Storage Queue as follows. This assumes the READQ TS command is somewhere inside paragraph GET-NEXT-REQUEST, and we only need to check that the correct value has been set in Data Division item TRANS-TO-START. These test cases don't touch the EXEC CICS START command, so there's no need to mock it here. 
+
+```
+    TestCase "Start transaction RTB4 for message type "X209" 
+        Mock QUEUE("TCPREQUEST") 
+          on READQ
+              move "X209" to REQUEST-DATA(1:4) 
+        End-Mock 
+        perform GET-NEXT-REQUEST 
+        Expect TRANS-TO-START to be "RTB4" 
+
+    TestCase "Start transaction RTB5 for message type "X211" 
+        Mock QUEUE("TCPREQUEST") 
+          on READQ
+              move "X211" to REQUEST-DATA(1:4) 
+        End-Mock 
+        perform GET-NEXT-REQUEST 
+        Expect TRANS-TO-START to be "RTB5" 
+```
+
+
 
         
