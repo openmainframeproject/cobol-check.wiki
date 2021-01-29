@@ -1,6 +1,6 @@
 [[Home]] -> [[Development Guide]]
 
-* [[Design Goals]]
+* [[Overall Design Goals]]
 * [[How Cobol Check Works (Detail)]]
 * [[Contributing]]
 * [[Issues and Commit Messages]]
