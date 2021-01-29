@@ -2,7 +2,13 @@
 
 As of January 2021, support for mocks has not been implemented in Cobol Check. 
 
-We want to take a slightly different approach than was taken in the proof of concept project, cobol-unit-test. In that project, a mock represented behavior, such as reading a file or calling a subprogram. In Cobol Check, a mock represents (or _will_ represent) an external resource - a file, a subprogram, etc. - and the user can specify one or more behaviors for that resource. We expect this approach to be easier for users and less error-prone than the previous approach. 
+We want to take a slightly different approach than was taken in the proof of concept project, cobol-unit-test. In that project, a mock represented behavior, such as reading a file or calling a subprogram. 
+
+In Cobol Check, a mock represents (or _will_ represent) an external resource - a file, a subprogram, etc. - and the user can specify one or more behaviors for that resource. 
+
+All references to external resources will be stubbed. This is not left as an option for the user. We explicitly and deliberately want to discourage external dependencies in unit test cases, and we want the tests to be runnable off-platform, outside the usual mainframe execution environment, where many such external dependencies will not be available at all. Mock behavior can be defined for the stubbed resources to support the needs of test cases. 
+
+We expect this approach to be easier for users and less error-prone than the previous approach. 
 
 Here are some examples of how users might code Mocks in Cobol Check (subject to change as development continues).
 
