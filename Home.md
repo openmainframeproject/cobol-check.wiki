@@ -14,13 +14,6 @@ Welcome to the cobol-check wiki!
   * [[Apple OS X User Guide]] 
   * [[IBM zOS User Guide]]
 * [[Development Guide]]  
-  * [[General Development Guide]]
-  * [[Unix and Linux Development Guide]]
-  * [[Microsoft Windows Development Guide]]
-  * [[Apple OS X Development Guide]]
-  * [[IBM zOS Development Guide]]
-  * [[Mainframe Glossary]]
-
 * [[Exceptions]]
 * [[Messages]]
 
