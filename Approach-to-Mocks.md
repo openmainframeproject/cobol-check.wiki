@@ -10,7 +10,9 @@ Here are some examples of how users might code Mocks in Cobol Check (subject to 
 
 Hypothetical scenario: A batch update of taxpayer information for a government agency that processes tax returns. We want to check that the program populates the correct "error code" values (as defined for that application) when the inbound sequential update file is not found, and another case when an input record doesn't have a postal code for the taxpayer's street address. 
 
-In the example, the token "file-not-found" is syntactic sugar for the Cobol file status code 35, which indicates the file was not found. 
+When Cobol Check reaches the point in the program where it opens the file (somewhere inside paragraph 1100-open-files), instead of actually trying to open the file the generated test program will set the value "35" in the file-status item defined for Taxpayer-Update-File. The token "file-not-found" is syntactic sugar for the Cobol file status code 35, which indicates the file was not found. 
+
+When Cobol Check reaches the point in the program where it reads the file (somewhere inside paragraph 1500-validate-in-rec), instead of actually reading the file the generated test program will move predefined test values into various fields in the input record area, including moving _spaces_ to the postal code field, which we think will trigger the desired error-handling behavior. 
 
 ``` 
     TestCase "It handles file-not-found"
