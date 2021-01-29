@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] -> [[General Development Guide]] -> 
+[[Home]] -> [[Development Guide]] ->  
 
 * [[Cobol Coding Styles]]
 * [[Compiler Compatibility]]
@@ -8,8 +8,6 @@
 * [[Handling CICS Commands]] 
 * [[Handling SQL Commands]]
 
-
-## Cobol coding styles 
 
 
 ## Copybook expansion 
