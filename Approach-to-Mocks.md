@@ -92,10 +92,12 @@ We might mock the Temp Storage Queue as follows. This assumes the READQ TS comma
 Some programs contain multiple references to an external resource in the same paragraph. Consider the following hypothetical code snippet: 
 
 ``` 
+PROCESS-THE-FILE.
     EXEC CICS STARTBR
          FILE(WS-FILENAME) 
          RIDFLD(WS-PRIMARY-KEY)
          KEYLENGTH(LENGTH OF WS-PRIMARY-KEY) 
+         NOSUSPEND
          GTEQ
     END-EXEC 
     PERFORM WITH TEST BEFORE 
@@ -117,6 +119,28 @@ Some programs contain multiple references to an external resource in the same pa
     END-PERFORM
     EXEC CICS ENDBR
          FILE(WS-FILENAME) 
+         NOSUSPEND
     END-EXEC     
     .
+```
+
+Let's say we want to check the program's behavior in the event the STARTBR and READNEXT commands work, but there is an I/O error on the ENDBR command. We need to mock three behaviors on the file named in WS-FILENAME as well as the paragraphs PROCESS-RECORD and BAD-RECORD. 
+
+```
+    TestCase "It handles IOERR gracefully" 
+        Mock FILE WS-FILENAME 
+            On STARTBR 
+                EIBRESP is ZERO 
+            On READNEXT 
+                EIBRESP is ZERO 
+            On ENDBR 
+                EIBRESP is IOERR 
+        End-Mock 
+        Mock Paragraph PROCESS-RECORD 
+        End-Mock 
+        Mock Paragraph BAD-RECORD 
+        End-Mock 
+        Perform PROCESS-THE-FILE 
+        Verify BAD-RECORD happened once 
+        Expect WS-ERROR-MESSAGE to be "Unexpected error reading file <foo>"
 ```
