@@ -86,7 +86,3 @@ We might mock the Temp Storage Queue as follows. This assumes the READQ TS comma
         perform GET-NEXT-REQUEST 
         Expect TRANS-TO-START to be "RTB5" 
 ```
-
-
-
-        
