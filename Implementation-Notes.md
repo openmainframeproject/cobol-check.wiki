@@ -4,13 +4,7 @@
 * [[Compiler Compatibility]]
 * [[Copybook Expansion]]
 * [[Approach to Mocks]]
-
-
-## Copybook expansion 
-
-Cobol-check generates the test copy of the program under test before the Cobol compiler runs. That means Copy statements are not expanded at the time cobol-check parses the source code. For many test suites, this will cause no issues. However, if a test case refers to a data item that is defined in a copybook, or exercises code that is defined in a copybook, cobol-check needs those copybooks expanded prior to compilation. This is the reason for the ```copybook-expansion``` option in config.properties. 
-
-Cobol-check can expand nested copybooks and supports Copy Replacing, including for nested copies, which is a non-standard IBM extension that was available in some versions of mainframe compilers. Cobol-check does not guard against infinite recursion in that case. It is supported because some legacy programs that might be tested use that feature.
+* [[Batch I/O Stubbing]]
 
 ## All batch I/O is stubbed 
 
