@@ -104,5 +104,5 @@ For recursive programs that have Local-Storage but not Working-Storage, it is sa
 
 ### Procedure Division 
 
-All batch I/O statements are commented out. The statements are propagated to the generated test program in case something unexpected happens and the user wants to review the generated code. 
+All batch I/O statements are commented out. The statements are propagated to the generated test program in part to serve as markers for the Generator to match up I/O statements with Mock definitions, and in part so that the user can see the generated source code in case something unexpected happens (or they are just curious). 
 
