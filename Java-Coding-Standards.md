@@ -1,5 +1,4 @@
-[[Home]] -> [[Development Guide]] -> [[General Development Guide]]
-
+[[Home]] -> [[Development Guide]] -> 
 
 ## Java coding conventions 
 
