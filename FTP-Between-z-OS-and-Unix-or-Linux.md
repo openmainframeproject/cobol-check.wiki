@@ -1,5 +1,6 @@
-[[Home]] -> [[Developer Guide]] -> [[Unix and Linux User Guide]] ->
-
+[[Home]] -> [[User Guide]] -> [[Unix and Linux User Guide]] ->   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Developer Guide]] -> [[Unix and Linux Platform Guide]] ->     
+     
 Your off-platform development environment needs an FTP client, and the z/OS instance you want to work with must have an FTP daemon active. 
 
 Most companies will allow developers to have FTP access to development resources on the mainframe. If that is not permitted in the company where you're working, then ask the appropriate people what mechanisms are available for transferring files for off-platform development. 
