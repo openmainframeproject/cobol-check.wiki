@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] -> [[Unix and Linux User Guide]] ->
+[[Home]] -> [[Developer Guide]] -> [[Unix and Linux User Guide]] ->
 
 Your off-platform development environment needs an FTP client, and the z/OS instance you want to work with must have an FTP daemon active. 
 
