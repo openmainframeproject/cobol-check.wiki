@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] -> [[Unix and Linux Development Guide]] -> 
+[[Home]] -> [[Development Guide]] -> [[Unix and Linux Platform Guide]] -> 
 
 #### pad - pad each line of a text file to 80 characters plus a newline 
 
