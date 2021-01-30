@@ -1,4 +1,4 @@
-[[Home]] -> [[Developer Guide]] -> 
+[[Home]] -> [[Developer Guide]] -> [[IBM zOS Platform Guide]] ->
 
 IBM z/OS is a primary target platform for _users_ of Cobol Check, but it is not the intent of the project team that people use z/OS as a _development_ platform for the Cobol Check tool itself. We have not attempted this and do not recommend it, but if you are keen then here are some references we found on the subject. Good luck.
 
