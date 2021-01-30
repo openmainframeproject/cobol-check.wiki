@@ -12,8 +12,8 @@ This information is for developers who want to contribute to the project. In add
 * [[Exception Handling]]
 * [[Logging]]
 * Platform-specific Information
-  * [[Unix and Linux Development Guide]]
-  * [[Microsoft Windows Development Guide]]
+  * [[Unix and Linux Platform Guide]]
+  * [[Microsoft Windows Platform Guide]]
   * [[Apple OS X Development Guide]]
   * [[IBM zOS Development Guide]]
   * [[Mainframe Glossary]]
