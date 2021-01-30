@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] -> [[Implementation Notes]] ->
+[[Home]] -> [[Developer Guide]] -> [[Implementation Notes]] ->
 
 Cobol's source coding rules and developers' personal preferences have changed over the years. Cobol Check cannot have an "opinion" about any of these differences in coding style. It cannot overlook any tokens when parsing a source program because of such differences in style. 
 
