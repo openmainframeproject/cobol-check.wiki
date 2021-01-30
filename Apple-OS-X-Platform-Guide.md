@@ -1,3 +1,10 @@
-[[Home]] -> [[Development Guide]] ->
+[[Home]] -> [[Developer Guide]] ->
 
-TBD
+## Gradle 
+
+Install gradle using homebrew:
+
+```shell
+brew install gradle 
+``` 
+
