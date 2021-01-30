@@ -20,6 +20,18 @@ Run integration tests only
 run it
 ```
 
+Run approval test
+
+```shell 
+run approvalTest
+``` 
+
+Run a SonarQube scan 
+
+```shell 
+sonar-scan 
+```
+
 Run any other Gradle command
 
 ```shell
