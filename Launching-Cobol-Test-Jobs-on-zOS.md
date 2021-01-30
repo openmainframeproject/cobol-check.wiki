@@ -1,4 +1,4 @@
-[[Home]] -> [[Developer Guide]] -> 
+[[Home]] -> [[Developer Guide]] -> [[IBM zOS Platform Guide]] ->
 
 ## Option 1: JZOS package 
 
