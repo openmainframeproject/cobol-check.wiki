@@ -3,10 +3,6 @@ Welcome to the cobol-check wiki!
 ## Documentation 
 
 * [[General Information]]
-  * [[Design Goals]]
-  * [[History]] 
-  * [[Similar Products]]
-  * [[Component and Integration Testing]]
 * [[User Guide]]
 * [[Developer Guide]]  
 * [[Exceptions]]
