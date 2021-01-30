@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] -> 
+[[Home]] -> [[Developer Guide]] -> 
 
 Github can connect commit messages with issues. We use that feature for tracking progress on issues. We will use Github issues as a sort of lightweight "product backlog" or "to-do list". Include one of the following at the start of each commit message. (Note: We did not begin work with this standard in place, so you won't see it on the earliest issues.) 
 
