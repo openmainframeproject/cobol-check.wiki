@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] -> [[Unix and Linux Platform Guide]] -> 
+[[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] -> 
 
 ## Gradle build 
 
