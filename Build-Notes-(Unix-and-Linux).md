@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] -> [[Unix and Linux Development Guide]] -> 
+[[Home]] -> [[Development Guide]] -> [[Unix and Linux Platform Guide]] -> 
 
 ## Gradle build 
 
@@ -44,6 +44,30 @@ or
 
 ```shell 
 run test
+```
+
+#### Run approval test
+
+```shell 
+./gradlew approvalTest
+``` 
+
+or 
+
+```shell
+run approvalTest
+```
+
+### Run a SonarQube scan 
+
+```shell
+./gradlew -Dsonar.login=e1338b64579c5f8b6e2556b9d42c3f86e69914c7 -DXX:MaxMetaspaceSize=64M sonarqube
+``` 
+
+or
+
+```shell
+sonar-scan 
 ```
 
 #### Build executable jar 
