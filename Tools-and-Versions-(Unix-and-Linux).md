@@ -1,7 +1,6 @@
 [[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] -> 
 
 * Bash 4.n+
-* Gnu getopt
 * Gradle 6.7.0 (not tested with 7.n)
 * Java 14 with preview features enabled
 * Gnu Cobol 3.1+
