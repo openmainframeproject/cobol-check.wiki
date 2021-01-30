@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] -> [[Implementation Notes]] ->
+[[Home]] -> [[Developer Guide]] -> [[Implementation Notes]] ->
 
 ## All batch I/O is stubbed 
 
