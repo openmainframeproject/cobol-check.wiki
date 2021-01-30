@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] -> [[Implementation Notes]] ->
+[[Home]] -> [[Developer Guide]] -> [[Implementation Notes]] ->
 
 As of January 2021, support for mocks has not been implemented in Cobol Check. Aiming for release 0.0.2 for basic mock support.
 
