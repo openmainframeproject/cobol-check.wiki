@@ -19,3 +19,6 @@ For cases when the user is working on an Open Source developer stack that includ
 * [Zowe Documentation: zowe -> zos-ftp -> submit -> local-file](https://docs.zowe.org/stable/web_help/docs/zowe_zos-ftp_submit_local-file.html)
 * [IBM Documentation: Using IBM Z Open Editor and Zowe to launch jobs](https://ibm.github.io/zopeneditor-about/Docs/zowe_submitjcl.html)
 
+## Future reference: Commercial tools 
+
+If Cobol Check is integrated with commercial developer stacks, such as those from IBM, Compuware, CA, and Micro Focus, then we will need to learn how to submit test jobs via those products. This is out of scope for early releases of Cobol Check. 
