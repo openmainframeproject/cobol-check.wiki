@@ -1,4 +1,4 @@
-[[HOME]] ->
+[[Home]] ->
 
 Countless online tutorials, videos, and training classes are available. Some of them are pretty good. 
 
