@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] -> [[Unix and Linux Development Guide]] -> 
+[[Home]] -> [[Development Guide]] -> [[Unix and Linux Platform Guide]] -> 
 
 * Bash 4.n+
 * Gnu getopt
