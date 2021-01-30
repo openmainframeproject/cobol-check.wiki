@@ -1,3 +1,3 @@
-[[Home]] -> [[Development Guide]] ->
+[[Home]] -> [[Developer Guide]] ->
 
 TBD
