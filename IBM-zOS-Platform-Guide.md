@@ -3,11 +3,6 @@
 * [[Launching Cobol Test Jobs on zOS]]
 * [[zOS as a Development Platform]]
 
-
-
-## z/OS as a development platform
-
-
 ## Related IBM documentation
 
 * [IBM JZOS Toolkit API Docs](https://www.ibm.com/support/knowledgecenter/SSYKE2_7.0.0/com.ibm.java.zsecurity.api.70.doc/com.ibm.jzos/index.html)
