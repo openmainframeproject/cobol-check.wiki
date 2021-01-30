@@ -1,15 +1,10 @@
+[[Home]] -> [[Development Guide]] -> [[Development Guide]] -> 
 
+Version 3.0 of SonarQube does not handle Java 14 Records. It gets very confused, throws NullPointerException, and issues error messages that have nothing to do with the problem. It also runs out of Metaspace with no informative error message.
 
-Some runs of ./gradlew sonarqube result in:
+Workaround as of Jan 30, 2021 is (Ubuntu Linux): 
 
-Failed to check if project 'neopragma_cobol-check' is bound 
+```shell
+./gradlew -Dsonar.login=e1338b64579c5f8b6e2556b9d42c3f86e69914c7 -DXX:MaxMetaspaceSize=64M sonarqube
 
-and dozens of these:
-
-A connection to https://sonarcloud.io/ was leaked. Did you forget to close a response body? To see where this was allocated, set the OkHttpClient logger level to FINE: Logger.getLogger(OkHttpClient.class.getName()).setLevel(Level.FINE);
-
-Cobol Check contains no HTTP calls. I assume Sonarqube is using OkHttpClient to communicate with sonarcloud.io. I have been unable to find any explanation of this error except cases when the user's application fails to close a Response stream. This application does nothing of the kind. 
-
-There is no documentation or Google hits for the message about "failed to check" if bound, nor any explanation that I could find on Sonarqube's documentation site that mentions the word "bind" or "bound". 
-
-Workaround for now is to remove sonarqube from the project. But we need some kind of static analysis for quality checking. 
+```
