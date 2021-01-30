@@ -1,4 +1,9 @@
-[[Home]] -> [[Developer Guide]] ->
+[[Home]] -> [[Developer Guide]] -> 
+
+* [[Launching Cobol Test Jobs on zOS]]
+* [[zOS as a Development Platform]]
+
+
 
 ## z/OS as a development platform
 
