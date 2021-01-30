@@ -1,4 +1,5 @@
-[[Home]] -> [[Development Guide]] -> [[Unix and Linux User Guide]] ->
+[[Home]] -> [[User Guide]] -> [[Unix and Linux User Guide]] ->   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Developer Guide]] -> [[Unix and Linux Platform Guide]] ->          
 
 Cobol source on the mainframe resides in sequential datasets with fixed-length, 80-byte records. In contrast, Cobol source files on *nix systems reside in text files, which are treated as char streams. Newline characters embedded in the file's contents are treated as logical end-of-line markers when text files are processed line-by-line, as with a Java BufferedReader object. 
 
