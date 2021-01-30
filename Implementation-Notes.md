@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] ->  
+[[Home]] -> [[Developer Guide]] ->  
 
 * [[Cobol Coding Styles]]
 * [[Compiler Compatibility]]
