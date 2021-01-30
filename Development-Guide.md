@@ -9,7 +9,6 @@ This information is for developers who want to contribute to the project. In add
 * [[Java Coding Standards]]
 * [[Versioning]] 
 * [[SonarQube Issues]]
-* [[I/O Handling]]
 * [[Exception Handling]]
 * [[Logging]]
 * Platform-specific Information
