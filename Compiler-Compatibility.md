@@ -1,4 +1,4 @@
-[[Home]] -> [[Development Guide]] -> [[Implementation Notes]] ->
+[[Home]] -> [[Developer Guide]] -> [[Implementation Notes]] ->
 
 In larger, older organizations, it's common to find multiple versions of Cobol in production at the same time. As this is written (January 2021), the current version of IBM Enterprise Cobol is 6.3. Any given large organization may have some programs in production that are compiled with COBOL 85, Cobol 3, Cobol 4, Cobol 5, and Cobol 6. They are likely to be in the midst of a gradual conversion of some key applications from one compiler version to another; as of today, many organizations are moving from 4.2 to 6.3, for example. 
 
