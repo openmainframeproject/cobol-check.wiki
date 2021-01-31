@@ -158,6 +158,10 @@ then cobol-check will look for test suite files in a directory named [project-ro
 
 A test suite subdirectory was found for a program name given in command-line option --programs, but it contained no test suite files that matched the filename glob given in --tests, or no test suite files at all if the --tests option was not given on the command line. 
 
+#### WRN003: DirectoryNameMatcher caught IOException on file _filename_. 
+
+After the filename matched a filename glob, an IOException was caught when trying to reference the file while concatenating test suite files. Cobol Check attempts to continue processing. 
+
 ### INFxxx
 
 #### INF001: Attempting to load config from _configFilePath_.
