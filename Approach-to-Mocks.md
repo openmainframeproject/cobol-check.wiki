@@ -129,6 +129,7 @@ Let's say we want to check the program's behavior in the event the STARTBR and R
 ```
     TestCase "It handles IOERR gracefully" 
         Move 1 to TABLE-MAX
+        Move "PLANKTON" to WS-FILENAME
         Mock FILE WS-FILENAME 
             On STARTBR 
                 EIBRESP is ZERO 
@@ -143,5 +144,5 @@ Let's say we want to check the program's behavior in the event the STARTBR and R
         End-Mock 
         Perform PROCESS-THE-FILE 
         Verify BAD-RECORD happened once 
-        Expect WS-ERROR-MESSAGE to be "Unexpected error reading file <foo>"
+        Expect WS-ERROR-MESSAGE to be "Unexpected error reading file PLANKTON"
 ```
