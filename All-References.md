@@ -62,9 +62,15 @@ Information about using FTP to transfer files between your development system an
 
 ## -G- 
 
-#### [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
-
 Google's Java coding conventions. For cobol-check contributors.
+
+## -J-
+
+#### [Java ResourceBundle](https://docs.oracle.com/javase/8/docs/api/java/util/ResourceBundle.html)
+
+#### [Java Style Guide (Google)](https://google.github.io/styleguide/javaguide.html)
+
+#### [Javadoc Tool](https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html)
 
 ## -M- 
 
