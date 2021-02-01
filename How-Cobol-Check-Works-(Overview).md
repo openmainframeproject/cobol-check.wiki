@@ -22,6 +22,7 @@ project-root/
   |     +-- program1/ 
   |     |     |
   |     |     +-- program1.cbl 
+  |     | 
   |     +-- PROGRAM2/ 
   |           |
   |           +-- PROGRAM2.CBL 
