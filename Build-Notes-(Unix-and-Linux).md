@@ -14,7 +14,7 @@ defaultProperties - Show the default properties for this project
 fatJar - Create executable jar
 integrationTest - Run integration tests only
 osInfo - Show information about the operating system
-prepareKotlinBuildScriptModel
+prepareKotlinBuildScriptModel (not relevant to this project)
 processResources - Processes main resources.
 processTestResources - Processes test resources.
 sonarqube - Analyzes root project 'cobol-check' and its subprojects with SonarQube.
