@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[Unix and Linux User Guide]] -> [[Install GnuCOBOL (Unix and Linux)]]
+[[Home]] -> [[User Guide]] -> [[Unix and Linux User Guide]] -> [[Install GnuCOBOL (Unix and Linux)]] ->
 
 This information is for Ubuntu Linux and similar variants using apt-get. 
 
