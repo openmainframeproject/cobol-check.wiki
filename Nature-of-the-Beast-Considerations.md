@@ -1,5 +1,4 @@
-
-
+[[Home]] -> [[Developer Guide]] -> [[Implementation Notes]] ->
 
 Cobol Check is not a compiler; it's a text-processing application that merges files in batch mode. It does not perform lexical analysis of the Cobol source code. It only "knows" that when you read a source file sequentially, you will encounter certain tokens immediately following certain other tokens, possibly depending on which section of the program you're reading at the moment. 
 
