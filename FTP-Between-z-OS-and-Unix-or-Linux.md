@@ -3,7 +3,7 @@
      
 Your off-platform development environment needs an FTP client, and the z/OS instance you want to work with must have an FTP daemon active. 
 
-Note: File transfer details are handled for you if you are using a commercial developer stack or Zowe Explorer with an Open Source stack. This document pertains to setups in which you handle file transfer yourself.
+**Note: File transfer details are handled for you if you are using a commercial developer stack or Zowe Explorer with an Open Source stack. This document pertains to setups in which you handle file transfer yourself.**
 
 Most companies will allow developers to have FTP access to development resources on the mainframe. If that is not permitted in the company where you're working, then ask the appropriate people what mechanisms are available for transferring files for off-platform development. 
 
