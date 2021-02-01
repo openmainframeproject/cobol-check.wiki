@@ -2,107 +2,193 @@
 
 ## Gradle build 
 
-#### List all tasks
+As of February, 2021, Cobol Check is based on Java 14 with preview features enabled. This may change if we encounter challenges in the z/OS environment. In any case, _sonarqube_ and _jacoco_ do not understand Java Records, one of the preview features of Java 14 that Cobol Check uses. In addition, those tools make decisions based on _line coverage_ that some Cobol Check classes do not satisfy. Those are the reasons for the exclusions you see in certain gradle tasks.
 
-```shell
-./gradlew tasks --all
+### Available tasks 
+
 ```
-or 
-
-```shell
-run tasks --all
-```
-
-#### Run unit tests only 
-
-```shell
-./gradlew unitTest
-```
-or
-
-```shell
-run ut
+approvalTest - Run approval test only
+compileJava - Compiles main Java source.
+compileTestJava - Compiles test Java source.
+defaultProperties - Show the default properties for this project
+fatJar - Create executable jar
+integrationTest - Run integration tests only
+osInfo - Show information about the operating system
+prepareKotlinBuildScriptModel
+processResources - Processes main resources.
+processTestResources - Processes test resources.
+sonarqube - Analyzes root project 'cobol-check' and its subprojects with SonarQube.
+unitTest - Run unit tests only
 ```
 
-#### Run integration tests only
+### build.gradle
 
-```shell
-./gradlew integrationTest
-```
-or
-
-```shell
-run it
-```
-
-#### Run all tests
-
-```shell
-./gradlew test
-```
-or
-
-```shell 
-run test
-```
-
-#### Run approval test
-
-```shell 
-./gradlew approvalTest
 ``` 
+import static org.apache.tools.ant.taskdefs.condition.Os.*
 
-or 
+plugins {
+    id 'java-library'
+    id 'org.sonarqube' version '3.0'
+    id 'jacoco'
+}
 
-```shell
-run approvalTest
+version = '0.0.1'
+group = 'com.neopragma'
+description = 'Unit testing framework for Cobol'
+
+def approvalExpectedOutput = "approval-test-expected.txt"
+def approvalActualOutput = "approval-test-actual.txt"
+
+sonarqube {
+    properties {
+        property "sonar.projectKey", "neopragma_cobol-check"
+        property "sonar.organization", "neopragma-github"
+        property "sonar.host.url", "https://sonarcloud.io"
+        property "sonar.exclusions", "**/EIBResponseCodes.java,**/Keyword.java"
+    }
+}
+
+jacocoTestCoverageVerification {
+    violationRules {
+        rule {
+            element = 'CLASS'
+            limit {
+                minimum = 0.8
+            }
+            excludes = ['*Constants',
+                        '*Exception',
+                        '*DirectoryNameMatcher',
+                        '*Driver',
+                        '*EIBResponseCodes',
+                        '*Exception*',
+                        '*Generator',
+                        '*Keyword',
+                        '*LinuxProcessLauncher',
+                        '*Log',
+                        '*Flag',
+                        '*StringHelper',
+                        '*TestSuiteConcatenator']
+        }
+        rule {
+            element = 'CLASS'
+            limit {
+                minimum = 0.2
+            }
+            includes = ['*LinuxProcessLauncher',
+                        '*TestSuiteConcatenator']
+        }
+    }
+}
+
+ext {
+    mainClassName = 'com.neopragma.cobolcheck.Driver'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_14
+    targetCompatibility = JavaVersion.VERSION_14
+}
+
+repositories {
+    mavenCentral()
+}
+
+test {
+    description 'Runs all tests'
+    testLogging {
+        showStandardStreams = true
+        events "passed", "skipped", "failed"
+    }
+    useJUnitPlatform()
+}
+
+tasks.withType(JavaCompile) {
+    options.compilerArgs << "--enable-preview"
+    options.compilerArgs << '-Xlint:preview'
+    options.compilerArgs << '-Xlint:deprecation'
+    options.deprecation = true
+}
+tasks.withType(Test) {
+    jvmArgs += "--enable-preview"
+}
+tasks.withType(JavaExec) {
+    jvmArgs += "--enable-preview"
+}
+
+dependencies {
+    implementation 'org.jetbrains:annotations:15.0'
+    testImplementation('org.junit.jupiter:junit-jupiter:5.6.1')
+    testImplementation('org.junit.jupiter:junit-jupiter-params:5.7.0')
+    testImplementation 'org.mockito:mockito-core:3.6.0'
+    testImplementation 'org.mockito:mockito-junit-jupiter:3.6.28'
+}
+
+def unitTest = tasks.register("unitTest", Test) {
+    description 'Run unit tests only'
+    useJUnitPlatform()
+    filter {
+        includeTestsMatching "com.neopragma.cobolcheck.*Test"
+    }
+}
+def integrationTest = tasks.register("integrationTest", Test) {
+    description 'Run integration tests only'
+    dependsOn unitTest
+    useJUnitPlatform()
+    filter {
+        includeTestsMatching "com.neopragma.cobolcheck.*IT"
+    }
+}
+
+task fatJar(type: Jar) {
+    description 'Create executable jar'
+    dependsOn integrationTest
+    manifest {
+        attributes 'Main-Class': "${mainClassName}"
+    }
+    from { configurations.compile.collect { it.isDirectory() ? it : zipTree(it) } }
+    with jar
+}
+
+def approvalTest = tasks.register("approvalTest", Test) {
+    description 'Run approval test only'
+    dependsOn fatJar
+    doLast {
+        if ("${OS_NAME}" == "linux") {
+            println "Linux detected"
+            def proc = "approvaltest".execute()
+            proc.waitForProcessOutput(System.out, System.err)
+            proc = "diff ${approvalExpectedOutput} ${approvalActualOutput}".execute()
+            proc.waitForProcessOutput(System.out, System.err)
+
+            println "exit code from diff: ${proc.exitValue()}"
+            if (proc.exitValue() > 0) {
+                throw new StopExecutionException("${approvalExpectedOutput} and ${approvalActualOutput} are different")
+            } else {
+                println "${approvalExpectedOutput} matches ${approvalActualOutput} - PASS"
+            }
+        }
+    }
+}
+
+task defaultProperties {
+    description 'Show the default properties for this project'
+    println "Project: $project"
+    println "Name: $name"
+    println "Path: $path"
+    println "Project directory: $projectDir"
+    println "Build directory: $buildDir"
+    println "Version: $version"
+    println "Group: $project.group"
+    println "Description: $project.description"
+}
+
+task osInfo {
+    description 'Show information about the operating system'
+    doLast {
+        println "Family:       ${OS_NAME}"
+        println "Version:      ${OS_VERSION}"
+        println "Architecture: ${OS_ARCH}"
+    }
+}
 ```
 
-### Run a SonarQube scan 
-
-```shell
-./gradlew -Dsonar.login=e1338b64579c5f8b6e2556b9d42c3f86e69914c7 -DXX:MaxMetaspaceSize=64M sonarqube
-``` 
-
-or
-
-```shell
-sonar-scan 
-```
-
-#### Build executable jar 
-
-The jar is placed in build/libs. 
-
-```shell
-./gradlew fatJar
-``` 
-or
-
-```shell
-run fatJar 
-``` 
-
-#### View project properties 
-
-```shell 
-./gradlew defaultProperties 
-```
-or
-
-```shell
-run defaultProperties
-```
-
-#### Run the cobol-check application from build/libs
-
-Run this from project root.
-
-```shell
-java -jar --enable-preview build/libs/cobol-check-0.0.1.jar
-```
-or
-
-```shell
-cobolcheck
-```
