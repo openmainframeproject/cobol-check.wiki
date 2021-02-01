@@ -17,5 +17,5 @@ awk -F, '{printf("%80-s\n", $1)}' sourcefilename > targetfilename
 
 The format string means "left-justify and pad the first argument to a length of 80."  **awk** processes the whole file as a stream using the embedded newline characters as end-of-line indicators.
 
-You can also do something similar using any shell language or programming language, if you prefer. 
+We have a convenience script named **pad** that wraps the **awk** command. You can also do something similar using any shell language or programming language, if you prefer. 
 
