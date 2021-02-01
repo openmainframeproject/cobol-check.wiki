@@ -1,6 +1,18 @@
 [[Home]]
 
-This information is for developers who want to contribute to the project. In addition to tools to work on the cobol-check code, you will also need a suitable user setup. Please see the [[User Guide]] for more information.
+This information is for developers who want to contribute to the project. 
+
+### "Definition of Done" checklist for changes
+
+1. Don't introduce regressions.
+2. Don't introduce regressions.
+3. Don't introduce regressions.
+4. Try to keep test suite syntax intuitive _for Cobol programmers_. 
+5. All executable test cases must be passing before a pull request is accepted. 
+6. Documentation on the project wiki must be updated to correspond with the changes you make to the code. For example, if you implement something that is documented as a planned future feature, you need to change that documentation to show that the feature has been implemented. If the sample given in the documentation differs from the implementation, you need to change the sample to match the way you actually implemented the feature.
+7. Don't introduce regressions.
+
+### Documentation for Developers
 
 * [[Overall Design Goals]]
 * [[Implementation Notes]]
