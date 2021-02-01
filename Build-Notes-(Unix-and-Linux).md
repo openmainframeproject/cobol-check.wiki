@@ -2,7 +2,7 @@
 
 ## Gradle build 
 
-As of February, 2021, Cobol Check is based on Java 14 with preview features enabled. This may change if we encounter challenges in the z/OS environment. In any case, _sonarqube_ and _jacoco_ do not understand Java Records, one of the preview features of Java 14 that Cobol Check uses. In addition, those tools make decisions based on _line coverage_ that some Cobol Check classes do not satisfy. Those are the reasons for the exclusions you see in certain gradle tasks.
+As of February, 2021, Cobol Check is based on Java 14 with preview features enabled. This may change if we encounter challenges in the z/OS environment, which supports Java 8 by default. In any case, _sonarqube_ and _jacoco_ do not understand Java Records, one of the preview features of Java 14 that Cobol Check uses. In addition, those tools make decisions based on _line coverage_ that some Cobol Check classes do not satisfy. Those are the reasons for the exclusions you see in certain gradle tasks.
 
 ### Available tasks 
 
