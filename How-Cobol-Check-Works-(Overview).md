@@ -6,9 +6,7 @@ Test case management code is inserted at the top of the Procedure Division of th
 
 Test suites are coded in a Cobol-like DSL (domain-specific language) that is meant to be intuitive for Cobol programmers. Thus, test case syntax looks different from test cases written for xUnit-style frameworks in other programming languages. This is not an xUnit-style framework, as that approach will not work for mainframe-based procedural languages. 
 
-
-![cobol-check-diagram](https://user-images.githubusercontent.com/3238886/103220362-4fe03c80-48dd-11eb-977c-6108551b0c46.png)
-
+![cobolcheck](https://user-images.githubusercontent.com/3238886/106498555-b75d4f00-647c-11eb-8d4e-c3ce907b9242.png)
 
 ## Convention over configuration 
 
