@@ -62,7 +62,7 @@ Information about using FTP to transfer files between your development system an
 
 ## -G- 
 
-Google's Java coding conventions. For cobol-check contributors.
+#### [Gradle Documentation](https://gradle.org/)
 
 ## -J-
 
