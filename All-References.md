@@ -60,17 +60,29 @@ IBM reference documentation on EXCI, the facility for starting CICS transactions
 
 Information about using FTP to transfer files between your development system and a z/OS instance.
 
+#### [FTP Tips](https://medium.com/@kalebporter/using-vscode-and-gradle-for-z-os-java-development-b1e52e744c73)
+
+Article explaining how a developer set up FTP between VSCode and z/OS.
+
 ## -G- 
 
 #### [Gradle Documentation](https://gradle.org/)
+
+Gradle project home.
 
 ## -J-
 
 #### [Java ResourceBundle](https://docs.oracle.com/javase/8/docs/api/java/util/ResourceBundle.html)
 
+Documentation on ResourceBundle, the basis of internationalization/localization in Cobol Check.
+
 #### [Java Style Guide (Google)](https://google.github.io/styleguide/javaguide.html)
 
+General Java coding style guide from Google, adopted in Cobol Check.
+
 #### [Javadoc Tool](https://www.oracle.com/technical-resources/articles/java/javadoc-tool.html)
+
+Documentation on the Javadoc tool for embedded documentation in Java source code. 
 
 ## -M- 
 
