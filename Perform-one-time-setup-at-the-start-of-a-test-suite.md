@@ -1,6 +1,6 @@
 [[Home]] -> [[User Guide]] -> [[Common Test Case Patterns]] ->
 
-_Note:_ The proof-of-concept did not have this functionality. Planned for the 0.0.1 release.
+**Planned for release 0.0.1**
 
 ```
     TESTSUITE 'description'
