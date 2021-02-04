@@ -5,13 +5,13 @@ _Note:_ This is the same as the proof-of-concept functionality. The only differe
 ```
     TESTSUITE 'description'
 
-    BEFORE-EACH
+    BEFORE EACH
        _Cobol statements_
-    END-BEFORE-EACH
+    END-BEFORE
 
-    AFTER-EACH
+    AFTER EACH
        _Cobol statements_
-    END-AFTER-EACH
+    END-AFTER
 
     TESTCASE ...
 
