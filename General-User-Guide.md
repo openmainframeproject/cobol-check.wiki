@@ -3,6 +3,8 @@
 This section provides general information about unit testing and covers information about using cobol-check that is not platform-specific.
 
 * [[A Brief Example]]
+* [[Common Test Case Patterns]]
+* [[Test Suite Syntax]]
 * [[About Unit Testing]] 
   * [[Testing vs. Checking]]
   * [[What is a Unit Test?]]
@@ -18,8 +20,6 @@ This section provides general information about unit testing and covers informat
 * [[Configuration Settings]]
 * Command-line options - please see platform-specific guides
 * [[Copybook Expansion]]
-* [[Common Test Case Patterns]]
-* [[Test Suite Syntax]]
 
 
 
