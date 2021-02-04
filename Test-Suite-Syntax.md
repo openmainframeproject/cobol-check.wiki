@@ -26,5 +26,72 @@ Most of the sample code is written in uppercase letters. This is not required. T
            expect WS-FAREWELL to be "See you later, alligator!"
 ```
 
-More info TBD.
+## Structure 
+
+```
+           TestSuite _"description"_ 
+
+           TestCase _"description"_ 
+               _Cobol statements to set preconditions for the test case_ 
+               PERFORM _paragraph to be tested_ 
+               Expect _data-item-name_ to be _expected-value_ 
+
+           TestCase _"another one"_ 
+               _Cobol statements to set preconditions for the test case_ 
+               PERFORM _paragraph to be tested_ 
+               Expect _data-item-name_ to be _expected-value_ 
+```
+
+See below for more syntax details.
+
+
+## Keywords (alphabetical)
+
+### Expect 
+
+This is the assertion statement. It is the last statement in a test case and declares the expected result of the test case. The general format is:
+
+```
+           Expect actual-result conditional-keyword(s) expected-result
+
+Currently-supported conditional formats are: 
+
+```
+   Expect ALPHA-ITEM-1       [not] to be    "value" (or 'value' or ALPHA-ITEM-2)
+          ALPHA-ITEM-1(4:3)  [not] to equal "value"
+                             [not] =        "value"
+                             [not] !=       "value" 
+                             [not] >        "value" 
+                             [not] >=       "value" 
+                             [not] <        "value" 
+                             [not] <=       "value" 
+       
+```
+
+
+
+
+
+
+### TestCase "description"
+
+Mandatory start of a test case. The description is echoed to the output of each test run. 
+
+```
+           TestCase "This is a single test case" 
+```
+
+### TestSuite "description"
+
+Optional description of a set of unit test cases. The description is echoed to the output of each test run. 
+
+#### Example:
+
+```
+           TestSuite "This is a set of tests for my wonderful program" 
+``` 
+
+
+
+
 
