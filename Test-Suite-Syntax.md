@@ -80,7 +80,7 @@ Currently-supported conditional formats are:
                                  [not] to be false   
 ```
 
-### Mock 
+### Mock [0.2.0, 0.3.0]
 
 Cobol Check adheres to the definition that a _unit test_ does not touch external dependencies of the code under test. It only exercises the logic of the code under test. Therefore, all external dependencies are stubbed by default. There is no "Stub" keyword. 
 
@@ -113,7 +113,7 @@ Optional description of a set of unit test cases. The description is echoed to t
            TestSuite "This is a set of tests for my wonderful program" 
 ``` 
 
-### Verify 
+### Verify [0.2.0]
 
 Verify is used with Mock to check the number of times the mocked resource was accessed by the code under test during the test case. 
 
