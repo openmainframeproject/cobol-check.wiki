@@ -2,11 +2,11 @@
 
 _Note:_ Most of this functionality was present in the proof of concept and is being integrated with the Cobol Check code base. We note examples that have not yet been implemented and give an indication of when you can expect the functionality to be available. 
 
-* [[Paragraph with no input values]]
-* [[Set input values before invoking paragraph]] 
-* [[Stub a paragraph so it does nothing]]
-* [[Mock a paragraph and provide fake results]] 
-* [[Count the number of times a mock was accessed]]
+* Supported [[Paragraph with no input values]]
+* Supported [[Set input values before invoking paragraph]] 
+* Release 0.0.1 [[Stub a paragraph so it does nothing]]
+* Release 0.0.1 [[Mock a paragraph and provide fake results]] 
+* Release 0.0.2 [[Count the number of times a mock was accessed]]
 * [[Mock a CALL statement and provide fake results]]
 * [[Mock a batch file READ and provide a fake record]]
 * [[Mock a batch file OPEN and provide a fake STATUS CODE]]
