@@ -1,7 +1,5 @@
 [[Home]] -> [[User Guide]] -> [[Common Test Case Patterns]] ->
 
-**Planned for release 0.0.1**
-
 ```
        TESTSUITE 'Batch program handles file not found condition correctly' 
 
