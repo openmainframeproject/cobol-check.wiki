@@ -148,12 +148,26 @@ If you want a stubbed resource to exhibit behavior when the code under test acce
     End-Mock
 ```  
 
+### Provider \[0.4.0\] 
+
+Specifies a test data provider for a parameterized test case. 
+
+```
+       PROVIDER StateNames
+           HEADER 'Abbreviation', Name'
+              ROW 'AZ', 'Arizona'
+              ROW 'KY', 'Kentucky'
+              ROW 'XX', '*Undefined*'
+```
+
 ### TestCase "description"
 
 Mandatory start of a test case. The description is echoed to the output of each test run. 
 
 ```
            TestCase "This is a single test case" 
+
+           TestCase using provider-name "This is a parameterized test case"        <- [0.4.0]
 ```
 
 ### TestSuite "description"
