@@ -1,6 +1,6 @@
 [[Home]] -> [[User Guide]] -> [[General User Guide]] ->
 
-_Note:_ Most of this functionality is not in place yet. Code is in progress. As of December, 2020, these examples serve as specifications rather than documentation. As development proceeds, this page will be updated to reflect which functionality has been implemented, as well as any changes we make to the syntax. At least this provides a general idea of the direction the tool is going. Feedback is welcome.
+_Note:_ Most of this functionality was present in the proof of concept and is being integrated with the Cobol Check code base. We note examples that have not yet been implemented and give an indication of when you can expect the functionality to be available. 
 
 * [[Paragraph with no input values]]
 * [[Set input values before invoking paragraph]] 
