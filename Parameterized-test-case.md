@@ -1,7 +1,5 @@
 [[Home]] -> [[User Guide]] -> [[Common Test Case Patterns]] ->
 
-**Planned for release 0.0.3**
-
 ```
        TESTSUITE 'Look up state names based on USPS abbreviations' 
 
