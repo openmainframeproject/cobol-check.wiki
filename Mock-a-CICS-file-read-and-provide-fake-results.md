@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] -> [[Common Test Case Patterns]] ->
 
+**Planned for release 0.0.2**
+
 ```
     MOCK CICS DATASET 'THEFILENAME' 
         ON READ
