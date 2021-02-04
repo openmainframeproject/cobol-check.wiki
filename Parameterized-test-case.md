@@ -1,6 +1,6 @@
 [[Home]] -> [[User Guide]] -> [[Common Test Case Patterns]] ->
 
-_Note:_ The proof-of-concept did not implement parameterized test cases. This will be an extension to the original logic. Currently planned for the 0.0.1 release.
+**Planned for release 0.0.3**
 
 ```
        TESTSUITE 'Look up state names based on USPS abbreviations' 
