@@ -3,13 +3,13 @@
 ```
     TESTSUITE 'description'
 
-    BEFORE-ALL
+    BEFORE ALL
        _Cobol statements_
-    END-BEFORE-ALL
+    END-BEFORE
 
-    AFTER-ALL
+    AFTER ALL
        _Cobol statements_
-    END-AFTER-ALL
+    END-AFTER
 
     TESTCASE ...
 
