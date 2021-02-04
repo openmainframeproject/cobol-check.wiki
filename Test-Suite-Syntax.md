@@ -47,6 +47,38 @@ See below for more syntax details.
 
 ## Keywords (alphabetical)
 
+### Before All \[0.4.0\] 
+
+Specify Cobol statements to be executed once before running any test cases. 
+
+``` 
+        Before All 
+            Cobol statement 1 
+            Cobol statement 2
+            . . . 
+            Cobol statement n 
+        End-Before 
+``` 
+
+### Before Each \[0.4.0\] 
+
+Specify Cobol statements to be executed before running each test case. 
+
+``` 
+        Before Each  
+            Cobol statement 1 
+            Cobol statement 2
+            . . . 
+            Cobol statement n 
+        End-Before 
+``` 
+
+
+
+
+
+
+
 ### Expect 
 
 This is the assertion statement. It is the last statement in a test case and declares the expected result of the test case. The general format is:
@@ -80,7 +112,7 @@ Currently-supported conditional formats are:
                                  [not] to be false   
 ```
 
-### Mock [0.2.0, 0.3.0]
+### Mock \[0.2.0, 0.3.0\]
 
 Cobol Check adheres to the definition that a _unit test_ does not touch external dependencies of the code under test. It only exercises the logic of the code under test. Therefore, all external dependencies are stubbed by default. There is no "Stub" keyword. 
 
@@ -113,7 +145,7 @@ Optional description of a set of unit test cases. The description is echoed to t
            TestSuite "This is a set of tests for my wonderful program" 
 ``` 
 
-### Verify [0.2.0]
+### Verify \[0.2.0\]
 
 Verify is used with Mock to check the number of times the mocked resource was accessed by the code under test during the test case. 
 
