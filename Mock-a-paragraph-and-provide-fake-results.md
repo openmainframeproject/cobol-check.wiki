@@ -1,7 +1,5 @@
 [[Home]] -> [[User Guide]] -> [[Common Test Case Patterns]] ->
 
-**Planned for release 0.0.1**
-
 Assumption: Paragraph ACCOUNT-RECONCILIATION performs paragraph MONTH-END-YEAR-END to determine whether it is time for month-end or year-end reconciliation, or none. 
 
 ```
