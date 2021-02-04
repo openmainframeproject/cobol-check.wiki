@@ -80,10 +80,20 @@ Currently-supported conditional formats are:
                                  [not] to be false   
 ```
 
+### Mock 
 
+Cobol Check adheres to the definition that a _unit test_ does not touch external dependencies of the code under test. It only exercises the logic of the code under test. Therefore, all external dependencies are stubbed by default. There is no "Stub" keyword. 
 
+If you want a stubbed resource to exhibit behavior when the code under test accesses it, you can use the Mock keyword to define such behavior. 
 
-
+```
+    Mock resource-identifier 
+        on action
+            Cobol statements specifying the behavior of the mocked resource for the specified action 
+        on action 
+            Another action for the same mocked resource 
+    End-Mock
+```  
 
 ### TestCase "description"
 
