@@ -58,15 +58,26 @@ This is the assertion statement. It is the last statement in a test case and dec
 Currently-supported conditional formats are: 
 
 ```
-   Expect ALPHA-ITEM-1       [not] to be    "value" (or 'value' or ALPHA-ITEM-2)
-          ALPHA-ITEM-1(4:3)  [not] to equal "value"
-                             [not] =        "value"
-                             [not] !=       "value" 
-                             [not] >        "value" 
-                             [not] >=       "value" 
-                             [not] <        "value" 
-                             [not] <=       "value" 
-       
+   Expect ALPHA-ITEM-1           [not] to be    "value" (or 'value' or ALPHA-ITEM-2)
+          ALPHA-ITEM-1(4:3)      [not] to equal "value"
+                                 [not] =        "value"
+                                 [not] !=       "value" 
+                                 [not] >        "value" 
+                                 [not] >=       "value" 
+                                 [not] <        "value" 
+                                 [not] <=       "value" 
+          COMP-3-ITEM-1          [not] to be    value (or COMP-3-ITEM-2 or COMP-ITEM-2 or DISPLAY-NUMERIC-ITEM-2)
+          COMP-ITEM-1            [not] to be    value (or COMP-3-ITEM-2 or COMP-ITEM-2 or DISPLAY-NUMERIC-ITEM-2)
+          DISPLAY-NUMERIC-ITEM-1 [not] to be    value (or COMP-3-ITEM-2 or COMP-ITEM-2 or DISPLAY-NUMERIC-ITEM-2)
+                                 [not] to equal  
+                                 [not] =
+                                 [not] != 
+                                 [not] > 
+                                 [not] >=
+                                 [not] <
+                                 [not] <= 
+          88-LEVEL-ITEM-1        [not] to be true 
+                                 [not] to be false   
 ```
 
 
