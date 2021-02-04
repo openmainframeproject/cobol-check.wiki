@@ -113,6 +113,16 @@ Optional description of a set of unit test cases. The description is echoed to t
            TestSuite "This is a set of tests for my wonderful program" 
 ``` 
 
+### Verify 
+
+Verify is used with Mock to check the number of times the mocked resource was accessed by the code under test during the test case. 
+
+``` 
+        verify mock-identifier happened 
+                               never happened 
+                               happened once 
+                               happened n times
+```
 
 
 
