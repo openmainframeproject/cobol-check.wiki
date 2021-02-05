@@ -12,7 +12,7 @@ You need the following tools to help with development of Cobol Check:
 
 ## Git client 
 
-Many git clients are available for Microsoft Windows. There are basically two ways to go: You can use an IDE extension or plug-in that provides SCM support, or you can install a separate program to interact with Git. With the latter option, you can use a command-line tool or a GUI-based one. 
+Many Git clients are available for Microsoft Windows. There are basically two ways to go: You can use an IDE extension or plug-in that provides SCM support, or you can install a separate program to interact with Git. With the latter option, you can use a command-line tool or a GUI-based one. 
 
 We have no particular preferences or recommendations for a Windows git client. Regarding SCM support in IDEs, all the mainstream IDEs and smart editors that are practical for working in Java offer plug-ins or extensions for Git. Regarding standalone Git clients, one that has very good reviews as of this writing is SmartGit from [Syntevo](https://www.syntevo.com/). 
 
