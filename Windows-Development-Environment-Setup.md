@@ -7,8 +7,6 @@ There are two options for developing Cobol Check on Microsoft Windows:
 
 This document is about setting up the development environment under "native" Microsoft Windows. If you want to use WSL, then you can refer to the [[Unix and Linux Platform Guide]] for guidance. 
 
-**Note:** We are not interested in dictating the development environment you should use, but be advised there are several speed-bumps and gotchas in configuring Windows as a development environment for this project. Unless you are _deeply_ comfortable with Windows, including dealing with obscure configuration issues, we recommend you work on Windows WSL or a Linux instance. **We cannot help you with Windows configuration. We cannot help you with Windows product installation problems.** 
-
 ## What you need 
 
 These instructions assume you are using Microsoft Windows 10.
