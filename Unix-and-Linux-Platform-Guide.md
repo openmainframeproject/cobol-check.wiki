@@ -8,8 +8,7 @@ This guide is for people who want to contribute to the cobol-check project and a
   * [[Install Gradle (Unix and Linux)]]
   * [[Install GnuCOBOL (Unix and Linux)]]
   * [[Install VSCode and Extensions (Unix and Linux)]]
-* Build Notes
-  * [[Build Notes (Unix and Linux)]]
+* Scripts
   * [[Helper Scripts (Unix and Linux)]]
 * Transferring Files to and from z/OS
   * [[FTP Between z/OS and Unix or Linux]]
