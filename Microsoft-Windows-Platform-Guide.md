@@ -1,5 +1,7 @@
 [[Home]] -> [[Developer Guide]] ->
 
+- [[Windows Development Environment Setup]] 
+
 ## What you need 
 
 These instructions assume you are using Microsoft Windows 10.
