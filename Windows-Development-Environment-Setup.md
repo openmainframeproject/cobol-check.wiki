@@ -1,4 +1,4 @@
-[[Home]] -> [[Microsoft Windows Platform Guide]] -> [[Windows Development Environment Setup]] ->
+[[Home]] -> [[Developer Guide]] -> [[Microsoft Windows Platform Guide]] -> [[Windows Development Environment Setup]] ->
 
 There are two options for developing Cobol Check on Microsoft Windows: 
 
