@@ -16,7 +16,7 @@ You need the following tools to help with development of Cobol Check:
 
 Many Git clients are available for Microsoft Windows. There are basically two ways to go: You can use an IDE extension or plug-in that provides SCM support, or you can install a separate program to interact with Git. With the latter option, you can use a command-line tool or a GUI-based one. 
 
-We have no particular preferences or recommendations for a Windows git client. Regarding SCM support in IDEs, all the mainstream IDEs and smart editors that are practical for working in Java offer plug-ins or extensions for Git. Regarding standalone Git clients, one that has very good reviews as of this writing is SmartGit from [Syntevo](https://www.syntevo.com/). 
+We have no particular preferences or recommendations for a Git client. Regarding SCM support in IDEs, all the mainstream IDEs and smart editors that are practical for working in Java offer plug-ins or extensions for Git. Regarding standalone Git clients, one GUI client that has very good reviews as of this writing is SmartGit from [Syntevo](https://www.syntevo.com/). If you prefer a command-line client, you can download the basic one from [git-scm.com](https://git-scm.com/download/win).
 
 ## Java JDK 
 
@@ -32,5 +32,5 @@ The Cobol Check project is set up to use Gradle as the build tool.
 
 - [How to install gradle on Windows 10](https://www.onlinetutorialspoint.com/gradle/how-to-install-gradle-on-windows-10.html) 
 
-**Note:** We are currently using Gradle 6.7.1, and our build script uses deprecated features that prevent our moving to Gradle 7. We have plans to upgrade to Gradle 7, but for the moment if you want to work with the project as it comes to you from Github, you will need Gradle 6.7.1.
+**Note:** We are currently using Gradle 6.7.1, and our build script uses deprecated features that prevent our moving to Gradle 7. We have plans to upgrade to Gradle 7, but for the moment if you want to work with the project as it comes to you from Github, you will need Gradle 6.
 
