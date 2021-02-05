@@ -22,10 +22,13 @@ Cobol Check is written in Java version 14 with preview features enabled. You hav
 
 - [Install JDK 14 (OpenJDK and Oracle JDK)](https://www.codejava.net/java-se/download-and-install-jdk-14-openjdk-and-oracle-jdk). 
 
+**Note:** Java 14 is not the latest stable version of Java. We would like to move to a more recent version, but we have to be cognizant of which version will work on z/OS. It is possible we will have to move backward, to Java 8. That is to be determined. For the present, development is being done on Java 14 and we are using the preview feature, Java Records.
+
 ## Gradle
 
 The Cobol Check project is set up to use Gradle as the build tool. 
 
 - [How to install gradle on Windows 10](https://www.onlinetutorialspoint.com/gradle/how-to-install-gradle-on-windows-10.html) 
 
+**Note:** We are currently using Gradle 6.7.0, and our build script uses deprecated features that prevent our moving to Gradle 7. We have plans to upgrade to Gradle 7, but for the moment if you want to work with the project as it comes to you from Github, you will need Gradle 6.
 
