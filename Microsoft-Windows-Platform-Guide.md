@@ -30,5 +30,5 @@ The Cobol Check project is set up to use Gradle as the build tool.
 
 - [How to install gradle on Windows 10](https://www.onlinetutorialspoint.com/gradle/how-to-install-gradle-on-windows-10.html) 
 
-**Note:** We are currently using Gradle 6.7.0, and our build script uses deprecated features that prevent our moving to Gradle 7. We have plans to upgrade to Gradle 7, but for the moment if you want to work with the project as it comes to you from Github, you will need Gradle 6.
+**Note:** We are currently using Gradle 6.7.1, and our build script uses deprecated features that prevent our moving to Gradle 7. We have plans to upgrade to Gradle 7, but for the moment if you want to work with the project as it comes to you from Github, you will need Gradle 6.7.1.
 
