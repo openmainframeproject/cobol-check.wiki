@@ -27,6 +27,8 @@ We have no particular preferences or recommendations for a Git client. Regarding
 
 **Note:** Whatever Git client you choose, please be sure to use the setting to "checkout Windows-style, commit Unix-style line endings".
 
+After completing the installation, view the release notes (probably available at file:///C:/Program%20Files/Git/ReleaseNotes.html assuming you accepted the default install location) and make any configuration changes necessary for your environment.
+
 ## Java JDK 
 
 Cobol Check is written in Java version 14 with preview features enabled. You have two choices: The official Oracle JDK or OpenJDK. We have no preference or specific recommendation. Here is an article that shows you how to install either: 
