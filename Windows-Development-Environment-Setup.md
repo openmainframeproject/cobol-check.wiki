@@ -18,6 +18,8 @@ Many Git clients are available for Microsoft Windows. There are basically two wa
 
 We have no particular preferences or recommendations for a Git client. Regarding SCM support in IDEs, all the mainstream IDEs and smart editors that are practical for working in Java offer plug-ins or extensions for Git. Regarding standalone Git clients, one GUI client that has very good reviews as of this writing is SmartGit from [Syntevo](https://www.syntevo.com/). If you prefer a command-line client, you can download the basic one from [git-scm.com](https://git-scm.com/download/win).
 
+Whatever Git client you choose, please be sure to use the setting to "checkout Windows-style, commit Unix-style line endings".
+
 ## Java JDK 
 
 Cobol Check is written in Java version 14 with preview features enabled. You have two choices: The official Oracle JDK or OpenJDK. We have no preference or specific recommendation. Here is an article that shows you how to install either: 
