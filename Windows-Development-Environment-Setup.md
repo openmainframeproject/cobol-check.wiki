@@ -79,6 +79,8 @@ Go to the [JetBrains site](https://www.jetbrains.com) and follow links to "Devel
 
 ### Eclipse 
 
+Go to the [Eclipse installer page](https://www.eclipse.org/downloads/packages/installer) and follow the instructions to download the installer. When you run the installer, it will prompt you for a particular version of Eclipse, tailored for different kinds of development. For Cobol Check development, you need the "Eclipse IDE for Java Developers". However, if you already use Eclipse and have one or more other versions installed, you can use whatever version you have. 
+
 ### VSCode 
 
 
