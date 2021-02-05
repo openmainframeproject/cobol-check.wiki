@@ -83,16 +83,15 @@ Go to the [Eclipse installer page](https://www.eclipse.org/downloads/packages/in
 
 ### VSCode Coding Pack for Java (this does not work)
 
-Due to the rising popularity of VSCode as a Java development tool, there is now a Windows installer for VSCode that includes Java extensions. Look for the download link on [this blog](https://devblogs.microsoft.com/java/announcing-visual-studio-code-java-installer/). The package includes the VSCode editor and several Java extensions. According to the documentation, you can do a fresh install or modify an existing instance of VSCode. Also according to the documentation, this installer will download a JDK as well as the other components necessary for Java development. 
+Due to the rising popularity of VSCode as a Java development tool, there is now a Windows installer for VSCode that includes Java extensions. Look for the download link on [this blog](https://devblogs.microsoft.com/java/announcing-visual-studio-code-java-installer/). The package includes the VSCode editor and several Java extensions. 
 
-**Note:** Were were not successful in using this method. The installer chokes on more than one of its own downloads. When we tried it, it did not come close to working. Everything it tried to do failed. 
+TBD
 
 ### VSCode standard install (this does not work)
 
-Go to the [VSCode site](https://code.visualstudio.com) and choose the download appropriate for your system. The installer will almost immediately emit the message, "The application was unable to start correctly (0xc0000142). Click OK to close the application." This is an indication that you should do your development work on Linux or WSL. 
+Go to the [VSCode site](https://code.visualstudio.com) and choose the download appropriate for your system. 
 
-**Note:** We were not successful in using this method. The installer cannot start. Reason unknown. 
-
+TBD
 
 
 
