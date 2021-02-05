@@ -23,6 +23,8 @@ You need the following tools to help with development of Cobol Check:
 
 ## Git client 
 
+**Note:** If your IDE or text editor includes Git support, there is no need to install a Git client separately. 
+
 Many Git clients are available for Microsoft Windows. There are basically two ways to go: You can use an IDE extension or plug-in that provides SCM support, or you can install a separate program to interact with Git. With the latter option, you can use a command-line tool or a GUI-based one. 
 
 We have no particular preferences or recommendations for a Git client. Regarding SCM support in IDEs, all the mainstream IDEs and smart editors that are practical for working in Java offer plug-ins or extensions for Git. Regarding standalone Git clients, one GUI client that has very good reviews as of this writing is SmartGit from [Syntevo](https://www.syntevo.com/). If you prefer a command-line client, you can download the basic one from [git-scm.com](https://git-scm.com/download/win).
@@ -65,7 +67,19 @@ Arnold Trembley prepares Windows installers for GnuCOBOL. You can find various p
 
 We have been successful in installing GnuCOBOL this way. However, this method depends on a third party - Arnold - who may or may not continue to provide this service indefinitely. In addition, one must rename the downloaded file from .7z to .exe to run the installer. If your organization (or you, personally) block downloads of executables for security reasons, then this method will not be acceptable. 
 
-We consider this another reason to work in another environment besides Windows.
+We consider this another reason not to use Windows for development on this project.
+
+## IDE or text editor 
+
+Many products are available that can support Java development. The primary development setup for Cobol Check uses JetBrains IntelliJ IDEA. If you prefer a different stack for working with Java, there are no blockers preventing you from using another IDE or editor. 
+
+### IntelliJ IDEA 
+
+Go to the [JetBrains site](https://www.jetbrains.com) and follow links to "Developer Tools" and "IntelliJ IDEA". Choose the Community Edition or a paid version, as you prefer. The download link will download an executable installer which you can run as per usual. 
+
+### Eclipse 
+
+### VSCode 
 
 
 
