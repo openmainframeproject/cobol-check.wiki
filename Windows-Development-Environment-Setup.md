@@ -1,5 +1,4 @@
-[[Home]] -> [[Microsoft Windows Platform Guide]] ->
-
+[[Home]] -> [[Microsoft Windows Platform Guide]] -> [[Windows Development Environment Setup]] ->
 
 ## What you need 
 
