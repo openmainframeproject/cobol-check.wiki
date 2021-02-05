@@ -45,3 +45,9 @@ The Cobol Check project is set up to use Gradle as the build tool.
 
 **Note:** We are currently using Gradle 6.7.1, and our build script uses deprecated features that prevent our moving to Gradle 7. We have plans to upgrade to Gradle 7, but for the moment if you want to work with the project as it comes to you from Github, you will need Gradle 6.
 
+## Cobol compiler 
+
+Although Cobol Check is written in Java, you will need a Cobol compiler to work with it, as it generates Cobol source code containing test code that it produces by parsing test suites. Commercial Cobol compilers and IDEs are available, and their number is growing; we will not attempt to keep up with those developments on this page. If you have access to such tools, they will be fine for the purpose of contributing to Cobol Check. 
+
+There is also a free Cobol compiler, GnuCOBOL, that works well. Downloads and installation instructions are available from the [GnuCOBOL home page](https://gnucobol.sourceforge.io/). 
+
