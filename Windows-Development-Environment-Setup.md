@@ -7,7 +7,7 @@ There are two options for developing Cobol Check on Microsoft Windows:
 
 This document is about setting up the development environment under "native" Microsoft Windows. If you want to use WSL, then you can refer to the [[Unix and Linux Platform Guide]] for guidance. 
 
-**Note:** We are not interested in dictating the development environment you should use, but be advised there are several speed-bumps and gotchas in configuring Windows as a development environment for this project. Unless you are _deeply_ comfortable with Windows, including dealing with obscure configuration issues, we recommend you work on Windows WSL or a Linux instance. **We cannot help you with Windows configuration.** 
+**Note:** We are not interested in dictating the development environment you should use, but be advised there are several speed-bumps and gotchas in configuring Windows as a development environment for this project. Unless you are _deeply_ comfortable with Windows, including dealing with obscure configuration issues, we recommend you work on Windows WSL or a Linux instance. **We cannot help you with Windows configuration. We cannot help you with Windows product installation problems.** 
 
 ## What you need 
 
@@ -90,6 +90,8 @@ Due to the rising popularity of VSCode as a Java development tool, there is now 
 ### VSCode standard install (this does not work)
 
 Go to the [VSCode site](https://code.visualstudio.com) and choose the download appropriate for your system. The installer will almost immediately emit the message, "The application was unable to start correctly (0xc0000142). Click OK to close the application." This is an indication that you should do your development work on Linux or WSL. 
+
+**Note:** We were not successful in using this method. The installer cannot start. Reason unknown. 
 
 
 
