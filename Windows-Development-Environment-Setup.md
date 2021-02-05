@@ -51,9 +51,19 @@ The Cobol Check project is set up to use Gradle as the build tool.
 
 Although Cobol Check is written in Java, you will need a Cobol compiler to work with it, as it generates Cobol source code containing test code that it produces by parsing test suites. Commercial Cobol compilers and IDEs are available, and their number is growing; we will not attempt to keep up with those developments on this page. If you have access to such tools, they will be fine for the purpose of contributing to Cobol Check. 
 
+### GnuCOBOL from the GNU project
+
 There is also a free Cobol compiler, GnuCOBOL, that works well. Downloads and installation instructions are available from the [GnuCOBOL home page](https://gnucobol.sourceforge.io/). 
 
 **Note:** GnuCOBOL binary distributions are packaged in 7-zip format. If you visit the 7-zip site, you will probably get a security scam that locks up your browser, causing you to have to kill it via Task Manager. There are also scams connected with the popular Winzip product. Instead, look for "7Z Opener" on the Microsoft Store site. We do not understand the rationale for the GnuCOBOL team to package the product using a non-standard archive format. 
+
+**Note 2:** The distribution archive contains Unix-style sources and makefile definitions. It is intended to be installed using Cygwin or MinGW. It is not a "native" Windows application. **We have not been successful in installing GnuCOBOL by this method.**
+
+### GnuCOBOL from Arnold Trembley 
+
+Arnold Trembley prepares Windows installers for GnuCOBOL. You can find various packagings of GnuCOBOL on [https://www.arnoldtrembley.com/GnuCOBOL.htm](https://www.arnoldtrembley.com/GnuCOBOL.htm). We have been successful in installing GnuCOBOL this way. 
+
+
 
 
 
