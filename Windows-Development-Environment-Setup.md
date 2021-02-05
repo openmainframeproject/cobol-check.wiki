@@ -81,7 +81,16 @@ Go to the [JetBrains site](https://www.jetbrains.com) and follow links to "Devel
 
 Go to the [Eclipse installer page](https://www.eclipse.org/downloads/packages/installer) and follow the instructions to download the installer. When you run the installer, it will prompt you for a particular version of Eclipse, tailored for different kinds of development. For Cobol Check development, you need the "Eclipse IDE for Java Developers". However, if you already use Eclipse and have one or more other versions installed, you can use whatever version you have. 
 
-### VSCode 
+### VSCode Coding Pack for Java (this does not work)
+
+Due to the rising popularity of VSCode as a Java development tool, there is now a Windows installer for VSCode that includes Java extensions. Look for the download link on [this blog](https://devblogs.microsoft.com/java/announcing-visual-studio-code-java-installer/). The package includes the VSCode editor and several Java extensions. According to the documentation, you can do a fresh install or modify an existing instance of VSCode. Also according to the documentation, this installer will download a JDK as well as the other components necessary for Java development. 
+
+**Note:** Were were not successful in using this method. The installer chokes on more than one of its own downloads. When we tried it, it did not come close to working. Everything it tried to do failed. 
+
+### VSCode standard install (this does not work)
+
+Go to the [VSCode site](https://code.visualstudio.com) and choose the download appropriate for your system. The installer will almost immediately emit the message, "The application was unable to start correctly (0xc0000142). Click OK to close the application." This is an indication that you should do your development work on Linux or WSL. 
+
 
 
 
