@@ -17,7 +17,7 @@ You need the following tools to help with development of Cobol Check:
 - Java JDK - to compile and run Cobol Check code. 
 - Gradle - to run builds.
 - Cobol compiler - to compile and run the test programs Cobol Check produces.
-- IDE or text editor - to modify source code. The focus is on Java code, as Cobol Check itself is written in Java.
+- IDE or text editor - to modify source code. Cobol Check is written in Java, not Cobol, so you need a tool that is suitable for working with Java.
 
 ## Git client 
 
