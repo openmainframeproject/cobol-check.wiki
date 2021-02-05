@@ -2,6 +2,8 @@
 
 ## What you need 
 
+These instructions assume you are using Microsoft Windows 10.
+
 You need the following tools to help with development of Cobol Check:
 
 - Git client - to access the project repository on Github.
