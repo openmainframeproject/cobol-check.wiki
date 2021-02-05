@@ -61,7 +61,13 @@ There is also a free Cobol compiler, GnuCOBOL, that works well. Downloads and in
 
 ### GnuCOBOL from Arnold Trembley 
 
-Arnold Trembley prepares Windows installers for GnuCOBOL. You can find various packagings of GnuCOBOL on [https://www.arnoldtrembley.com/GnuCOBOL.htm](https://www.arnoldtrembley.com/GnuCOBOL.htm). We have been successful in installing GnuCOBOL this way. 
+Arnold Trembley prepares Windows installers for GnuCOBOL. You can find various packagings of GnuCOBOL on [https://www.arnoldtrembley.com/GnuCOBOL.htm](https://www.arnoldtrembley.com/GnuCOBOL.htm). 
+
+We have been successful in installing GnuCOBOL this way. However, this method depends on a third party - Arnold - who may or may not continue to provide this service indefinitely. In addition, one must rename the downloaded file from .7z to .exe to run the installer. If your organization (or you, personally) block downloads of executables for security reasons, then this method will not be acceptable. 
+
+We consider this another reason to work in another environment besides Windows.
+
+
 
 
 
