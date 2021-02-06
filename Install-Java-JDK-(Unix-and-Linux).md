@@ -38,8 +38,20 @@ jdk:
 
 ### Fedora Linux 
 
-- [Fedora Linux (general)](https://docs.fedoraproject.org/en-US/quick-docs/installing-java/)
-- [Fedora Linux (JDK 15)]() 
+Check to see if the desired version of Java is available from standard repositories:
+
+```shell
+dnf search openjdk 
+```
+
+If it is available you can follow the instructions in the [Fedora documentation](https://docs.fedoraproject.org/en-US/quick-docs/installing-java/)
+
+Otherwise, you can download the distribution archive from [the jdk.net site](https://jdk.java.net/15/) or download it via wget:
+
+```shell 
+cd /tmp 
+https://download.java.net/java/GA/jdk15.0.2/0d1cfde4252546c6931946de8db48ee2/7/GPL/openjdk-15.0.2_linux-aarch64_bin.tar.gz
+```
 
 ### Ubuntu Linux 
 
