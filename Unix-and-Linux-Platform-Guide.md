@@ -17,7 +17,5 @@ This guide is for people who want to contribute to the cobol-check project and a
 * Transferring Files to and from z/OS
   * [[FTP Between z/OS and Unix or Linux]]
   * [[Ensuring Fixed-Length Records for Cobol Source Files (Unix and Linux)]]
-* Known issues and workarounds 
-  * [[Install Chrome Browser on Fedora]] - Firefox shipped with Fedora crashes 
 
 
