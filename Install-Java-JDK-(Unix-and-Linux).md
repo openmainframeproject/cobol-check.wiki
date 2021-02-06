@@ -1,6 +1,8 @@
 [[Home]] -> [[Developer Guide]] ->
 
-## Java JDK 15
+This document was last updated on February 6, 2021. 
+
+JDK version for Cobol Check development: 15
 
 Two alternatives are available: 
 
@@ -16,11 +18,18 @@ Two alternatives are available:
 
 ### Ubuntu Linux 
 
-Install OpenJDK 15:
+#### Install OpenJDK 15
 
 ```shell 
 sudo apt install openjdk-15-jdk 
 ``` 
+
+The JAVA_HOME environment variable must be set to point to JDK 15. By default, it will be 
+
+```shell 
+/usr/lib/jvm/java-15-oracle
+```
+
 
 
 
