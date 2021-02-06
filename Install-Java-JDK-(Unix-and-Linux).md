@@ -38,6 +38,12 @@ jdk:
 
 ### CentOS/Fedora Linux 
 
+Your version of CentOS or Fedora probably ships with the tools you need to download and extract archives. In case you need to install such tools, you can do it with dnf: 
+
+```shell 
+dnf install unzip wget curl
+```
+
 Check to see if the desired version of Java is available from standard repositories:
 
 ```shell
