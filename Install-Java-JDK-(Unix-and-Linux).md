@@ -69,7 +69,7 @@ Set alternatives to refer to the new version:
 
 ```shell 
 cd /opt/jdk-15.0.2 
-alternatives --install /usr/bin/java java /opt/jdk-15.0.2/bin/java 2/opt/jdk1.8.0_241/bin/java 2 
+alternatives --install /usr/bin/java java /opt/jdk-15.0.2/bin/java 2
 alternatives --install /usr/bin/jar jar /opt/jdk-15.0.2/bin/jar 2
 alternatives --install /usr/bin/javac javac /opt/jdk-15.0.2/bin/javac 2
 alternatives --set java /opt/jdk-15.0.2/bin/java
