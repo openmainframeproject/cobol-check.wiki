@@ -7,7 +7,10 @@ This guide is for people who want to contribute to the cobol-check project and a
   * [[Install Java JDK (Unix and Linux)]]
   * [[Install Gradle (Unix and Linux)]]
   * [[Install GnuCOBOL (Unix and Linux)]]
-  * [[Install VSCode and Extensions (Unix and Linux)]]
+  * Install an IDE or text editor 
+    * [[Install JetBrains IntelliJ IDEA (Unix and Linux)]]
+    * [[Install Eclipse IDE (Unix and Linux)]]
+    * [[Install VSCode and Extensions (Unix and Linux)]]
   * [[Clone the cobol-check repository (Unix and Linux)]]
 * Scripts
   * [[Helper Scripts (Unix and Linux)]]
