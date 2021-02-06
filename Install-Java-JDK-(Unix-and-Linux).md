@@ -46,12 +46,43 @@ dnf search openjdk
 
 If it is available you can follow the instructions in the [Fedora documentation](https://docs.fedoraproject.org/en-US/quick-docs/installing-java/)
 
-Otherwise, you can download the distribution archive from [the jdk.net site](https://jdk.java.net/15/) or download it via wget:
+Otherwise, you can download the distribution archive from [the jdk.net site](https://jdk.java.net/15/) or download it via wget. Commands shown in this section are done as root or sudo.
 
 ```shell 
 cd /tmp 
 https://download.java.net/java/GA/jdk15.0.2/0d1cfde4252546c6931946de8db48ee2/7/GPL/openjdk-15.0.2_linux-aarch64_bin.tar.gz
 ```
+
+Extract the archive (change the filename as appropriate): 
+
+```shell 
+tar xzf openjdk-15.0.2_linux-aarch64_bin.tar.gz
+``` 
+
+Relocate to /opt:
+
+```shell 
+mv jdk-15.0.2 /opt
+```
+
+Set alternatives to refer to the new version: 
+
+```shell 
+cd /opt/jdk-15.0.2 
+alternatives --install /usr/bin/java java /opt/jdk-15.0.2/bin/java 2/opt/jdk1.8.0_241/bin/java 2 
+alternatives --install /usr/bin/jar jar /opt/jdk-15.0.2/bin/jar 2
+alternatives --install /usr/bin/javac javac /opt/jdk-15.0.2/bin/javac 2
+alternatives --set java /opt/jdk-15.0.2/bin/java
+alternatives --set jar /opt/jdk-15.0.2/bin/jar
+alternatives --set javac /opt/jdk-15.0.2/bin/javac
+``` 
+
+Set environment variables, for instance in ~/.bashrc: 
+
+```shell 
+export JAVA_HOME=/opt/jdk-15.0.2/
+export JRE_HOME=/opt/jdk-15.0.2/jre/
+``` 
 
 ### Ubuntu Linux 
 
