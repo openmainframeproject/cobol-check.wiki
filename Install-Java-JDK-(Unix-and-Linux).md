@@ -38,6 +38,8 @@ jdk:
 
 ### CentOS/Fedora Linux 
 
+**Note:** If you intend to use JetBrains IntelliJ IDEA for development, you _must_ install the Oracle JDK and _not_ OpenJDK.
+
 Your version of CentOS or Fedora probably ships with the tools you need to download and extract archives. In case you need to install such tools, you can do it with dnf: 
 
 ```shell 
