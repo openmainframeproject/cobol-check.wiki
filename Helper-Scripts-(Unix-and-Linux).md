@@ -1,5 +1,11 @@
 [[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] -> 
 
+## Recommendation 
+
+We recommend you prepend the PATH variable with "." so that scripts in the current working directory will be found. This eliminates the need to type "./" in front of the helper scripts.
+
+## Scripts
+
 #### cobolcheck
 
 Run the cobol-check application (after creating the jar with _run fatJar_). This script assumes it is running from the project root and the executable jar is located in build/libs.
