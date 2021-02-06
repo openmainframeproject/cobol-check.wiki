@@ -29,4 +29,4 @@ This information is for developers who want to contribute to the project.
   * [[Unix and Linux Platform Guide]]
   * [[Microsoft Windows Platform Guide]]
   * [[Apple OS X Platform Guide]]
-
+  * [IBM z/OS Platform Guide](https://github.com/neopragma/cobol-check/wiki/IBM-zOS-Platform-Guide)
