@@ -10,7 +10,7 @@ Install using snap.
 sudo dnf install snapd 
 sudo ln -s /var/lib/snapd/snap /snap
 sudo snap search eclipse
-sudo snap install eclipse
+sudo snap install --classic eclipse
 ```
 
 ### Problems
@@ -33,6 +33,6 @@ If you install using snap like this, the IDE seems to work:
 sudo apt install snapd 
 sudo ln -s /var/lib/snapd/snap /snap
 sudo snap search eclipse
-sudo snap install eclipse
+sudo snap install --classic eclipse
 ```
 
