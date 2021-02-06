@@ -20,6 +20,7 @@ This information is for developers who want to contribute to the project.
 * [[Issues and Commit Messages]]
 * [[Java Coding Standards]]
 * [[Versioning]] 
+* [[Jacoco Issues]]
 * [[SonarQube Issues]]
 * [[Exception Handling]]
 * [[Logging]]
