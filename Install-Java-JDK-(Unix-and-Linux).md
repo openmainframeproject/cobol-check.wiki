@@ -36,7 +36,7 @@ jdk:
 
 ## Installation guides
 
-### Fedora Linux 
+### CentOS/Fedora Linux 
 
 Check to see if the desired version of Java is available from standard repositories:
 
