@@ -50,13 +50,13 @@ Otherwise, you can download the distribution archive from [the jdk.net site](htt
 
 ```shell 
 cd /tmp 
-https://download.java.net/java/GA/jdk15.0.2/0d1cfde4252546c6931946de8db48ee2/7/GPL/openjdk-15.0.2_linux-aarch64_bin.tar.gz
+https://download.java.net/java/GA/jdk15.0.2/0d1cfde4252546c6931946de8db48ee2/7/GPL/openjdk-15.0.2_linux-x64_bin.tar.gz
 ```
 
 Extract the archive (change the filename as appropriate): 
 
 ```shell 
-tar xzf openjdk-15.0.2_linux-aarch64_bin.tar.gz
+tar xzf openjdk-15.0.2_linux-x64_bin.tar.gz
 ``` 
 
 Relocate to /opt:
@@ -82,6 +82,7 @@ Set environment variables, for instance in ~/.bashrc:
 ```shell 
 export JAVA_HOME=/opt/jdk-15.0.2/
 export JRE_HOME=/opt/jdk-15.0.2/jre/
+export PATH=$PATH:$JAVA_HOME/bin
 ``` 
 
 ### Ubuntu Linux 
