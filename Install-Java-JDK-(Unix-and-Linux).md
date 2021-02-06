@@ -121,6 +121,10 @@ The JAVA_HOME environment variable must be set to point to JDK 15. By default, i
 /usr/lib/jvm/java-15-oracle
 ```
 
+#### Oracle JDK (Ubuntu Linux)
+
+Follow the procedure described above for CentOS/Fedora Linux.
+
 
 
 
