@@ -12,6 +12,8 @@ sudo snap search eclipse
 sudo snap install --classic code
 ```
 
+Start _code_ and install the _Java Extension Pack_. 
+
 ## Ubuntu Linux 
 
 Install using snap. 
@@ -22,4 +24,6 @@ sudo ln -s /var/lib/snapd/snap /snap
 sudo snap search eclipse
 sudo snap install --classic code
 ```
+
+Start _code_ and install the _Java Extension Pack_. 
 
