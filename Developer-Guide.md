@@ -26,10 +26,7 @@ This information is for developers who want to contribute to the project.
 * [[Internationalization]]
 * [[Build Notes]]
 * Platform-specific Information
-  * [[Ubuntu Platform Guide]] 
-  * [[Fedora Platform Guide]]
   * [[Unix and Linux Platform Guide]]
   * [[Microsoft Windows Platform Guide]]
   * [[Apple OS X Platform Guide]]
-  * [[IBM zOS Platform Guide]]
 
