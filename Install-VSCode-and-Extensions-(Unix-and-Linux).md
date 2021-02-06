@@ -8,6 +8,9 @@ After installing by one of the methods documented below, start Code and install 
 - Gradle Extension Pack
 - Git Extension Pack
 
+## Recommendation 
+
+We recommend you prepend the PATH variable with "." so that scripts in the current working directory will be found. This eliminates the need to type "./" in front of the [[Helper Scripts]].
 
 ## CentOS/Fedora Linux 
 
