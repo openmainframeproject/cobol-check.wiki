@@ -46,7 +46,11 @@ dnf search openjdk
 
 If it is available you can follow the instructions in the [Fedora documentation](https://docs.fedoraproject.org/en-US/quick-docs/installing-java/)
 
-Otherwise, you can download the distribution archive from [the jdk.net site](https://jdk.java.net/15/) or download it via wget. Commands shown in this section are done as root or sudo.
+Otherwise, you can download the distribution archive and extract it locally on your system. 
+
+#### OpenJDK (CentOS/Fedora Linux) 
+
+Download the distribution archive from [the jdk.net site](https://jdk.java.net/15/) or download it via wget. Commands shown in this section are done as root or sudo.
 
 ```shell 
 cd /tmp 
@@ -85,9 +89,21 @@ export JRE_HOME=/opt/jdk-15.0.2/jre/
 export PATH=$PATH:$JAVA_HOME/bin
 ``` 
 
+#### Oracle JDK (CentOS/Fedora Linux) 
+
+1. Open a web browser and navigate to [Oracle Java SE Downloads](https://www.oracle.com/java/technologies/javase-downloads.html). 
+2. Find the version of the JDK you want and navigage to "JDK Downloads". 
+3. Choose the distribution for your architecture.
+4. Accept the license agreement.
+5. Download the archive. 
+
+From there, the procedure is the same as for installing OpenJDK except for the directory names.  
+
 ### Ubuntu Linux 
 
-#### Install OpenJDK 15
+#### OpenJDK (Ubuntu Linux) 
+
+Java 15 is in the standard repositories. If you need a version not in the standard repositories, follow the procedure described above for CentOS/Fedora Linux.
 
 ```shell 
 sudo apt install openjdk-15-jdk 
