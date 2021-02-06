@@ -12,7 +12,11 @@ sudo snap search eclipse
 sudo snap install --classic code
 ```
 
-Start _code_ and install the _Java Extension Pack_. 
+Start _code_ and install:
+
+- Java Extension Pack
+- Gradle Extension Pack
+- Git Extension Pack
 
 ## Ubuntu Linux 
 
@@ -25,5 +29,8 @@ sudo snap search eclipse
 sudo snap install --classic code
 ```
 
-Start _code_ and install the _Java Extension Pack_. 
+Start _code_ and install:
 
+- Java Extension Pack
+- Gradle Extension Pack
+- Git Extension Pack 
