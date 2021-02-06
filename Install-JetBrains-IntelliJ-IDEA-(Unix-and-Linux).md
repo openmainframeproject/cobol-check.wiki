@@ -2,7 +2,7 @@
 
 **Note:** To use JetBrains IntelliJ IDEA, you _must_ install the Oracle JDK and _not_ the OpenJDK.
 
-## CentOS/Fedora Linux 
+## CentOS/Fedora, Ubuntu Linux 
 
 Open a Web browser and visit [JetBrains](https://www.jetbrains.com). Navigate to Developer Tools and choose the variant of IntelliJ IDEA you want (paid or community). The community edition is sufficient for working on the Cobol Check project. 
 
@@ -15,5 +15,4 @@ sudo mv idea-IC-203.7148.57 /opt
 sudo ln -s /opt/idea-IC-203.7148.57/bin/idea.sh /usr/bin/idea 
 ```
 
-## Ubuntu Linux 
 
