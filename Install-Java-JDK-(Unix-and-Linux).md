@@ -38,7 +38,7 @@ jdk:
 
 ### CentOS/Fedora Linux 
 
-**Note:** If you intend to use JetBrains IntelliJ IDEA or the Eclipse IDE for development, you _must_ install the Oracle JDK and _not_ OpenJDK.
+**Note:** If you intend to use JetBrains IntelliJ IDEA, the Eclipse IDE, or NetBeans for development, you _must_ install the Oracle JDK and _not_ OpenJDK.
 
 Your version of CentOS or Fedora probably ships with the tools you need to download and extract archives. In case you need to install such tools, you can do it with dnf: 
 
@@ -111,7 +111,7 @@ From there, the procedure is the same as for installing OpenJDK except for the d
 
 #### OpenJDK (Ubuntu Linux) 
 
-**Note:** If you intend to use JetBrains IntelliJ IDEA or the Eclipse IDE for development, you _must_ install the Oracle JDK and _not_ OpenJDK.
+**Note:** If you intend to use JetBrains IntelliJ IDEA, the Eclipse IDE, or NetBeans for development, you _must_ install the Oracle JDK and _not_ OpenJDK.
 
 Java 15 is in the standard repositories. If you need a version not in the standard repositories, follow the procedure described above for CentOS/Fedora Linux.
 
