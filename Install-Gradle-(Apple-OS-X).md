@@ -1,4 +1,4 @@
-[[Home]] -> [[Developer Guide]] -> [[Apple OSX Platform Guide]]
+[[Home]] -> [[Developer Guide]] -> [[Apple OS X Platform Guide]]
 
 Install gradle using homebrew:
 
