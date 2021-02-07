@@ -1,4 +1,4 @@
-[[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] -> 
+[[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] -> [[Install Java JDK (Unix and Linux)]] ->
 
 **Note:** If you intend to use JetBrains IntelliJ IDEA, the Eclipse IDE, or NetBeans for development, you _must_ install the Oracle JDK and _not_ OpenJDK.
 
