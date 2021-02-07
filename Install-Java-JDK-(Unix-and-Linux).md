@@ -36,6 +36,9 @@ jdk:
 
 ## Installation guides
 
+* [[Install JDK CentOS Fedora]] 
+* [[Install JDK Ubuntu]]
+
 ### CentOS/Fedora Linux 
 
 **Note:** If you intend to use JetBrains IntelliJ IDEA, the Eclipse IDE, or NetBeans for development, you _must_ install the Oracle JDK and _not_ OpenJDK.
