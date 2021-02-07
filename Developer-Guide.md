@@ -18,6 +18,7 @@ This information is for developers who want to contribute to the project.
 * [[Implementation Notes]]
 * [[Contributing]]
 * [[Issues and Commit Messages]]
+* [[Tools and Versions]]
 * [[Java Coding Standards]]
 * [[Versioning]] 
 * [[Jacoco Issues]]
