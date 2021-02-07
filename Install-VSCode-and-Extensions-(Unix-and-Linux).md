@@ -4,9 +4,10 @@
 ## Extensions 
 
 After installing by one of the methods documented below, start Code and install the following extensions: 
-- Java Extension Pack
-- Gradle Extension Pack
-- Git Extension Pack
+- Java Extension Pack - several extensions to facilitate working with Java source 
+- Gradle Extension Pack - extensions to simplify working with Gradle
+- Git Extension Pack - extensions to connect VSCode with Github
+- COBOL (bitlang) - syntax highlighting and autocompletion for Cobol source
 
 ## CentOS/Fedora Linux 
 
