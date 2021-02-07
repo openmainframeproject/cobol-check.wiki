@@ -38,7 +38,7 @@ jdk:
 
 * [[Install JDK CentOS Fedora]] 
 * [[Install JDK Ubuntu]]
-
+* [[Install JDK FreeBSD]]
 
 
 
