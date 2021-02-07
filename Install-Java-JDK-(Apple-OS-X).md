@@ -38,3 +38,18 @@ brew update
 ``` 
 
 The update may take several minutes. 
+
+If you now have the latest version, install it with 
+
+```shell 
+brew install java 
+sudo ln -sfn /usr/local/opt/openjdk/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk.jdk
+``` 
+
+It's necessary to create the symbolic link manually because homebrew does not create it automatically.
+
+Check the version that was installed: 
+
+```shell 
+java -version 
+```
