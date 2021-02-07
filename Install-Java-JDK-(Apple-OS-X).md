@@ -53,3 +53,11 @@ Check the version that was installed:
 ```shell 
 java -version 
 ```
+
+## Set the JAVA_HOME environment variable 
+
+Edit or create file .profile in your user home directory. Add the following line: 
+
+```shell 
+export JAVA_HOME=$(/usr/libexec/java_home)
+``` 
