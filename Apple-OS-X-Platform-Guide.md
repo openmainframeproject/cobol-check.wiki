@@ -1,10 +1,6 @@
 [[Home]] -> [[Developer Guide]] ->
 
-## Gradle 
+* [[Install Java JDK (Mac OS X)]]
+* [[Install Gradle (Mac OS X)]]
 
-Install gradle using homebrew:
-
-```shell
-brew install gradle 
-``` 
 
