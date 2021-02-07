@@ -4,7 +4,7 @@ Tried on FreeBSD 12.2.
 
 There are two options for a JDK: OpenJDK and Oracle JDK. If you intend to work with JetBrains IntelliJ IDEA, Eclipse IDE, or NetBeans, then you _must_ install the Oracle JDK and _not_ OpenJDK. 
 
-### OpenJDK install  
+## OpenJDK install  
 
 #### Install binaries via pkg 
 
@@ -41,4 +41,11 @@ Set the JAVA_HOME variable in ~/.profile:
 ```
 export JAVA_HOME=/usr/local 
 ``` 
+
+## Oracle JDK install 
+
+According to this source: [https://www.freebsd.org/java/](https://www.freebsd.org/java/), a port of the Linux build is available from pkg and from ports that will run under Linux compatibility, but as of February, 2021, we did not find this item. In addition, it is unclear which version of the JDK is (was?) supported in this way. 
+
+You could attempt to install the "Linux x64 Compress Archive" from here: [https://www.oracle.com/java/technologies/javase-jdk15-downloads.html](https://www.oracle.com/java/technologies/javase-jdk15-downloads.html) but we have not attempted it. 
+
 
