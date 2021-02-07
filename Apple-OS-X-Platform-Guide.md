@@ -10,5 +10,7 @@
     * [[Install Eclipse IDE (Apple OS X)]] 
     * [[Install VSCode (Apple OS X)]]
   * [[Clone the Cobol Check Repository (Apple OS X)]]
+* Additional Information 
+  Other than the details of tool installation, working on OS X is similar to other Unix systems. Most of the information in the [[Unix and Linux Platform Guide]] will apply to OSX, as well. 
 
 
