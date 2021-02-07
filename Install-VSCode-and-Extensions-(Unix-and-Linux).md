@@ -30,3 +30,12 @@ sudo ln -s /var/lib/snapd/snap /snap
 sudo snap search eclipse
 sudo snap install --classic code
 ```
+
+## FreeBSD 
+
+#### Via pkg 
+
+```shell 
+pkg install vscode 
+``` 
+
