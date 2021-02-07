@@ -1,4 +1,4 @@
-[[Home]] -> [[Developer Guide]] -> [[Apple OS X Platform Guide]]
+[[Home]] -> [[Developer Guide]] -> [[Apple OS X Platform Guide]] ->
 
 Install GnuCOBOL using homebrew. As of February, 2021, the latest version in homebrew is 3.1.
 
