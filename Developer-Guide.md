@@ -26,6 +26,7 @@ This information is for developers who want to contribute to the project.
 * [[Exception Handling]]
 * [[Logging]]
 * [[Internationalization]]
+* [[Build Notes]]
 * Platform-specific Information
   * [[Unix and Linux Platform Guide]]
   * [[Microsoft Windows Platform Guide]]
