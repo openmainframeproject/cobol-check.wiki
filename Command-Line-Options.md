@@ -2,7 +2,7 @@
 
 #### -c | --config-file _path-to-config-file_
 
-The absolute path to the cobol-check configuration file on your development system. Defaults to ```_project-root_/config.properties```.
+The absolute path to the cobol-check configuration file on your development system. Defaults to ```[project-root]/config.properties```.
 
 #### -l | --log-level _logging-level_ 
 
