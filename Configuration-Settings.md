@@ -53,11 +53,6 @@ If the downloaded application source files are stored on your local system with 
 application.source.filename.suffix = CBL
 ```
 
-
-#### cobolcheck.copybook.directory = copybooks 
-
-The relative path starting from resources.directory where the cobol-check copybooks to be inserted into test programs are located. These are the Working-Storage (ZUTZPCWS) and Procedure Division (ZUTZPCPD) copybooks injected into the copy of the program under test.
-
 #### cobolcheck.prefix = UT
 
 Prefix for field names and paragraph names in the test management code that cobol-check inserts into programs to be tested. The default is "UT". If this conflicts with names in the programs to be tested, you can override it with a value you specify here. The value of cobolcheck.prefix will be used in COPY REPLACING statements when cobol-check inserts its test management code into the program under test.
