@@ -1,6 +1,6 @@
 [[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] -> [[Install Java JDK (Unix and Linux)]] -> 
 
-Tried on FreeBSD 12.2.
+**Note:** We had trouble with Gradle support on FreeBSD 12.2. Dropped back to 11.3.
 
 There are two options for a JDK: OpenJDK and Oracle JDK. If you intend to work with JetBrains IntelliJ IDEA, Eclipse IDE, or NetBeans, then you _must_ install the Oracle JDK and _not_ OpenJDK. 
 
