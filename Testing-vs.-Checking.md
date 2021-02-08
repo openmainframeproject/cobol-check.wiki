@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[General User Guide]] -> [[About Unit Testing]] ->
+[[Home]] -> [[About Unit Testing]] ->
 
 People tend to use the word _test_ to refer to two distinct activities. When we explore a piece of software to discover its limits and possibilities, and to learn how it might behave under different conditions, we say we're _testing_ the software. When we verify a piece of software produces the correct result, and we know that result in advance, we also say we're _testing_ the software. But these are really different activities, carried out in different ways and for different reasons. By using the same term for both, we sometimes create confusion about what we're doing.
 
