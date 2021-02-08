@@ -16,11 +16,15 @@ The value can be any one of the following, case insensitive:
 * debug
 * trace
 
-Default is _info_.
+Default is info.
 
-#### -t | --test-suite-path 
+#### -p | --programs
 
-Path to test suite(s). Can take colon-delimited list. Can take globs.
+Name(s) of program(s) to be tested. Default is nothing. Can take a list (space-delimited). Can take a glob.
+
+#### -t | --tests
+
+Name(s) of test(s) to run. Default is to run all tests located under the program's test suite directory.
 
 #### -h | --help 
 
