@@ -67,7 +67,7 @@ For each program under test in a given run, cobol-check creates a copy of the pr
 
 #### config.loaded = production | test
 
-This is for the tool to check itself to see if it has been initialized as expected. In _config.properties_ this will be set to _production_. In _testconfig.properties_ it will be set to _test_. Users who create additional environments where cobol-check needs to run are free to define any value they wish for this property. 
+This value is echoed to the output when Cobol Check is executed, for informational purposes. It has no effect on Cobol Check functionality. If you have different config files for different environments or different testing situations, you can set different values here so you can be sure you are running with the configuration you think you are.
 
 #### copybook.expansion = false | true
 
@@ -76,10 +76,6 @@ This controls whether cobol-check expands Cobol copybooks in the application und
 #### locale.language, locale.country, locale.variant = (commented out by default)
 
 You can set these to cause the tool to use a different default Locale than the system default, if desired. You can set all three, or language and country, or just language. When omitted, the tool uses the system default Locale for localizing messages on exceptions and log entries.
-
-#### resources.directory = (no default)
-
-The relative path on the project classpath (during development) where resource files are located for cobol-check's own development and testing. Typically this will be a value such as src/main/resources or src/test/resources.
 
 #### test.suite.directory = (no default) 
 
