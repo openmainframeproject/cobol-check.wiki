@@ -5,6 +5,7 @@ This section provides general information about unit testing and covers informat
 * [[A Brief Example]]
 * [[Common Test Case Patterns]]
 * [[Test Suite Syntax]]
+* [[Command Line Options]]
 * [[About Unit Testing]] 
   * [[Testing vs. Checking]]
   * [[What is a Unit Test?]]
