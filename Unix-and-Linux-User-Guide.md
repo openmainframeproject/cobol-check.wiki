@@ -4,7 +4,7 @@ This guide is for Cobol programmers who want to work off-platform on a Unix or L
 
 * Environment Setup
   * [[Install Java runtime support (Unix and Linux)]]
-  * [[Install Install Cobol Check (Unix and Linux)]]
+  * [[Install Cobol Check (Unix and Linux)]]
   * [[Cobol-check project directory layout (Unix and Linux)]]
   * [[Install GnuCOBOL (Unix and Linux)]]
   * [[Install VSCode (Unix and Linux)]]
