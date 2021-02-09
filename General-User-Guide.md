@@ -16,8 +16,9 @@ This section provides general information about unit testing and covers informat
   * [[Should We Use Mocks?]]
   * [[Lessons about Mocks from the Proof of Concept]]
 * [[Configuration Settings]]
-* Command-line options - please see platform-specific guides
-* [[Copybook Expansion]]
+* [[Exceptions]]
+* [[Messages]]
+
 
 
 
