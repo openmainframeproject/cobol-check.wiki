@@ -43,5 +43,6 @@ This information is for developers who want to contribute to the project.
     * [[Jacoco Issues]]
     * [[SonarQube Issues]]
     * [[VSCode: Enable Preview Features]]
+    * [[Eclipse IDE: Enable Preview Features]]
   * Fixes
     * [[IntelliJ IDEA: Change the JDK Version]] 
