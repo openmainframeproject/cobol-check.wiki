@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[General User Guide]] -> [[Mocks and Stubs]] ->
+[[Home]] -> [[Developer Guide]] ->
 
 As of this writing, cobol-check does not yet support mocks at all. The current stage of development is to re-implement the basic functionality of the [proof of concept project](https://github.com/neopragma/cobol-unit-test). In some areas, we are implementing the functionality differently than the proof of concept, due to lessons learned. Support for mocks is one of those areas. 
 
