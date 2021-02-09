@@ -18,3 +18,4 @@ The Cobol Check development team has verified the following platforms can suppor
 | amd64  | Ubuntu Linux    | 18.04 LTS  | Oracle   | 15      | GnuCOBOL | 3.1          | VSCode        | 
 | amd64  | Ubuntu Linux    | 18.04 LTS  | OpenJDK  | 15      | GnuCOBOL | 3.1          | VSCode        | 
       
+See [[Platform Certification]]
