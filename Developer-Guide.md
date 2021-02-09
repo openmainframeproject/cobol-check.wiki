@@ -37,7 +37,10 @@ This information is for developers who want to contribute to the project.
   * [[Microsoft Windows Platform Guide]]
   * [[Apple OS X Platform Guide]]
   * [IBM z/OS Platform Guide](https://github.com/neopragma/cobol-check/wiki/IBM-zOS-Platform-Guide)
-* Miscellaneous Information
-  * [[How to Change the JDK Version in IntelliJ IDEA]] 
-  * [[Jacoco Issues]]
-  * [[SonarQube Issues]]
+* Problems and Fixes
+  * Problems
+    * [[FreeBSD 12 pipefail issue]]
+    * [[Jacoco Issues]]
+    * [[SonarQube Issues]]
+  * Fixes
+    * [[How to Change the JDK Version in IntelliJ IDEA]] 
