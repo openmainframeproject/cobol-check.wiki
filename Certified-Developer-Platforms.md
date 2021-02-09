@@ -16,27 +16,3 @@ The Cobol Check development team has verified the following platforms can suppor
 | amd64  | Ubuntu Linux    | 18.04 LTS  | Oracle   | 15      | GnuCOBOL | 3.1          | VSCode        | 
 | amd64  | Ubuntu Linux    | 18.04 LTS  | OpenJDK  | 15      | GnuCOBOL | 3.1          | VSCode        | 
       
-## Platform Certification 
-
-### Developer Platforms 
-
-A Cobol Check team member does the following: 
-
-1. Clone the Cobol Check repo
-2. Run ./run clean test 
-
-Without requiring any additional setup actions, the build runs clean. 
-
-### User Platforms 
-
-A Cobol Check team member does the following: 
-
-1. Download the latest Cobol Check distribution for the platform. 
-2. Expand the distribution archive. 
-3. Run the samples: 
-
-```shell 
-./cobolcheck -p ALPHA NUMBERS 
-``` 
-
-Without requiring any additional setup actions, the samples run properly. 
