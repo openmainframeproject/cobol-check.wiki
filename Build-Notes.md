@@ -1,10 +1,12 @@
 [[Home]] -> [[Developer Guide]] ->  
 
+## Helper scripts - Linux/Unix
+
+### Gradle helper script 
+
 This project uses gradle for builds. 
 
-#### Helper script 
-
-The helper script named ```run``` wraps ```./gradlew``` for convenience. 
+The script named ```run``` wraps ```./gradlew``` for convenience. 
 
 #### Run unit tests 
 
@@ -44,3 +46,8 @@ Depends on fatJar task.
 run prepareDistribution 
 ``` 
 
+### Run a Sonar scan 
+
+```shell 
+sonar-scan 
+```
