@@ -42,6 +42,6 @@ This information is for developers who want to contribute to the project.
     * [[FreeBSD 12 pipefail issue]]
     * [[Jacoco Issues]]
     * [[SonarQube Issues]]
-    * [[VSCode Enable Preview Features]]
+    * [[VSCode: Enable Preview Features]]
   * Fixes
     * [[IntelliJ IDEA: Change the JDK Version]] 
