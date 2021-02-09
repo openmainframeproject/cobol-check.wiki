@@ -44,4 +44,4 @@ This information is for developers who want to contribute to the project.
     * [[SonarQube Issues]]
     * [[VSCode Enable Preview Features]]
   * Fixes
-    * [[How to Change the JDK Version in IntelliJ IDEA]] 
+    * [[IntelliJ IDEA: Change the JDK Version]] 
