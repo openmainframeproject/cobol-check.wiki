@@ -20,7 +20,7 @@ General
   * [[Contributing]]
   * [[Issues and Commit Messages]]
   * [[Tools and Versions]]
-Standards
+* Standards
   * [[Java Coding Standards]]
   * [[Versioning]] 
   * [[Exception Handling]]
