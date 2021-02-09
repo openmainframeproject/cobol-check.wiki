@@ -36,4 +36,3 @@ This information is for developers who want to contribute to the project.
   * [IBM z/OS Platform Guide](https://github.com/neopragma/cobol-check/wiki/IBM-zOS-Platform-Guide)
 * Miscellaneous Information
   * [[How to Change the JDK Version in IntelliJ IDEA]] 
-  * [[Lessons About Mocks from the Proof of Concept]]
