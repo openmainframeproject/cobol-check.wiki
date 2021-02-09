@@ -19,7 +19,6 @@ This information is for developers who want to contribute to the project.
   * [[Implementation Notes]]
   * [[Contributing]]
   * [[Issues and Commit Messages]]
-  * [[Tools and Versions]]
 * Standards
   * [[Java Coding Standards]]
   * [[Versioning]] 
@@ -27,6 +26,7 @@ This information is for developers who want to contribute to the project.
   * [[Logging]]
   * [[Internationalization]]
 * Tools and Build Notes
+  * [[Tools and Versions]]
   * [[Helper Scripts]]
 * Development Platforms
   * [[Certified Developer Platforms]]
