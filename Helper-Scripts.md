@@ -51,3 +51,9 @@ run prepareDistribution
 ```shell 
 sonar-scan 
 ```
+
+### Pad lines in a file to 80 chars for upload to z/OS 
+
+```shell
+pad
+```
