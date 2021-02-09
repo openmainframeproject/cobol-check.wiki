@@ -2,7 +2,7 @@
 
 The Cobol Check development team has verified the following platforms can run the samples from at least one version of Cobol Check available from the [project home page](https://neopragma.com/projects/Cobol%20Check/). 
 
-| Arch   | OS              | OS Version | JDK      | JDK Ver | Compiler | Compiler Ver | Cobol Check | 
+| Arch   | OS              | OS Version | JRE      | JRE Ver | Compiler | Compiler Ver | Cobol Check | 
 | ------ | --------------- | ---------- | -------- | ------- | -------- | ------------ | ----------- | 
 | amd64  | Fedora Linux    | 33         | Oracle   | 15      | GnuCOBOL | 3.1          | 0.0.0       | 
 | amd64  | Fedora Linux    | 33         | OpenJDK  | 15      | GnuCOBOL | 3.1          | 0.0.0       | 
