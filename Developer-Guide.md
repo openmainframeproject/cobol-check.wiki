@@ -26,7 +26,7 @@ This information is for developers who want to contribute to the project.
 * [[Exception Handling]]
 * [[Logging]]
 * [[Internationalization]]
-* [[Build Notes]]
+* [[Helper Scripts]]
 * [[Certified Developer Platforms]]
 * [[Platform Certification]]
 * Platform-specific Information
