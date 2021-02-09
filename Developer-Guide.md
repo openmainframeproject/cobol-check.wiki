@@ -14,7 +14,7 @@ This information is for developers who want to contribute to the project.
 
 ### Documentation for Developers
 
-General
+* General
   * [[Overall Design Goals]]
   * [[Implementation Notes]]
   * [[Contributing]]
@@ -28,7 +28,7 @@ General
   * [[Internationalization]]
 * Tools and Build Notes
   * [[Helper Scripts]]
-Development Platforms
+* Development Platforms
   * [[Certified Developer Platforms]]
   * [[Platform Certification]]
 * Platform-specific Information
