@@ -2,8 +2,6 @@
 
 This guide is for people who want to contribute to the cobol-check project and are working on a Unix or Linux system.
 
-* Announcements and Warnings 
-  * CURRENT [[FreeBSD 12 pipefail issue]]
 * Development Environment Setup
   * [[Install Java JDK (Unix and Linux)]]
   * [[Install Gradle (Unix and Linux)]]
