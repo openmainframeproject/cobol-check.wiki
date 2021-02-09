@@ -1,4 +1,4 @@
-Welcome to the cobol-check wiki!
+Welcome to the Cobol Check wiki!
 
 ## Documentation 
 
