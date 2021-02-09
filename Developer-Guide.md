@@ -14,21 +14,23 @@ This information is for developers who want to contribute to the project.
 
 ### Documentation for Developers
 
-* [[Overall Design Goals]]
-* [[Implementation Notes]]
-* [[Contributing]]
-* [[Issues and Commit Messages]]
-* [[Tools and Versions]]
-* [[Java Coding Standards]]
-* [[Versioning]] 
-* [[Jacoco Issues]]
-* [[SonarQube Issues]]
-* [[Exception Handling]]
-* [[Logging]]
-* [[Internationalization]]
-* [[Helper Scripts]]
-* [[Certified Developer Platforms]]
-* [[Platform Certification]]
+General
+  * [[Overall Design Goals]]
+  * [[Implementation Notes]]
+  * [[Contributing]]
+  * [[Issues and Commit Messages]]
+  * [[Tools and Versions]]
+Standards
+  * [[Java Coding Standards]]
+  * [[Versioning]] 
+  * [[Exception Handling]]
+  * [[Logging]]
+  * [[Internationalization]]
+* Tools and Build Notes
+  * [[Helper Scripts]]
+Development Platforms
+  * [[Certified Developer Platforms]]
+  * [[Platform Certification]]
 * Platform-specific Information
   * [[Unix and Linux Platform Guide]]
   * [[Microsoft Windows Platform Guide]]
@@ -36,3 +38,5 @@ This information is for developers who want to contribute to the project.
   * [IBM z/OS Platform Guide](https://github.com/neopragma/cobol-check/wiki/IBM-zOS-Platform-Guide)
 * Miscellaneous Information
   * [[How to Change the JDK Version in IntelliJ IDEA]] 
+  * [[Jacoco Issues]]
+  * [[SonarQube Issues]]
