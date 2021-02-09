@@ -39,10 +39,10 @@ This information is for developers who want to contribute to the project.
   * [IBM z/OS Platform Guide](https://github.com/neopragma/cobol-check/wiki/IBM-zOS-Platform-Guide)
 * Problems and Fixes
   * Problems
-    * [[FreeBSD 12 pipefail issue]]
-    * [[Jacoco Issues]]
-    * [[SonarQube Issues]]
-    * [[VSCode: Enable Preview Features]]
-    * [[Eclipse IDE: Enable Preview Features]]
+    * [[FreeBSD 12 pipefail issue]] <- not fixed in FreeBSD 13 ALPHA
+    * [[Jacoco Issues]] <- jacoco agent 0.8.7 not in standard repo
+    * [[SonarQube Issues]] <- sonarqube confused by preview features
+    * [[VSCode: Enable Preview Features]] <- tool appears to ignore settings
   * Fixes
+    * [[Eclipse IDE: Enable Preview Features]]
     * [[IntelliJ IDEA: Change the JDK Version]] 
