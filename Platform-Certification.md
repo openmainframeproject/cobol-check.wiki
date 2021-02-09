@@ -30,6 +30,6 @@ Without requiring any additional setup actions, the samples run properly.
 
 ### Follow-up 
 
-If it works, update the documentation at [[Certified User Platforms]] or [[Certified Developer Platform]] as appropriate. 
+If it works, update the documentation at [[Certified User Platforms]] or [[Certified Developer Platforms]] as appropriate. 
 
 If it doesn't work, try to fix things so it will work (without breaking it for platforms where it already works).
