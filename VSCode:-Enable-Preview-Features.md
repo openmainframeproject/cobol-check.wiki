@@ -1,0 +1,12 @@
+[[Home]] -> [[Developer Guide]] -> 
+
+#### DN 09 Feb 21
+
+Using the Java Test Runner extension from Microsoft and the Language Support for Java extension from Red Hat, there doesn't appear to be any way to make it honor the "--enable-preview" argument when running individual unit test cases. Making entries in settings.json has no effect. 
+
+The build.gradle file specifies "--enable-preview" and builds driven from Gradle work fine. 
+
+It would be convenient to be able to run individual test cases, as we can do with IntelliJ IDEA or the Eclipse IDE.
+
+
+
