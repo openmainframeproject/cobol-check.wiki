@@ -19,6 +19,7 @@ It never honors "--enable-preview" when I right-click on a test file name and ch
 References: 
 * [VSCode Java Testing](https://code.visualstudio.com/docs/java/java-testing)
 * [VSCode FAQ: How can I use VSCode with new Java versions?](https://code.visualstudio.com/docs/java/java-faq#_how-can-i-use-visual-studio-code-with-new-java-versions)
+* [Java on VSCode Update April 2020](https://devblogs.microsoft.com/java/java-on-visual-studio-code-update-april-2020/)
 
 
 
