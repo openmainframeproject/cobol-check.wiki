@@ -25,7 +25,7 @@ This information is for developers who want to contribute to the project.
   * [[Exception Handling]]
   * [[Logging]]
   * [[Internationalization]]
-  * [[Copyright Comments]]
+  * [[Copyright Notice]]
 * Tools and Build Notes
   * [[Tools and Versions]]
   * [[Helper Scripts]]
