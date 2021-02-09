@@ -1,4 +1,4 @@
-[[Home]]
+[[Home]] -> [[User Guide]] -> [[General User Guide]] ->
 
 ## Messages emitted by Cobol Check 
 
