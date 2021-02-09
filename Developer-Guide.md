@@ -28,6 +28,7 @@ This information is for developers who want to contribute to the project.
 * [[Internationalization]]
 * [[Build Notes]]
 * [[Certified Developer Platforms]]
+* [[Platform Certification]]
 * Platform-specific Information
   * [[Unix and Linux Platform Guide]]
   * [[Microsoft Windows Platform Guide]]
