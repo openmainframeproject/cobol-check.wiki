@@ -1,6 +1,6 @@
 [[Home]] -> [[Developer Guide]] -> 
 
-The Open Mainframe Projects requires each source file to contain a comment block with the copyright notice. This project has adopted the following guidelines: 
+The Open Mainframe Project (OMP) requires each source file to contain a comment block with the copyright notice. This project has adopted the following guidelines: 
 
 * Each Java source file under src/main/java must begin with the standard comment block.
 * Test files under src/test/java need not include the copyright notice. 
