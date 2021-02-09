@@ -6,5 +6,3 @@ Welcome to the Cobol Check wiki!
 * [[User Guide]]
 * [[Developer Guide]]  
 * [[Learning Resources]]
-* [[Mainframe Glossary]]
-* [[All References]] 
