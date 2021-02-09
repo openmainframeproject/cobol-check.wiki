@@ -5,6 +5,7 @@ This section provides general information about unit testing and covers informat
 * [[A Brief Example]]
 * [[Common Test Case Patterns]]
 * [[Test Suite Syntax]]
+* [[Certified User Platforms]]
 * [[Command Line Options]]
 * [[Default Directory Structure]]
 * [[How Cobol Check Works (Overview)]] 
