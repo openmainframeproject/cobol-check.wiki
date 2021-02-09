@@ -1,6 +1,8 @@
 [[Home]] -> [[Developer Guide]] -> 
 
-We "certify" platforms for using Cobol Check and for contributing to development. Any team member can certify a platform. 
+We "certify" platforms for using Cobol Check and for contributing to development, so that interested parties can find out whether Cobol Check is likely to work on their setup. Any team member can certify a platform. 
+
+Cobol Check _might_ work on a platform that hasn't been certified, if knowledgeable people tweak the setup in some way. We would like to know how to improve the distribution so that such tweaking isn't necessary in future. 
 
 ### Developer Platforms 
 
