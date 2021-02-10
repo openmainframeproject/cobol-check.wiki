@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[General User Guide]] -> [[Mocks and Stubs]] ->
+[[Home]] -> [[User Guide]] -> [[Mocks and Stubs]] ->
 
 Cobol-check replaces all I/O-related Cobol statements with comments in the program under test. You can specify a mock in your test suite when you want specific behavior to occur when the program under test attempts an I/O operation, such as: 
 
