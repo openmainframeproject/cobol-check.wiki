@@ -9,16 +9,28 @@ This setup follows advice from [Christian Chiarulli](https://www.chrisatmachine.
 Install required and recommended packages.
 
 ```shell
-sudo apt install curl xsel neovim 
+sudo apt install \
+     curl \
+     xsel \
+     python3-pip \
+     neovim 
 ``` 
+
+Install pynvim. 
+
+```shell 
+pip3 install pynvim 
+```
 
 Create some files for configuration settings.
 
 ```shell 
 cd 
-mkdir -p .config/nvim/general 
+mkdir -p .config/nvim
 touch .config/nvim/init.vim
+mkdir -p .config/nvim/general 
 touch .config/nvim/general/settings.vim
+touch .config/nvim/general/paths.vim
 ```
 
 
