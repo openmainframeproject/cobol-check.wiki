@@ -10,6 +10,7 @@ This guide is for people who want to contribute to the cobol-check project and a
     * [[Install JetBrains IntelliJ IDEA (Unix and Linux)]]
     * [[Install Eclipse IDE (Unix and Linux)]]
     * [[Install VSCode and Extensions (Unix and Linux)]]
+    * [[Install NeoVim and Plugins (Unix and Linux)]]
   * [[Clone the cobol-check repository (Unix and Linux)]]
 * Scripts
   * [[Helper Scripts (Unix and Linux)]]
