@@ -1,6 +1,6 @@
 [[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] -> 
 
-## CentOS/Fedora Linux - **_NOT RECOMMENDED_**
+## CentOS/Fedora Linux
 
 **Note:** When we attempted to set up a Fedora instance for development, the Eclipse IDE repeatedly died for no apparent reason, at different times, with no obvious pattern. We conclude this is not a reliable development setup. But if you know how to make it work or you wish to solve the problem, here are the installation instructions.
 
@@ -35,4 +35,8 @@ sudo ln -s /var/lib/snapd/snap /snap
 sudo snap search eclipse
 sudo snap install --classic eclipse
 ```
+
+### Fix 
+
+Do not install Eclipse IDE with snap. Use the Eclipse Installer instead. Download the installer from: [https://www.eclipse.org/downloads/packages/installer](https://www.eclipse.org/downloads/packages/installer).
 
