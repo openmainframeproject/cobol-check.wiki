@@ -4,7 +4,7 @@
 
 ## Ubuntu Linux (20.04.2 LTS) 
 
-This setup follows advice from [Christian Chiarulli](https://www.chrisatmachine.com/Neovim/02-vim-general-settings/).
+This setup follows general advice from [Christian Chiarulli](https://www.chrisatmachine.com/Neovim/02-vim-general-settings/) and Java-specific advice from [Zignar](https://zignar.net/2019/11/21/setup-neovim-for-java-development/).
 
 Install required and recommended packages.
 
