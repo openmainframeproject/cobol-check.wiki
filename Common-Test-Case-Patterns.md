@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[General User Guide]] ->
+[[Home]] -> [[User Guide]] ->
 
 * \[Release 0.1.0\] [[Paragraph with no input values]]
 * \[Release 0.1.0\] [[Set input values before invoking paragraph]] 
