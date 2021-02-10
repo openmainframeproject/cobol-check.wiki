@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[General User Guide]] -> [[Mocks and Stubs]] ->
+[[Home]] -> [[User Guide]] -> [[Mocks and Stubs]] ->
 
 Proponents of sound software engineering practices often remind us excessive use of mocks in test cases may be an indicator the code under test needs to be refactored. In particular, the code under test is likely to violate the principle of [_Separation of Concerns_](https://en.wikipedia.org/wiki/Separation_of_concerns).
 
