@@ -8,7 +8,7 @@ The Cobol Check development team has verified the following platforms can suppor
 - A Cobol compiler 
 - Development tools (IDE, editor) 
 
-| Arch   | OS              | OS Version | JDK      | JDK Ver | Compiler | Compiler Ver | IDE/Editor    | Issues     |
+| Arch   | OS              | OS Version | JDK      | JDK Ver | Cobol Compiler | Compiler Ver | IDE/Editor    | Issues     |
 | ------ | --------------- | ---------- | -------- | ------- | -------- | ------------ | ------------- | ---------- |
 | amd64  | Apple OS X      | 10         | Oracle   | 15      | GnuCOBOL | 3.1          | IntelliJ IDEA Community |
 | amd64  | Apple OS X      | 10         | Oracle   | 15      | GnuCOBOL | 3.1          | Eclipse IDE   |
