@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[General User Guide]] -> 
+[[Home]] -> [[User Guide]] ->
 
 The Cobol Check development team has verified the following platforms can run the samples from at least one version of Cobol Check available from the [project home page](https://neopragma.com/projects/Cobol%20Check/). 
 
