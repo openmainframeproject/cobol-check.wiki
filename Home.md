@@ -1,6 +1,6 @@
 Welcome to the Cobol Check wiki!
 
-## Documentation 
+## Cobol Check Documentation 
 
 * [[General Information]]
 * [[User Guide]]
