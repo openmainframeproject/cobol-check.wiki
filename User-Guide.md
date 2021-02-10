@@ -16,4 +16,6 @@
 * [[Configuration Settings]]
 * [[Exceptions]]
 * [[Messages]]
+* [[Where to Get Distributions]]
+* [[Cobol Development Setups]]
 
