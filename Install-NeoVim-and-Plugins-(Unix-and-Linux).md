@@ -1,8 +1,6 @@
 [[Home]] -> [[Developer Guide]] ->
 
-**IN PROGRESS - NOT VERIFIED** 
-
-## Ubuntu Linux (20.04.2 LTS) 
+## CentOS/Fedora (33, 34), Ubuntu/Mint Linux (20.04.2 LTS) 
 
 This setup works with OpenJDK. That is the main reason you might consider it instead of JetBrains IntelliJ IDEA, Eclipse IDE, NetBeans, or VSCode (They only work with the commercial Oracle JDK). NeoVim lacks support for Java refactoring.
 
