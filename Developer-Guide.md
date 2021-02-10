@@ -19,7 +19,8 @@ This information is for developers who want to contribute to the project.
   * [[Implementation Notes]]
   * [[Contributing]]
   * [[Issues and Commit Messages]]
-* Standards
+* Standards and Guidelines
+  * [[Help the User]]
   * [[Java Coding Standards]]
   * [[Versioning]] 
   * [[Exception Handling]]
