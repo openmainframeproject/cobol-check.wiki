@@ -2,9 +2,10 @@
 
 ## CentOS/Fedora Linux
 
-**Note:** When we attempted to set up a Fedora instance for development, the Eclipse IDE repeatedly died for no apparent reason, at different times, with no obvious pattern. We conclude this is not a reliable development setup. But if you know how to make it work or you wish to solve the problem, here are the installation instructions.
 
-Install using snap. 
+### Problem installing with snap
+
+Snap install: 
 
 ```shell 
 sudo dnf install snapd 
@@ -13,9 +14,17 @@ sudo snap search eclipse
 sudo snap install --classic eclipse
 ```
 
-### Problems
+#### Problem 1: Reliability
 
-1. The first time you start the Eclipse IDE, it displays a dialog asking whether you want to accept its default workspace and/or use the workspace by default on each startup. However, on Fedora this dialog box is truncated on the right side. The only practical way to continue is to press Enter and, if you wish, change the default workspace later. 
+When we attempted to set up a Fedora instance for development, the Eclipse IDE repeatedly died for no apparent reason, at different times, with no obvious pattern. We conclude this is not a reliable development setup. But if you know how to make it work or you wish to solve the problem, here are the installation instructions.
+
+#### Problem 2: JDK 15 support
+
+The snap version of Eclipse IDE does not support JDK 15. As of February 2021, the version in snap only supports up to JDK 13.
+
+### Problems 3: Usability
+
+The first time you start the Eclipse IDE, it displays a dialog asking whether you want to accept its default workspace and/or use the workspace by default on each startup. However, on Fedora this dialog box is truncated on the right side. The only practical way to continue is to press Enter and, if you wish, change the default workspace later. 
 
 ### Fix (CentOS/Fedora)
 
