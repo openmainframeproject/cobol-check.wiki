@@ -16,7 +16,13 @@ sudo apt install \
      neovim 
 ``` 
 
-Install pynvim. 
+After installing python3-pip, see if it installed pynvim as well.
+
+```shell 
+pip3 list | grep pynvim
+```
+
+If pynvim is not installed, install it. 
 
 ```shell 
 pip3 install pynvim 
