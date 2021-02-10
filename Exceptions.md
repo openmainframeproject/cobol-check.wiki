@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[General User Guide]] ->
+[[Home]] -> [[User Guide]] ->
 
 ## Exceptions possible in the field
 
