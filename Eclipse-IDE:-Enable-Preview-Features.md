@@ -13,4 +13,4 @@ To enable preview features:
 9. Choose "Apply and Close" 
 10. Respond "Yes" to the prompt to rebuild the project 
 
-
+Also change build configurations to specify vmArgs "--enable-preview".
