@@ -1,6 +1,7 @@
 [[Home]] -> 
 
 * [[A Brief Example]]
+* [[What Features Are Available Now?]]
 * [[Common Test Case Patterns]]
 * [[Test Suite Syntax]]
 * [[Certified User Platforms]]
