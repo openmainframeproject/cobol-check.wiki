@@ -1,9 +1,19 @@
 [[Home]] -> 
 
-Information that is common to all platforms is in the [[General User Guide]]. Platform-specific information is in the various platform-specific guides.
+* [[A Brief Example]]
+* [[Common Test Case Patterns]]
+* [[Test Suite Syntax]]
+* [[Certified User Platforms]]
+* [[Command Line Options]]
+* [[Default Directory Structure]]
+* [[How Cobol Check Works (Overview)]] 
+* [[Assertion Style]]
+* [[Mocks and Stubs]]
+  * [[What are Mocks and Stubs?]] 
+  * [[Mocks in CobolCheck]]
+  * [[Should We Use Mocks?]]
+  * [[Lessons about Mocks from the Proof of Concept]]
+* [[Configuration Settings]]
+* [[Exceptions]]
+* [[Messages]]
 
-  * [[General User Guide]]
-  * [[Unix and Linux User Guide]]
-  * [[Microsoft Windows User Guide]]
-  * [[Apple OS X User Guide]] 
-  * [[IBM zOS User Guide]]
