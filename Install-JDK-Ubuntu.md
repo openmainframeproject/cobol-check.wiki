@@ -17,7 +17,7 @@ sudo mkdir -p /usr/lib/java
 3. Extract the distribution archive into the destination directory:
 
 ```shell 
-sudo tar xvf openjdk-15.0.2_linux-aarch64_bin.tar.gz -C /usr/lib/java
+sudo tar xvf openjdk-15.0.2_linux-x64_bin.tar.gz -C /usr/lib/java
 ```
 
 4. Edit the /etc/environment file as sudo. Add the jdk directory to the PATH.
