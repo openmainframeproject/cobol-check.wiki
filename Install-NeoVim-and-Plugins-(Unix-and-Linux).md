@@ -6,10 +6,10 @@
 
 This setup follows advice from [Christian Chiarulli](https://www.chrisatmachine.com/Neovim/02-vim-general-settings/).
 
-Install prerequisite and recommended packages
+Install required and recommended packages
 
 ```shell
-sudo apt install curl xsel
+sudo apt install curl xsel neovim 
 ``` 
 
 
