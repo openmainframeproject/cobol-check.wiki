@@ -122,10 +122,6 @@ if filereadable("./gradlew")
 endif
 ```
 
-#### autoload 
-
-Put the file vim.plug into ~/.config/nvim/autoload, and install plugin plug-vim there.  
-
 #### settings.vim 
 
 Contents of ~/.config/nvim/general/settings.vim for this setup: 
