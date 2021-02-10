@@ -4,34 +4,9 @@
 
 ## Ubuntu Linux (20.04.2 LTS) 
 
-This setup works with OpenJDK. That is the main reason you might consider it instead of JetBrains IntelliJ IDEA, Eclipse IDE, NetBeans, or VSCode (They only work with the commercial Oracle JDK). NeoVim lacks support for Java refactoring, and there are some inconveniences related to running individual unit test cases (see "Before you proceed," below).
+This setup works with OpenJDK. That is the main reason you might consider it instead of JetBrains IntelliJ IDEA, Eclipse IDE, NetBeans, or VSCode (They only work with the commercial Oracle JDK). NeoVim lacks support for Java refactoring.
 
 This setup follows general advice from [Christian Chiarulli](https://www.chrisatmachine.com/Neovim/02-vim-general-settings/) and Java-specific advice from [Zignar](https://zignar.net/2019/11/21/setup-neovim-for-java-development/).
-
-### Before you proceed
-
-Be aware:
-
-* The test-vim plugin has a gradle test runner for Java, but it requires gradle to be on the path. A setup that uses the gradle wrapper to download gradle instead of installing gradle on the instance will not work. The plugin will not find ./gradlew. The Cobol Check project is set up that way. 
-* When you install gradle directly on Ubuntu 20.04.2, it conflicts with the JDK 15 toolchain. So, you cannot use the convenience methods of test-vim to run tests from within NeoVim. 
-
-In principle, you could extend the plugin or specify a custom test running, but that may require more of your time than you are willing to invest. 
-
-While editing, you can enter the command 
-
-```shell 
-:!./gradlew ... 
-``` 
-
-but this does not provide the level of convenience you normally get with the test-vim plugin. 
-
-You _can_ do this sort of thing
-
-```shell
-:!./run test --tests com.neopragma.cobolcheck.KeywordsTest.when_the_token_is_TRUE_it_is_treated_as_a_boolean_expected_result
-``` 
-
-but it will be a long, rainy day. 
 
 ### Installation
 
@@ -62,4 +37,71 @@ touch .config/nvim/general/settings.vim
 touch .config/nvim/general/paths.vim
 ```
 
+Contents of ~/.config/nvim/init.vim for this setup: 
+
+```shell 
+source $HOME/.config/nvim/general/settings.vim 
+source $HOME/.config/nvim/keys/mappings.vim 
+
+call plug#begin('~/.config/nvim/plugged')
+
+Plug 'autozimu/LanguageClient-neovim', {
+    \ 'branch': 'next',
+    \ 'do': 'bash install.sh',
+    \ }
+
+" Multi-entry selection UI.
+Plug 'junegunn/fzf'
+
+" Autocompletion plugins
+
+Plug 'ncm2/ncm2'
+Plug 'roxma/nvim-yarp'
+
+" enable ncm2 for all buffers
+autocmd BufEnter * call ncm2#enable_for_buffer()
+
+" IMPORTANT: :help Ncm2PopupOpen for more information
+set completeopt=noinsert,menuone,noselect
+
+" NOTE: you need to install completion sources to get completions. Check
+" our wiki page for a list of sources: https://github.com/ncm2/ncm2/wiki
+Plug 'ncm2/ncm2-bufword'
+Plug 'ncm2/ncm2-path'
+Plug 'ncm2/ncm2-bufword'
+Plug 'ncm2/ncm2-path'
+Plug 'ncm2/ncm2-tagprefix'
+Plug 'ncm2/ncm2-ultisnips'
+Plug 'ncm2/ncm2-markdown-subscope'
+Plug 'ncm2/ncm2-rst-subscope'
+
+autocmd BufEnter * call ncm2#enable_for_buffer()
+
+let g:LanguageClient_autoStart = 1
+" Use the location list instead of the quickfix list to show linter warnings
+let g:LanguageClient_diagnosticsList = "Location"
+let g:LanguageClient_rootMarkers = {
+    \ 'java': ['.git']
+    \ }
+let g:LanguageClient_serverCommands = {
+    \ 'java': ['java-lsp.sh']
+    \ }
+    
+    
+Plug 'vim-test/vim-test' 
+
+nmap <silent> t<C-n> :TestNearest<CR>
+nmap <silent> t<C-f> :TestFile<CR>
+nmap <silent> t<C-s> :TestSuite<CR>
+nmap <silent> t<C-l> :TestLast<CR>
+nmap <silent> t<C-g> :TestVisit<CR>
+
+let test#strategy = "neovim"
+let test#java#runner = 'gradletest'
+
+if filereadable("./gradlew")
+    let test#java#runner = 'gradletest'
+    let test#java#gradletest#executable = './gradlew test'
+endif
+```
 
