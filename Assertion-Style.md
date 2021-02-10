@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[General User Guide]] -> 
+[[Home]] -> [[User Guide]] -> 
 
 Cobol-check supports an "expect" assertion style, similar to [RSpec](https://github.com/rspec/rspec-expectations) for Ruby, [Jasmine](https://www.npmjs.com/package/jasmine-expect) for JavaScript, or the Kotest [Expect Spec](https://kotest.io/docs/framework/testing-styles.html/#expect-spec) style for Kotlin. It looks like this:
 
