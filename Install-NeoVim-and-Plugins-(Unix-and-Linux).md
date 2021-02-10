@@ -6,7 +6,9 @@
 
 This setup works with OpenJDK. That is the main reason you might consider it instead of JetBrains IntelliJ IDEA, Eclipse IDE, NetBeans, or VSCode (They only work with the commercial Oracle JDK). NeoVim lacks support for Java refactoring.
 
-This setup follows general advice from [Christian Chiarulli](https://www.chrisatmachine.com/Neovim/02-vim-general-settings/) and Java-specific advice from [Zignar](https://zignar.net/2019/11/21/setup-neovim-for-java-development/).
+This setup follows general advice from [Christian Chiarulli](https://www.chrisatmachine.com/Neovim/02-vim-general-settings/) and Java-specific advice from [Zignar](https://zignar.net/2019/11/21/setup-neovim-for-java-development/). 
+
+However, we did not follow Zignar's advice about using eclipse.jdt.ls, as it would create a dependency on the Eclipse executable, which conflicts with OpenJDK 15 preview feature support. 
 
 ### Installation
 
