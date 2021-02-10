@@ -8,13 +8,14 @@ The Cobol Check development team has verified the following platforms can suppor
 - A Cobol compiler 
 - Development tools (IDE, editor) 
 
-| Arch   | OS              | OS Version | JDK      | JDK Ver | Cobol Compiler | Compiler Ver | IDE/Editor    | Issues     |
-| ------ | --------------- | ---------- | -------- | ------- | -------- | ------------ | ------------- | ---------- |
-| amd64  | Apple OS X      | 10         | Oracle   | 15      | GnuCOBOL | 3.1          | IntelliJ IDEA Community |
-| amd64  | Apple OS X      | 10         | Oracle   | 15      | GnuCOBOL | 3.1          | Eclipse IDE   |
-| amd64  | Fedora Linux    | 33         | Oracle   | 15      | GnuCOBOL | 3.1          | IntelliJ IDEA Community |
-| amd64  | Fedora Linux    | 33         | Oracle   | 15      | GnuCOBOL | 3.1          | Eclipse IDE |
-| amd64  | Ubuntu Linux    | 18.04 LTS  | Oracle   | 15      | GnuCOBOL | 3.1          | IntelliJ IDEA Community |
-| amd64  | Ubuntu Linux    | 18.04 LTS  | Oracle   | 15      | GnuCOBOL | 3.1          | Eclipse IDE   | 
+| Arch   | OS              | OS Version  | JDK      | JDK Ver | Cobol Compiler | Compiler Ver | IDE/Editor    |
+| ------ | --------------- | ----------- | -------- | ------- | -------- | ------------ | ------------- | 
+| amd64  | Apple OS X      | 10          | Oracle   | 15      | GnuCOBOL | 3.1          | IntelliJ IDEA Community |
+| amd64  | Apple OS X      | 10          | Oracle   | 15      | GnuCOBOL | 3.1          | Eclipse IDE   |
+| amd64  | Fedora Linux    | 33          | Oracle   | 15      | GnuCOBOL | 3.1          | IntelliJ IDEA Community |
+| amd64  | Fedora Linux    | 33          | Oracle   | 15      | GnuCOBOL | 3.1          | Eclipse IDE |
+| amd64  | Ubuntu Linux    | 20.04.2 LTS | OpenJDK  | 15      | GnuCOBOL | 3.1          | NeoVim        |
+| amd64  | Ubuntu Linux    | 18.04 LTS   | Oracle   | 15      | GnuCOBOL | 3.1          | IntelliJ IDEA Community |
+| amd64  | Ubuntu Linux    | 18.04 LTS   | Oracle   | 15      | GnuCOBOL | 3.1          | Eclipse IDE   | 
       
 See [[Platform Certification]]
