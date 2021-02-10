@@ -17,6 +17,7 @@ Create some files for configuration settings.
 ```shell 
 cd 
 mkdir -p .config/nvim/general 
+touch .config/nvim/init.vim
 touch .config/nvim/general/settings.vim
 ```
 
