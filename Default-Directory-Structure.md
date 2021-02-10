@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[General User Guide]] -> 
+[[Home]] -> [[User Guide]] ->
 
 Cobol-check makes a copy of the program under test and inserts test code into the copy. It uses Cobol copybooks to do this. You tell cobol-check where you have placed its copybooks using the config setting _cobolcheck.copybook.directory_. 
 
@@ -9,9 +9,17 @@ Cobol-check expects to find all the testsuites under the same directory. Tell co
 Under the directory specified as _test.suite.directory_, cobol-check expects to find subdirectories named after the programs you will test. For example, if you have a program named ABCXYZ4 and you specified _test.suite.directory=mytests_, then cobol-check will look for testsuites pertaining to program ABCXYZ4 under directory _project-root/mytests/ABCXYZ4_. 
 
 ```
-your-project-root/                                      config settings
+your-project-root/
   |
-  +-- cobol-check-copybook-dir                       <- cobolcheck.copybook.directory
+  +-- config.properties                               <- Cobol Check configuration settings
+  | 
+  +-- bin/ 
+  |     |
+  |     +-- cobolcheck                               <- Cobol Check executable
+  |
+  +-- scripts/ 
+  |     |
+  |     +-- [platform-specific script to run tests]  <- used by Cobol Check 
   |
   +-- your-prod-src-tree/                            <- application.source.directory,
   |     |                                               application.copybook.directory
@@ -42,17 +50,17 @@ your-project-root/                                      config settings
 
 ```
 project-root/ 
+  |
+  +-- config.properties                               <- Cobol Check configuration settings
   | 
-  +-- cobolcheck/ 
-  |     | 
-  |     +-- copybooks/                          <- cobolcheck.copybook.directory = cobolcheck/copybooks          
-  |           |
-  |           +-- ZUTZCWS 
-  |           | 
-  |           +-- ZUTZCPD 
-  |           | 
-  |           +-- DFHEIBLK 
-  | 
+  +-- bin/ 
+  |     |
+  |     +-- cobolcheck                               <- Cobol Check executable
+  |
+  +-- scripts/ 
+  |     |
+  |     +-- [platform-specific script to run tests]  <- used by Cobol Check 
+  |
   +-- src/ 
         | 
         +-- main/ 
