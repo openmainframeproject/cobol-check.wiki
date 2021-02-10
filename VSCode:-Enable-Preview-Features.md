@@ -8,7 +8,7 @@ The build.gradle file specifies "--enable-preview" and builds driven from Gradle
 
 It would be convenient to be able to run individual test cases, as we can do with IntelliJ IDEA or the Eclipse IDE.
 
-As suggested in many sources of documentations and questions/answers, I have tried the VSCode command: 
+As suggested in many sources of documentation and questions/answers, I have tried the VSCode command: 
 
 ```
 Java: Clean the Java language server workspace
