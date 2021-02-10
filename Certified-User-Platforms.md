@@ -4,10 +4,11 @@ The Cobol Check development team has verified the following platforms can run th
 
 What does "certified" mean? -> [[Platform Certification]]
 
-| Arch   | OS              | OS Version.  | JRE      | JRE Ver | Compiler | Compiler Ver | Cobol Check | 
+| Arch   | OS              | OS Version   | JRE      | JRE Ver | Compiler | Compiler Ver | Cobol Check | 
 | ------ | --------------- | ------------ | -------- | ------- | -------- | ------------ | ----------- | 
 | amd64  | Apple OSX       | 10           | Oracle   | 15      | GnuCOBOL | 3.1          | 0.0.0       | 
 | amd64  | Fedora Linux    | 33           | Oracle   | 15      | GnuCOBOL | 3.1          | 0.0.0       | 
+| amd64  | Fedora Linux    | 33           | OpenJDK  | 15, 14  | GnuCOBOL | 3.1, 2.2     | 0.0.0       | 
 | amd64  | Ubuntu Linux    | 18.04 LTS    | Oracle   | 15, 14  | GnuCOBOL | 3.1          | 0.0.0       | 
 | amd64  | Ubuntu Linux    | 18.04 LTS    | OpenJDK  | 15, 14  | GnuCOBOL | 3.1, 2.2     | 0.0.0       | 
 | amd64  | Ubuntu Linux    | 20.04.2 LTS  | Oracle   | 15, 14  | GnuCOBOL | 3.1          | 0.0.0       | 
