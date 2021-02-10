@@ -1,4 +1,4 @@
-[[Home]] -> [[User Guide]] -> [[General User Guide]] -> 
+[[Home]] -> [[User Guide]] ->
 
 Cobol-check runs as a precompiler. It merges the source code of the program under test with one or more test suites and test case management logic to produce a copy of the program under test that has all the test code embedded in it. The copy is then compiled and executed. 
 
