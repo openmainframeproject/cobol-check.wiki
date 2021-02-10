@@ -17,6 +17,10 @@ sudo snap install --classic eclipse
 
 1. The first time you start the Eclipse IDE, it displays a dialog asking whether you want to accept its default workspace and/or use the workspace by default on each startup. However, on Fedora this dialog box is truncated on the right side. The only practical way to continue is to press Enter and, if you wish, change the default workspace later. 
 
+### Fix (CentOS/Fedora)
+
+Do not install Eclipse IDE with snap. Use the Eclipse Installer instead. Download the installer from: [https://www.eclipse.org/downloads/packages/installer](https://www.eclipse.org/downloads/packages/installer).
+
 ## Ubuntu Linux
 
 If you install Eclipse from the standard repositories like this...
@@ -36,7 +40,5 @@ sudo snap search eclipse
 sudo snap install --classic eclipse
 ```
 
-### Fix 
 
-Do not install Eclipse IDE with snap. Use the Eclipse Installer instead. Download the installer from: [https://www.eclipse.org/downloads/packages/installer](https://www.eclipse.org/downloads/packages/installer).
 
