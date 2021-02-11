@@ -6,7 +6,7 @@ The Cobol Check development team has verified the following platforms can suppor
 
 - Git client 
 - Gradle 6.7.1 or 6.8.2 (not 7.x yet) 
-- JDK 15 
+- JDK 1.8 
 - A Cobol compiler 
 - Development tools (IDE, editor) 
 
