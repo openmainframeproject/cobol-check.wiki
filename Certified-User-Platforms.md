@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] ->
 
+This document was last updated on February 11, 2021.
+
 The Cobol Check development team has verified the following platforms can run the samples from at least one version of Cobol Check available from the [project home page](https://neopragma.com/projects/Cobol%20Check/). 
 
 What does "certified" mean? -> [[Platform Certification]]
