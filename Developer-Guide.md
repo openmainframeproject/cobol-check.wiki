@@ -1,5 +1,7 @@
 [[Home]]
 
+This document was last updated on February 11, 2021. 
+
 This information is for developers who want to contribute to the project. 
 
 ### "Definition of Done" checklist for changes
@@ -41,9 +43,10 @@ This information is for developers who want to contribute to the project.
 * Problems and Fixes
   * Problems
     * [[FreeBSD 12 pipefail issue]] <- not fixed in FreeBSD 13 ALPHA
-    * [[Jacoco Issues]] <- jacoco agent 0.8.7 not in standard repo
-    * [[SonarQube Issues]] <- sonarqube confused by preview features
-    * [[VSCode: Enable Preview Features]] <- tool appears to ignore settings
   * Fixes
     * [[Eclipse IDE: Enable Preview Features]]
     * [[IntelliJ IDEA: Change the JDK Version]] 
+    * [[Jacoco Issues]] <- jacoco agent 0.8.7 not in standard repo
+    * [[SonarQube Issues]] <- sonarqube confused by preview features
+    * [[VSCode: Enable Preview Features]] <- tool appears to ignore settings
+
