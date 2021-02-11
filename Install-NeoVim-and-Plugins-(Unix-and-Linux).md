@@ -1,4 +1,4 @@
-[[Home]] -> [[Developer Guide]] ->
+[[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] ->
 
 This document was last updated on February 11, 2021.
 
@@ -8,7 +8,9 @@ This setup works with OpenJDK. That is the main reason you might consider it ins
 
 This setup follows general advice from [Christian Chiarulli](https://www.chrisatmachine.com/Neovim/02-vim-general-settings/) and Java-specific advice from [Zignar](https://zignar.net/2019/11/21/setup-neovim-for-java-development/). 
 
-However, we did not follow Zignar's advice about using eclipse.jdt.ls, as it would create a dependency on the Eclipse executable, which conflicts with OpenJDK 15 preview feature support. 
+However, we did not follow Zignar's advice about using eclipse.jdt.ls, as it would create a dependency on the Eclipse executable. 
+
+We also included NERDTree in our setup to get a tree list of files in the project.
 
 ### Installation
 
