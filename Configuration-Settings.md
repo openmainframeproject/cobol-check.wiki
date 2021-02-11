@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] ->
 
+This document was last updated on February 11, 2021.
+
 By default, configuration settings are in a file named config.properties located in the project root directory. The path to the config file can be given as a command-line arguments to the main class. See usage documentation for details. (link TBD)
 
 ## Keys and values 
