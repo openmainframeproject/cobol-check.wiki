@@ -1,6 +1,6 @@
 [[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] -> 
 
-**Note:** To use JetBrains IntelliJ IDEA, you _must_ install the Oracle JDK and _not_ the OpenJDK.
+This document was last updated on February 11, 2021.
 
 ## CentOS/Fedora, Ubuntu Linux 
 
