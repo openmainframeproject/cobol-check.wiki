@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] ->
 
+This document was last updated on February 11, 2021.
+
 #### -c | --config-file _path-to-config-file_
 
 The absolute path to the cobol-check configuration file on your development system. Defaults to ```[project-root]/config.properties```.
