@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] ->
 
+February 11, 2021: We are backporting Cobol Check to JDK 8. User platform setups will be tested again and this list will be updated.
+
 The Cobol Check development team has verified the following platforms can run the samples from at least one version of Cobol Check available from the [project home page](https://neopragma.com/projects/Cobol%20Check/). 
 
 What does "certified" mean? -> [[Platform Certification]]
