@@ -93,6 +93,7 @@ Plug 'ncm2/ncm2-tagprefix'
 Plug 'ncm2/ncm2-ultisnips'
 Plug 'ncm2/ncm2-markdown-subscope'
 Plug 'ncm2/ncm2-rst-subscope'
+Plug 'preservim/nerdtree'
 
 autocmd BufEnter * call ncm2#enable_for_buffer()
 
