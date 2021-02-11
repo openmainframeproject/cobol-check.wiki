@@ -1,5 +1,7 @@
 [[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] ->    
 
+This document was last updated on February 11, 2021.
+
 ## Extensions 
 
 After installing by one of the methods documented below, start Code and install the following extensions: 
