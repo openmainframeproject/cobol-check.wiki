@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] ->
 
+This document was last updated on February 11, 2021.
+
 ## Exceptions possible in the field
 
 #### CobolSourceCouldNotBeReadException 
