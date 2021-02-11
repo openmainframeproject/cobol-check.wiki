@@ -61,7 +61,7 @@ An early adopter of the proof-of-concept, Alexander Kotschenreuther, has suggest
 
 It makes sense for a Mock to "live" for the duration of a single TestCase. Therefore, we want Cobol Check to delete Mocks that are defined in a TestCase at the end of that TestCase. 
 
-In addition, we plan to add Before-Each and Before-All functionality to Cobol Check. This is relevant to the scoping question. For mocks defined in a Before-Each block, the scope is a single TestCase; it is refreshed or recreated for each TestCase. For mocks defined in a Before-All block, the scope is all TestCases that are defined in the TestSuite (not the single test suite file, but the concatenated test suite files for the particular run). 
+In addition, we plan to add Before-Each and Before-All functionality to Cobol Check. This is relevant to the scoping question. For mocks defined in a Before-Each block, the scope is a single TestCase; the Mock is refreshed or recreated for each TestCase. For mocks defined in a Before-All block, the scope is all TestCases that are defined in the TestSuite (not the single test suite file, but the concatenated test suite files for the particular run). 
 
 For example: 
 
