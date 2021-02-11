@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] ->
 
+This document was last updated on February 11, 2021.
+
 ## Description
 
 The unit test precompiler copies the program under test and inserts test code into the WORKING-STORAGE SECTION and PROCEDURE DIVISION. The test code consists of 
