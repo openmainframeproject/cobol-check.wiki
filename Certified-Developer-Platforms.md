@@ -18,6 +18,10 @@ The Cobol Check development team has verified the following platforms can suppor
 | amd64  | Fedora Linux    | 33          | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | IntelliJ IDEA Community |
 | amd64  | Fedora Linux    | 33          | Oracle   | 1.8     | GnuCOBOL       | 3.1          | Eclipse IDE             |
 | amd64  | Fedora Linux    | 33          | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | Eclipse IDE             |
+| amd64  | Ubuntu Linux    | 20.04.2TS   | Oracle   | 1.8     | GnuCOBOL       | 3.1          | IntelliJ IDEA Community |
+| amd64  | Ubuntu Linux    | 20.04.2 LTS | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | IntelliJ IDEA Community |
+| amd64  | Ubuntu Linux    | 20.04.2 LTS | Oracle   | 1.8     | GnuCOBOL       | 3.1          | Eclipse IDE             | 
+| amd64  | Ubuntu Linux    | 20.04.2 LTS | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | Eclipse IDE             | 
 | amd64  | Ubuntu Linux    | 20.04.2 LTS | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | NeoVim                  |
 | amd64  | Ubuntu Linux    | 18.04 LTS   | Oracle   | 1.8     | GnuCOBOL       | 3.1          | IntelliJ IDEA Community |
 | amd64  | Ubuntu Linux    | 18.04 LTS   | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | IntelliJ IDEA Community |
