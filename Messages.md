@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] ->
 
+This document was last updated on February 11, 2021.
+
 ## Messages emitted by Cobol Check 
 
 These messages may be attached to an exception or written to a log.
