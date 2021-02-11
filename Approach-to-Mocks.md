@@ -135,6 +135,8 @@ When Cobol Check reaches the point in the program where it reads the file (somew
         expect ws-error-code to be "TUFNOPOST" 
 ```
 
+Note that it isn't necessary to specify FILE-STATUS IS '00' or FILE-STATUS IS SUCCESS. Cobol Check will set that value by default and will only set a different value if the Mock definition specifies it. The same philosophy applies to other types of resources - the default result of any mocked operation is "success".
+
 ### 2.2. Mocking a CICS resource
 
 Hypothetical scenario: A CICS application functions as a TCP/IP server. When a message arrives on the input port, CICS populates an item in a CICS Temp Storage Queue. A CICS task (the COBOL program we test in this example) performs a blocking read on the queue, and CICS dispatches the task whenever an item becomes available to read from the queue. The program processes items from the queue in a loop until the queue is once again empty, and the task is suspended. 
