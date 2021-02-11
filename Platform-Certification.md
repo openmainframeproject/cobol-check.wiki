@@ -1,4 +1,5 @@
-[[Home]] -> [[Developer Guide]] -> 
+[[Home]] -> [[Developer Guide]] ->  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-> [[User Guide]] ->
 
 We "certify" platforms for using Cobol Check and for contributing to development, so that interested parties can find out whether Cobol Check is likely to work on their setup. Any team member can certify a platform. 
 
