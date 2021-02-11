@@ -14,7 +14,7 @@ The Cobol Check development team has verified the following platforms can suppor
 | amd64  | Apple OS X      | 10          | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | IntelliJ IDEA Community |
 | amd64  | Apple OS X      | 10          | Oracle   | 1.8     | GnuCOBOL       | 3.1          | Eclipse IDE             |
 | amd64  | Apple OS X      | 10          | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | VSCode                  |
-| amd64  | Apple OS X      | 10          | Oracle   | 1.8     | GnuCOBOL       | 3.1          | VSCode.                 |
+| amd64  | Apple OS X      | 10          | Oracle   | 1.8     | GnuCOBOL       | 3.1          | VSCode                  |
 | amd64  | Apple OS X      | 10          | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | Eclipse IDE             |
 | amd64  | Fedora Linux    | 33          | Oracle   | 1.8     | GnuCOBOL       | 3.1          | IntelliJ IDEA Community |
 | amd64  | Fedora Linux    | 33          | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | IntelliJ IDEA Community |
