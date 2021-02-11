@@ -1,7 +1,5 @@
 [[Home]] -> [[Developer Guide]] -> 
 
-February 11, 2021: Cobol Check is being backported to JDK 8. We will check these developer setups again and update this list.
-
 The Cobol Check development team has verified the following platforms can support development of Cobol Check. This means: 
 
 - Git client 
