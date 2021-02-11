@@ -12,7 +12,8 @@ The Cobol Check development team has verified the following platforms can suppor
 
 | Arch   | OS              | OS Version  | JDK      | JDK Ver | Cobol Compiler | Compiler Ver | IDE/Editor    |
 | ------ | --------------- | ----------- | -------- | ------- | -------- | ------------ | ------------- | 
-| amd64  | Apple OS X      | 10          | Oracle   | 15      | GnuCOBOL | 3.1          | IntelliJ IDEA Community |
+| amd64  | Apple OS X      | 10          | Oracle   | 1.8     | GnuCOBOL | 3.1          | IntelliJ IDEA Community |
+| amd64  | Apple OS X      | 10          | OpenJDK  | 1.8     | GnuCOBOL | 3.1          | IntelliJ IDEA Community |
 | amd64  | Apple OS X      | 10          | Oracle   | 15      | GnuCOBOL | 3.1          | Eclipse IDE   |
 | amd64  | Fedora Linux    | 33          | Oracle   | 15      | GnuCOBOL | 3.1          | IntelliJ IDEA Community |
 | amd64  | Fedora Linux    | 33          | Oracle   | 15      | GnuCOBOL | 3.1          | Eclipse IDE |
