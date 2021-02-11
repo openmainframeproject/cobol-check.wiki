@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] -> [[Mocks and Stubs]] ->
 
+This document was last updated on February 11, 2021.
+
 Mocks and stubs are often used in automated functional checks to stand in for external dependencies of the code under test. In case this is unfamiliar to you, let's say briefly that a _stub_ does nothing, while a _mock_ exhibits some predefined behavior that the test case assumes the external resource will exhibit. 
 
 ## Stub vs. Mock
