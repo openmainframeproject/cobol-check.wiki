@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] -> 
 
+This document was last updated on February 11, 2021.
+
 We do not provide or support development stacks for Cobol programming. Cobol Check is a standalone application that does not depend on your development stack. 
 
 Several stacks are available, and more are being developed as interest in the mainframe platform grows. Here are some we know of: 
