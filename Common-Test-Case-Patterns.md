@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] ->
 
+This document was last updated on February 11, 2021.
+
 * \[Release 0.1.0\] [[Paragraph with no input values]]
 * \[Release 0.1.0\] [[Set input values before invoking paragraph]] 
 * \[Release 0.2.0\] [[Stub a paragraph so it does nothing]]
