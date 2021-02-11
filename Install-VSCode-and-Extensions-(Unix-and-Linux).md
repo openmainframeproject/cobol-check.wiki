@@ -17,7 +17,7 @@ Install using snap.
 ```shell 
 sudo dnf install snapd 
 sudo ln -s /var/lib/snapd/snap /snap
-sudo snap search eclipse
+sudo snap search vscode
 sudo snap install --classic code
 ```
 
@@ -28,7 +28,7 @@ Install using snap.
 ```shell 
 sudo apt install snapd 
 sudo ln -s /var/lib/snapd/snap /snap
-sudo snap search eclipse
+sudo snap search vscode
 sudo snap install --classic code
 ```
 
