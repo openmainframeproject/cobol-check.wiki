@@ -1,5 +1,7 @@
 [[Home]] -> [[User Guide]] ->
 
+This document was last updated on February 11, 2021.
+
 Cobol-check makes a copy of the program under test and inserts test code into the copy. It uses Cobol copybooks to do this. You tell cobol-check where you have placed its copybooks using the config setting _cobolcheck.copybook.directory_. 
 
 You can organize your source code however you please. Tell cobol-check where to find your Cobol source programs and copybooks using config settings _application.source.directory_ and _application.copybook.directory_. 
