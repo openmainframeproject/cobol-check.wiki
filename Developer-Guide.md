@@ -43,6 +43,7 @@ This information is for developers who want to contribute to the project.
 * Problems and Fixes
   * Problems
     * [[FreeBSD 12 IntelliJ IDEA issue]]
+    * [[FreeBSD 12 Eclipse IDE issue]]
   * Fixes
     * [[Eclipse IDE: Enable Preview Features]]
     * [[FreeBSD 12 pipefail issue]] 
