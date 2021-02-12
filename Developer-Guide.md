@@ -47,7 +47,7 @@ This information is for developers who want to contribute to the project.
     * [[Eclipse IDE: Enable Preview Features]]
     * [[FreeBSD 12 pipefail issue]] 
     * [[IntelliJ IDEA: Change the JDK Version]] 
-    * [[Jacoco Issues]] <- jacoco agent 0.8.7 not in standard repo
+    * [[Jacoco Issues]] 
     * [[SonarQube Conflict with JDK15 preview features]]
     * [[SonarQube runs out of metaspace on Ubuntu Linux]]
     * [[VSCode: Enable Preview Features]] <- tool appears to ignore settings
