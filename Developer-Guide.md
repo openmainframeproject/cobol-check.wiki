@@ -45,7 +45,7 @@ This information is for developers who want to contribute to the project.
     * [[FreeBSD 12 IntelliJ IDEA issue]]
   * Fixes
     * [[Eclipse IDE: Enable Preview Features]]
-    * [[FreeBSD 12 pipefail issue]] <- not fixed in FreeBSD 13 ALPHA
+    * [[FreeBSD 12 pipefail issue]] 
     * [[IntelliJ IDEA: Change the JDK Version]] 
     * [[Jacoco Issues]] <- jacoco agent 0.8.7 not in standard repo
     * [[SonarQube Conflict with JDK15 preview features]]
