@@ -1,8 +1,8 @@
 [[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] ->
 
-Status: Current  
+Status: Fixed  
 Reported: February 9, 2021  
-Last checked: February 9, 2021
+Last checked: February 12, 2021
 
 ### Issue
 
@@ -19,4 +19,6 @@ The temporary workaround is to drop back to FreeBSD 11.3. It's off support, and 
 ### Fix 
 
 Commit [484160a9cf236a5892c1ab8344de287d7a1472c1](https://cgit.freebsd.org/src/commit/bin/sh/jobs.c?h=releng/13.0&id=484160a9cf236a5892c1ab8344de287d7a1472c1) is meant to fix it in FreeBSD 13.0. When 13.0 is in STABLE or RELEASE status, we will try it.
+
+Final release version of FreeBSD 12.2 fixes this.
 
