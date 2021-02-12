@@ -12,7 +12,13 @@ However, we did not follow Zignar's advice about using eclipse.jdt.ls, as it wou
 
 We also included NERDTree in our setup to get a tree list of files in the project.
 
-### Installation
+### Installation - CentOS/Fedora 
+
+``` 
+sudo snap install --classic nvim
+``` 
+
+### Installation - Ubuntu
 
 Install required and recommended packages.
 
