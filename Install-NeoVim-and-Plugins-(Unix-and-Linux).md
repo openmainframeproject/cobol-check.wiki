@@ -30,6 +30,15 @@ sudo apt install \
      neovim 
 ``` 
 
+#### Installation - FreeBSD 
+
+```shell
+pkg install python3 
+pkg install py37-pip
+``` 
+
+#### Installation - all 
+
 Make sure you have the latest pynvim.
 
 ```shell 
