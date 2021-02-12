@@ -48,6 +48,6 @@ The Cobol Check development team has verified the following platforms can suppor
       
 Remarks: 
 
-* \[1\] Extremely sluggish response; Java extensions may not be working properly - it does not recognize test methods and cannot run individual test cases; Gradle extensions may not be working properly - it cannot run Gradle tasks. This setup more-or-less "works" but is not recommended.
+* \[1\] Extremely sluggish response; Java extensions may not be working properly - it does not recognize test methods and cannot run individual test cases; Gradle extensions may not be working properly - it cannot run Gradle tasks. This setup more-or-less "works" but is not recommended. With these issues, VSCode does not offer any usability or productivity advantages over NeoVim on FreeBSD.
 
 See [[Platform Certification]]
