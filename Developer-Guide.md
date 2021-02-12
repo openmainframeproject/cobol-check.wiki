@@ -45,11 +45,11 @@ This information is for developers who want to contribute to the project.
     * [[FreeBSD 12 IntelliJ IDEA issue]]
     * [[FreeBSD 12 Eclipse IDE issue]]
   * Fixes
-    * [[Eclipse IDE: Enable Preview Features]]
-    * [[FreeBSD 12 pipefail issue]] 
-    * [[IntelliJ IDEA: Change the JDK Version]] 
-    * [[Jacoco Issues]] 
-    * [[SonarQube Conflict with JDK15 preview features]]
-    * [[SonarQube runs out of metaspace on Ubuntu Linux]]
-    * [[VSCode: Enable Preview Features]] <- tool appears to ignore settings
+    * \[FIXED\] [[Eclipse IDE: Enable Preview Features]]
+    * \[FIXED\] [[FreeBSD 12 pipefail issue]] 
+    * \[FIXED\] [[IntelliJ IDEA: Change the JDK Version]] 
+    * \[FIXED\] [[Jacoco Issues]] 
+    * \[FIXED\] [[SonarQube Conflict with JDK15 preview features]]
+    * \[FIXED\] [[SonarQube runs out of metaspace on Ubuntu Linux]]
+    * \[FIXED\] [[VSCode: Enable Preview Features]]
 
