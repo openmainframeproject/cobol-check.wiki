@@ -1,10 +1,8 @@
 [[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] ->
 
-This document was last updated on February 11, 2021.
+This document was last updated on February 12, 2021.
 
-## CentOS/Fedora (33, 34), Ubuntu/Mint Linux (20.04.2 LTS) 
-
-This setup works with OpenJDK. That is the main reason you might consider it instead of JetBrains IntelliJ IDEA, Eclipse IDE, NetBeans, or VSCode (They only work with the commercial Oracle JDK). NeoVim lacks support for Java refactoring.
+## Fedora (33), Ubuntu (20.04.2 LTS), FreeBSD (12.2-RELEASE) 
 
 This setup follows general advice from [Christian Chiarulli](https://www.chrisatmachine.com/Neovim/02-vim-general-settings/) and Java-specific advice from [Zignar](https://zignar.net/2019/11/21/setup-neovim-for-java-development/). 
 
@@ -12,7 +10,7 @@ However, we did not follow Zignar's advice about using eclipse.jdt.ls, as it wou
 
 We also included NERDTree in our setup to get a tree list of files in the project.
 
-### Installation - CentOS/Fedora 
+### Installation - Fedora 
 
 ``` 
 sudo snap install --classic nvim
