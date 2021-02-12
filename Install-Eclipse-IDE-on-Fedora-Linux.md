@@ -2,7 +2,7 @@
 
 This document was last updated on February 12, 2021.
 
-## CentOS/Fedora Linux
+## Fedora Linux
 
 ### Problem installing with snap
 
@@ -23,26 +23,7 @@ When we attempted to set up a Fedora instance for development, the Eclipse IDE r
 
 The first time you start the Eclipse IDE, it displays a dialog asking whether you want to accept its default workspace and/or use the workspace by default on each startup. However, on Fedora this dialog box is truncated on the right side. The only practical way to continue is to press Enter and, if you wish, change the default workspace later. 
 
-### Fix (CentOS/Fedora)
+### Fix
 
 Do not install Eclipse IDE with snap. Use the Eclipse Installer instead. Download the installer from: [https://www.eclipse.org/downloads/packages/installer](https://www.eclipse.org/downloads/packages/installer).
-
-## Ubuntu Linux
-
-If you install Eclipse from the standard repositories like this...
-
-```shell 
-sudo apt install eclipse 
-``` 
-
-...the installed version will not start. Startup fails due to this bug: [unresolved bug](https://bugs.launchpad.net/ubuntu/+source/eclipse/+bug/1754886). 
-
-If you install using snap like this, the IDE seems to work:
-
-```shell 
-sudo apt install snapd 
-sudo ln -s /var/lib/snapd/snap /snap
-sudo snap search eclipse
-sudo snap install --classic eclipse
-```
 
