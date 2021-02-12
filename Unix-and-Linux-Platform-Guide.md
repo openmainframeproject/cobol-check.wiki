@@ -7,7 +7,9 @@ This guide is for people who want to contribute to the cobol-check project and a
   * [[Install Gradle (Unix and Linux)]]
   * [[Install GnuCOBOL (Unix and Linux)]]
   * Install an IDE or text editor 
-    * [[Install JetBrains IntelliJ IDEA (Unix and Linux)]]
+    * Install JetBrains IntelliJ IDEA (Unix and Linux
+      * [[Install JetBrains IntelliJ IDEA (Unix and Linux)]]
+      * [[Install JetBrains IntelliJ IDEA (FreeBSD Unix)]]
     * [[Install Eclipse IDE (Unix and Linux)]]
     * [[Install VSCode and Extensions (Unix and Linux)]]
     * [[Install NeoVim and Plugins (Unix and Linux)]]
