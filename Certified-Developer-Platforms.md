@@ -24,7 +24,6 @@ The Cobol Check development team has verified the following platforms can suppor
 | amd64  | Fedora Linux    | 33           | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | VSCode                  |
 | amd64  | Fedora Linux    | 33           | Oracle   | 1.8     | GnuCOBOL       | 3.1          | NeoVim                  |
 | amd64  | Fedora Linux    | 33           | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | NeoVim                  |
-| amd64  | Fedora Linux    | 33           | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | NeoVim                  |
 | amd64  | FreeBSD Unix    | 12.2-RELEASE | Oracle   | 1.8     | GnuCOBOL       | 3.1          | VSCode                  | \[1\]
 | amd64  | FreeBSD Unix    | 12.2-RELEASE | OpenJDK  | 1.8     | GnuCOBOL       | 3.1          | VSCode                  | \[1\]
 | amd64  | FreeBSD Unix    | 12.2-RELEASE | Oracle   | 1.8     | GnuCOBOL       | 3.1          | NeoVim                  |
