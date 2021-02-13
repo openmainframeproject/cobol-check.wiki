@@ -1,5 +1,7 @@
 [[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] ->  
 
+Don't depend on the Eclipse packages available with apt or snap. They are problematic.
+
 Visit [the Eclipse download site](https://eclipse.org) and download the Eclipse installer. Extract the distribution archive into /opt and run the installer. **Note:** The downloaded filename may differ from this example.
 
 **Important:** The instructions on eclipse.org have you execute the installer with sudo. If you do that, Eclipse will be owned by root and you will not be able to run it as yourself. 
