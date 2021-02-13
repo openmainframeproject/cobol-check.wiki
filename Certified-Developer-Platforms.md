@@ -1,5 +1,7 @@
 [[Home]] -> [[Developer Guide]] -> 
 
+This page was last updated on February 13, 2021.
+
 The Cobol Check development team has verified the following platforms can support development of Cobol Check. This means: 
 
 - Git client 
