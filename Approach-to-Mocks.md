@@ -31,7 +31,7 @@ An example could be:
         End-Mock
 ```
 
-The proof-of-concept considered the Mock to represent EXEC CICS READ DATASET; the propossed design change is that Cobol Check will consider the Mock to represent the dataset, not the read operation as such. Operations such as read can be specified as behaviors of the mock.
+The proof-of-concept considered the Mock to represent EXEC CICS READ DATASET; the proposed design change is that Cobol Check will consider the Mock to represent the dataset, not the read operation as such. Operations such as read can be specified as behaviors of the mock.
 
 ### 1.2. Require minimal definition of a mock 
 
