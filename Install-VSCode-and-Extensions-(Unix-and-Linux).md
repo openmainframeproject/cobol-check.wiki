@@ -21,6 +21,14 @@ sudo snap search code
 sudo snap install --classic code
 ```
 
+## FreeBSD Unix
+
+Install using pkg:
+
+```shell 
+pkg install vscode 
+``` 
+
 ## Mint Linux 
 
 The standard way to install VSCode on Linux is through snap. For reasons explained by [Clem Lefebre](https://blog.linuxmint.com/?p=3906) of the Mint project, Mint actively discourages the use of snap. If you insist, you can [install snap on Mint](https://fossbytes.com/how-to-enable-snap-and-install-snap-packages-on-linux-mint-20/) by jumping through a few hoops, but for the purpose of supporting Cobol Check it is probably not worth the effort. Instead, install VSCode using apt: 
@@ -35,7 +43,6 @@ sudo apt update
 sudo apt install code
 ```
 
-
 ## Ubuntu Linux 
 
 Install using snap. 
@@ -46,12 +53,3 @@ sudo ln -s /var/lib/snapd/snap /snap
 sudo snap search code
 sudo snap install --classic code
 ```
-
-## FreeBSD 
-
-Install using pkg:
-
-```shell 
-pkg install vscode 
-``` 
-
