@@ -2,28 +2,16 @@
 
 This document was last updated on February 13, 2021.
 
+You need at least JDK 11 for compatibility with Gradle. Configure your IDE or text editor for Java 1.8 compliance.
+
 ```shell 
-sudo eopkg install openjdk-8 openjdk-8-devel
+sudo eopkg install openjdk-11 openjdk-11-devel
 ```
-
-
-
-Set alternatives to refer to the new version: 
-
-```shell 
-cd /opt/jdk-15.0.2 
-alternatives --install /usr/bin/java java /opt/jdk-15.0.2/bin/java 2
-alternatives --install /usr/bin/jar jar /opt/jdk-15.0.2/bin/jar 2
-alternatives --install /usr/bin/javac javac /opt/jdk-15.0.2/bin/javac 2
-alternatives --set java /opt/jdk-15.0.2/bin/java
-alternatives --set jar /opt/jdk-15.0.2/bin/jar
-alternatives --set javac /opt/jdk-15.0.2/bin/javac
-``` 
 
 Set environment variables in ~/.profile: 
 
 ```shell 
-export JAVA_HOME=/usr/lib64/openjdk-8
+export JAVA_HOME=/usr/lib64/openjdk-11
 export PATH=$PATH:$JAVA_HOME/bin
 ``` 
 
