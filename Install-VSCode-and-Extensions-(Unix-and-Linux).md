@@ -49,7 +49,7 @@ sudo snap install --classic code
 
 ## FreeBSD 
 
-#### Via pkg 
+Install using pkg:
 
 ```shell 
 pkg install vscode 
