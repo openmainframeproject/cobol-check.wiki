@@ -12,6 +12,7 @@ This guide is for people who want to contribute to the cobol-check project and a
       * [[Install JetBrains IntelliJ IDEA (FreeBSD Unix)]] <- NOT WORKING
     * Install Eclipse IDE
       * [[Install Eclipse IDE on Fedora Linux]] 
+      * [[Install Eclipse IDE on Mint Linux]]
       * [[Install Eclipse IDE on Ubuntu Linux]] 
       * [[Install Eclipse IDE on FreeBSD Unix]]
     * [[Install VSCode and Extensions (Unix and Linux)]]
