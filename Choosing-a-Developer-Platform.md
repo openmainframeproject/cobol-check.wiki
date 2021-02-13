@@ -1,6 +1,6 @@
 [[Home]] -> [[Developer Guide]] -> 
 
-This page was last updated on February 13, 2021.
+This document was last updated on February 13, 2021.
 
 Most open source projects do not include advice to developers about their choice of tools. For people joining the team in early 2021, it may be helpful to offer some advice, as you almost certainly fall into one of the following groups: 
 
