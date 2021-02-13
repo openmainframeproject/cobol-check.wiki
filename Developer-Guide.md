@@ -32,7 +32,8 @@ This information is for developers who want to contribute to the project.
 * Tools and Build Notes
   * [[Tools and Versions]]
   * [[Helper Scripts]]
-* Development Platforms
+* Developer Platforms
+  * [[Choosing a Developer Platform]]
   * [[Certified Developer Platforms]]
   * [[Platform Certification]]
 * Platform-specific Information
