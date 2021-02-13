@@ -1,6 +1,6 @@
 [[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] ->
 
-This document was last updated on February 12, 2021.
+This document was last updated on February 13, 2021.
 
 ## Fedora (33), Ubuntu (20.04.2 LTS), FreeBSD (12.2-RELEASE) 
 
@@ -16,7 +16,7 @@ We also included NERDTree in our setup to get a tree list of files in the projec
 sudo snap install --classic nvim
 ``` 
 
-### Installation - Ubuntu
+### Installation - Mint and Ubuntu
 
 Install required and recommended packages.
 
