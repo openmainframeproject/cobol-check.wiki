@@ -8,6 +8,8 @@ This document was last updated on February 11, 2021
   ```shell
     pkg install gnu-cobol 
   ```
+* [[Install GnuCOBOL on Solus]]
+
 
 
 
