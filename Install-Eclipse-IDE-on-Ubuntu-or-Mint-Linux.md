@@ -41,6 +41,17 @@ Choose "Add" under "Gradle Tasks" and enter the name of a task from the build.gr
 
 Now choose "Run" to see if Eclipse has been configured properly. It will open a panel at the bottom of the Eclipse window entitled "Gradle Executions" where you can see the output of the run. This should be equivalent to running ```./gradlew clean test``` on a command line. To see the output, view the "Console" tab at the bottom of the Eclipse window. 
 
+## Mate Desktop 
+
+If you're using the Mate desktop, the eclipse installer will not define Eclipse as a "development" application. It will be placed in the "Other" category in the Mate menu system. If this bothers you, you can change it with a menu editor called ```alacarte```. 
+
+Install alacarte: 
+
+```shell 
+sudo apt install alacarte
+```
+
+
 
 
 
