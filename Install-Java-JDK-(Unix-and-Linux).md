@@ -30,6 +30,7 @@ jdk:
 ## Installation guides
 
 * [[Install JDK CentOS Fedora]] 
+* [[Install JDK Solus]]
 * [[Install JDK Ubuntu]]
 * [[Install JDK FreeBSD]]
 
