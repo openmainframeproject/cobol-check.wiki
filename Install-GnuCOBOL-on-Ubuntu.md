@@ -30,9 +30,9 @@ Check SourceForge for the latest version of GnuCOBOL and substitute the filename
 ```shell
 mkdir -p "$HOME/.cobol"
 pushd "$HOME/.cobol"
-wget -O gnu-cobol.tar.gz http://sourceforge.net/projects/open-cobol/files/latest/download/gnu-cobol/1.1/gnu-cobol-1.1.tar.gz
+wget -O gnu-cobol.tar.gz http://sourceforge.net/projects/open-cobol/files/latest/download/gnu-cobol/1.1/gnu-cobol-3.1.tar.gz
 tar xvfz gnu-cobol.tar.gz
-cd gnu-cobol-1.1
+cd gnu-cobol-3.1
 ./configure --with-db
 make
 make check > make-check-output
