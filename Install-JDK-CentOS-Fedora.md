@@ -1,6 +1,6 @@
 [[Home]] -> [[Developer Guide]] -> [[Unix and Linux Platform Guide]] -> [[Install Java JDK (Unix and Linux)]] ->
 
-**Note:** If you intend to use JetBrains IntelliJ IDEA, the Eclipse IDE, or NetBeans for development, you _must_ install the Oracle JDK and _not_ OpenJDK.
+This document was last updated on February 13, 2021.
 
 Your version of CentOS or Fedora probably ships with the tools you need to download and extract archives. In case you need to install such tools, you can do it with dnf: 
 
