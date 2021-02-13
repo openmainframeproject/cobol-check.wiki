@@ -1,5 +1,6 @@
 [[Home]] -> 
 
+* [[Where to Get Distributions]]
 * [[A Brief Example]]
 * [[What Features Are Available Now?]]
 * [[Common Test Case Patterns]]
@@ -16,6 +17,5 @@
 * [[Configuration Settings]]
 * [[Exceptions]]
 * [[Messages]]
-* [[Where to Get Distributions]]
 * [[Cobol Development Setups]]
 
