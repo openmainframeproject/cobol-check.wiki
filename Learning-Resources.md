@@ -1,8 +1,10 @@
 [[Home]] ->
 
+This document was last updated on February 19, 2021.
+
 Some programmers who use Cobol Check will be experienced in object-oriented or functional languages, but new to the mainframe platform and the Cobol language. Others will be experienced mainframe Cobol programmers who are new to development techniques like unit testing and test-driven development.
 
-Here we suggest a few self-guided learning resources for Cobol, IBM z/OS, unit testing, and TDD. We have tried to find resources that provide useful, up-to-date information in a clear way and with a practical focus, with a preference for those that do not treat the learner as a complete beginner at software development. 
+Here we suggest a few self-guided learning resources for Cobol Check, the Cobol language, IBM z/OS, unit testing, and TDD. We have tried to find resources that provide useful, up-to-date information in a clear way and with a practical focus, with a preference for those that do not treat the learner as a complete beginner at software development. 
 
 We indicate the following about each learning resource:
 
