@@ -3,7 +3,7 @@
 #### [Cobol Check Overview](). 
 
 * **Format:** Video.
-* **Level:** Basic.
+* **Level:** Some familiarity with test automation &amp; traditional mainframe systems.
 * **Interaction:** None 
 * **Price:** Free 
 * **Depth:** Basic
