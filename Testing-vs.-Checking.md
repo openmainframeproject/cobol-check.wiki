@@ -1,5 +1,7 @@
 [[Home]] -> [[About Unit Testing]] ->
 
+This document was last updated on February 19, 2021.
+
 People tend to use the word _test_ to refer to two distinct activities. When we explore a piece of software to discover its limits and possibilities, and to learn how it might behave under different conditions, we say we're _testing_ the software. When we verify a piece of software produces the correct result, and we know that result in advance, we also say we're _testing_ the software. But these are really different activities, carried out in different ways and for different reasons. By using the same term for both, we sometimes create confusion about what we're doing.
 
 The term "unit testing" is very common, and it has given rise to related terms like "test-driven development" and "acceptance test-driven development." These are all useful things to do, but they would more properly be called _checking_ than _testing_. For more information about this concept, please see:
