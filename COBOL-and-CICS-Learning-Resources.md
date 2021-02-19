@@ -1,5 +1,7 @@
 [[Home]] -> [[Learning Resources]] ->
 
+This document was last updated on February 19, 2021.
+
 #### [Learning Cobol Programming with VSCode](https://learn.ibm.com/course/view.php?id=7552)
 
 * **Format:** Videos with labs you run on your own and access to a Slack space maintained by the Open Mainframe Project.
