@@ -31,3 +31,8 @@ Name(s) of test(s) to run. Default is to run all tests located under the program
 #### -h | --help 
 
 Displays usage help and does not run the preprocessor.
+
+#### -v | --version 
+
+Displays the version and does not run the preprocessor.
+
