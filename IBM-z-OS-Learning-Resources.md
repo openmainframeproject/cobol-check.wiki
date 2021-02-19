@@ -1,5 +1,7 @@
 [[Home]] -> [[Learning Resources]] ->
 
+This document was last updated on February 19, 2021.
+
 #### [Learn.IBM.com: Introduction to IBM z/OS](https://www.youracclaim.com/org/ibm/badge/introduction-to-ibm-z-os)
 
 * **Format:** Video, several segments, talking-head style, with quizzes.
