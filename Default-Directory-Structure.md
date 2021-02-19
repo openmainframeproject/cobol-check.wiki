@@ -75,7 +75,9 @@ project-root/
         |         | 
         |         +-- copy/                     <- application.copybook.directory = src/main/cobol/copy
         |         |     | 
-        |         |     +-- *.CPY 
+        |         |     +-- CBOOK1.CPY 
+        |         |     | 
+        |         |     +-- CBOOK2.CPY 
         |         | 
         |         +-- PROGRAM1/ 
         |         |     |
