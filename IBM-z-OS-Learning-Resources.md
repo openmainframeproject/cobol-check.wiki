@@ -1,6 +1,6 @@
 [[Home]] -> [[Learning Resources]] ->
 
-#### [Learn.IBM.com: Introduction to IBM z/OS](https://www.youracclaim.com/org/ibm/badge/introduction-to-ibm-z-os). 
+#### [Learn.IBM.com: Introduction to IBM z/OS](https://www.youracclaim.com/org/ibm/badge/introduction-to-ibm-z-os)
 
 * **Format:** Video, several segments, talking-head style, with quizzes.
 * **Level:** No previous knowledge of computer architecture or operating systems is assumed.
