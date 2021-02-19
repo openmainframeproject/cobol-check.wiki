@@ -1,5 +1,7 @@
 [[Home]] -> [[Learning Resources]] ->
 
+This document was last updated on February 19, 2021.
+
 #### [Cobol Check Overview](https://www.youtube.com/watch?v=DKKTLyWZwNI) 
 
 * **Format:** Video.
