@@ -1,6 +1,6 @@
 [[Home]] -> [[Learning Resources]] ->
 
-#### [Cobol Check Overview](). 
+#### [Cobol Check Overview](https://www.youtube.com/watch?v=DKKTLyWZwNI) 
 
 * **Format:** Video.
 * **Level:** Some familiarity with test automation &amp; traditional mainframe systems.
