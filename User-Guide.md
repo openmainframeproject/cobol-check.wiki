@@ -8,6 +8,8 @@
 * [[Certified User Platforms]]
 * [[Command Line Options]]
 * [[Configuration Settings]]
+* [[Exceptions]]
+* [[Messages]]
 * [[Default Directory Structure]]
 * [[How Cobol Check Works (Overview)]] 
 * [[Assertion Style]]
@@ -15,7 +17,5 @@
   * [[What are Mocks and Stubs?]] 
   * [[Mocks in CobolCheck]]
   * [[Should We Use Mocks?]]
-* [[Exceptions]]
-* [[Messages]]
 * [[Cobol Development Setups]]
 
