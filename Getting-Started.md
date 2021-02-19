@@ -1,0 +1,46 @@
+[[Home]] -> [[User Guide]] ->
+
+This document was last updated on February 19, 2021.
+
+## Download 
+
+Download a Cobol Check distribution archive from [the project home page](https://neopragma.com/projects/Cobol%20Check/). 
+
+## Unpack
+
+Distributions are in zip format. Use any zip utility to unpack the file. Here's an example for Linux systems: 
+
+```shell 
+cd [your-project-root]
+unzip cobol-check-0.1.0.zip 
+``` 
+
+Here's the output from an actual unzip on a Linux system:
+
+```shell
+neopragma@mint21:~/projects/cobol-check-user$ unzip cobol-check-0.0.0-2.zip 
+Archive:  cobol-check-0.0.0-2.zip
+   creating: scripts/
+  inflating: scripts/linux_gnucobol_run_tests  
+  inflating: cobolcheck              
+  inflating: config.properties       
+   creating: src/
+   creating: src/test/
+   creating: src/test/cobol/
+   creating: src/test/cobol/ALPHA/
+  inflating: src/test/cobol/ALPHA/AlphaExpectationsTest  
+   creating: src/test/cobol/NUMBERS/
+  inflating: src/test/cobol/NUMBERS/SymbolicRelationsTest  
+   creating: src/main/
+   creating: src/main/cobol/
+   creating: src/main/cobol/ALPHA/
+  inflating: src/main/cobol/ALPHA/ALPHA.CBL  
+   creating: src/main/cobol/NUMBERS/
+  inflating: src/main/cobol/NUMBERS/NUMBERS.CBL  
+   creating: bin/
+  inflating: bin/cobol-check-0.0.0.jar  
+neopragma@mint21:~/projects/cobol-check-user$ 
+```
+
+This creates the 
+
