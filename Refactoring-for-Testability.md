@@ -1,5 +1,7 @@
 [[Home]] -> [[About Unit Testing]] ->
 
+This document was last updated on February 19, 2021.
+
 If you bring development experience on other systems to the mainframe environment and the Cobol language, then you are probably familiar with the idea of _refactoring_. In case this is unfamiliar to you, here are a couple of definitions and some advice:
 
 * "Refactoring is the process of altering an application’s source code without changing its external behavior. The purpose of code refactoring is to improve some of the nonfunctional properties of the code, such as readability, complexity, maintainability and extensibility." - [Techopedia](https://www.techopedia.com/definition/3865/refactoring).
