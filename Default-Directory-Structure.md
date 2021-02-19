@@ -73,9 +73,13 @@ project-root/
         |         |     | 
         |         |     +-- *.CPY 
         |         | 
-        |         +-- PROGRAM1.CBL 
-        |         |
-        |         +-- PROGRAM2.CBL 
+        |         +-- PROGRAM1/ 
+        |         |     |
+        |         |     +-- PROGRAM1.CBL 
+        |         | 
+        |         +-- PROGRAM2/ 
+        |               |
+        |               +-- PROGRAM2.CBL 
         |       
         +--test/  
              |
