@@ -6,7 +6,7 @@ This document was last updated on February 11, 2021.
 
 The unit test precompiler copies the program under test and inserts test code into the WORKING-STORAGE SECTION and PROCEDURE DIVISION. The test code consists of 
 
-* a user-written copybook along the lines of the sample below;
+* a user-written test suite along the lines of the sample below;
 * copybook CCHECKWS.CPY containing WORKING-STORAGE entries used by cobol-check; and
 * copybook CCHECKPD.CPY containing PROCEDURE DIVISION code used by cobol-check.
 
