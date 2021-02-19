@@ -1,5 +1,7 @@
 [[Home]] -> [[General Information]] ->
 
+This document was last updated on February 19, 2021.
+
 ## General observations
 
 We have not discovered a unit-level test harness for Cobol that has _all_ the following characteristics:
