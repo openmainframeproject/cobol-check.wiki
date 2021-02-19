@@ -71,10 +71,6 @@ For each program under test in a given run, cobol-check creates a copy of the pr
 
 This value is echoed to the output when Cobol Check is executed, for informational purposes. It has no effect on Cobol Check functionality. If you have different config files for different environments or different testing situations, you can set different values here so you can be sure you are running with the configuration you think you are.
 
-#### copybook.expansion = false | true
-
-This controls whether cobol-check expands Cobol copybooks in the application under test. In some situations, it may be necessary for cobol-check to expand copybooks, as the merge of test code and production code occurs prior to compilation. See [[Copybook Expansion]] for more information.
-
 #### locale.language, locale.country, locale.variant = (commented out by default)
 
 You can set these to cause the tool to use a different default Locale than the system default, if desired. You can set all three, or language and country, or just language. When omitted, the tool uses the system default Locale for localizing messages on exceptions and log entries.
