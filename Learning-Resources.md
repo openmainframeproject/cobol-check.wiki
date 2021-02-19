@@ -18,6 +18,7 @@ The absence of a resource from our list could mean that we are unaware of it, or
 
 Should you discover a useful learning resource relevant to these topic areas, please share it with us.
 
+* [[Cobol Check Learning Resources]]
 * [[IBM z/OS Learning Resources]]
 * [[COBOL and CICS Learning Resources]]
 * [[Unit Testing and TDD Learning Resources]] 
