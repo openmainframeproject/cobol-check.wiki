@@ -31,6 +31,7 @@ Several stacks are available, and more are being developed as interest in the ma
 * Microsoft Windows only
 * Requires back-end components to be installed on z/OS
 * You must be connected to the mainframe
+* To use Cobol Check on Windows with this setup, you must install a Cobol compiler
 
 #### Compuware Topaz Workbench
 * Commercial product - see [Overview of Topaz Workbench](https://docs.compuware.com/kb/KB1905/HTML/TopazWorkbench_Install/Responsive%20HTML5/TopazWorkbench_Install/Overview/Overview.htm)
