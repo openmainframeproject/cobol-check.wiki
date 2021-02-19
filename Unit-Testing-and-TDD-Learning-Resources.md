@@ -14,7 +14,7 @@ Notes and sample code pertaining to unit testing and TDD.
 * **Hands-on:** No
 * **Time Investment:** Up to you
 
-#### [NeoPragma: Getting Started with TDD](https://neopragma.com/training/courses/). 
+#### [NeoPragma: Getting Started with TDD](https://neopragma.com/training/courses/)
 
 As far as we know, this is the only TDD course available using Cobol and cobol-check or its [proof of concept](https://github.com/neopragma/cobol-unit-test) predecessor.
 
@@ -26,7 +26,7 @@ As far as we know, this is the only TDD course available using Cobol and cobol-c
 * **Hands-on:** About 80% hands-on, plus access to student forum
 * **Time Investment:** 15 hours live, about 2.5 hours independent 
 
-#### [J.B. Rainsberger: The World's Best Introduction to TDD](https://online-training.jbrains.ca/p/wbitdd-01). 
+#### [J.B. Rainsberger: The World's Best Introduction to TDD](https://online-training.jbrains.ca/p/wbitdd-01) 
 
 * **Format:** Video.
 * **Level:** Practical experience with a programming language is assumed.
@@ -36,7 +36,7 @@ As far as we know, this is the only TDD course available using Cobol and cobol-c
 * **Hands-on:** Yes, via independent exercises and online forum
 * **Time Investment:** 20 hours of video, plus individual practice time 
 
-#### [GeePaw Hill: TDD and the Lump of Coding Fallacy](https://www.geepawhill.org/2018/04/14/tdd-the-lump-of-coding-fallacy/). 
+#### [GeePaw Hill: TDD and the Lump of Coding Fallacy](https://www.geepawhill.org/2018/04/14/tdd-the-lump-of-coding-fallacy/)
 
 What developers really do all day and how TDD makes their lives better.
 
