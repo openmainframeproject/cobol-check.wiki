@@ -23,7 +23,11 @@ your-project-root/
   |     |
   |     +-- [platform-specific script to run tests]  <- used by Cobol Check 
   |
-  +-- your-prod-src-tree/                            <- application.source.directory,
+  +-- your-prod-src-tree/                            <- application.source.directory
+  |     |
+  |     +-- copy/
+  |     |     |
+  |     |     +-- *.CPY
   |     | 
   |     +-- PROGRAM1/ 
   |     |     |
