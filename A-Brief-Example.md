@@ -7,8 +7,8 @@ This document was last updated on February 11, 2021.
 The unit test precompiler copies the program under test and inserts test code into the WORKING-STORAGE SECTION and PROCEDURE DIVISION. The test code consists of 
 
 * a user-written copybook along the lines of the sample below;
-* copybook ZUTZCWS.CPY containing WORKING-STORAGE entries used by cobol-check; and
-* copybook ZUTZCPD.CPY containing PROCEDURE DIVISION code used by cobol-check.
+* copybook CCHECKWS.CPY containing WORKING-STORAGE entries used by cobol-check; and
+* copybook CCHECKPD.CPY containing PROCEDURE DIVISION code used by cobol-check.
 
 You write the test cases using syntax like that in the sample and save the test suite as a Cobol copybook. We have found Cobol programmers are often able to guess what to write, as the tool's syntax approximates typical Cobol source code. 
 
