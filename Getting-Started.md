@@ -42,5 +42,14 @@ Archive:  cobol-check-0.0.0-2.zip
 neopragma@mint21:~/projects/cobol-check-user$ 
 ```
 
-This creates the 
+This creates the [[Default Directory Structure]] and places the following files there: 
+
+- The Cobol Check shell script, ```cobolcheck```
+- The Cobol Check configuration file, ```config.properties```
+- The executable jar, ```bin/cobol-check-[version].jar```
+- Sample Cobol programs in ```src/main/cobol``` 
+- Sample test suites in ```src/test/cobol``` 
+- A script that Cobol Check uses to compile and run test programs, in ```scripts/linux_gnucobol_run_tests```. 
+
+
 
