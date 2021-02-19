@@ -24,14 +24,14 @@ your-project-root/
   |     +-- [platform-specific script to run tests]  <- used by Cobol Check 
   |
   +-- your-prod-src-tree/                            <- application.source.directory,
-  |     |                                               application.copybook.directory
-  |     +-- cobol-programs-to-be-tested/ 
-  |           | 
-  |           +-- any-dir-structure-that-makes-sense-to-you/ 
-  |                 |
-  |                 +-- PROGRAM1.CBL
-  |                 |
-  |                 +-- PROGRAM2.CBL
+  |     | 
+  |     +-- PROGRAM1/ 
+  |     |     |
+  |     |     +-- PROGRAM1.CBL
+  |     |     |
+  |     +-- PROGRAM2/ 
+  |           |
+  |           +-- PROGRAM2.CBL
   |
   +-- your-test-src-tree/                            <- test.suite.directory
         |
