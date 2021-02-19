@@ -1,6 +1,7 @@
 [[Home]] -> 
 
 * [[Where to Get Distributions]]
+* [[Getting Started]]
 * [[A Brief Example]]
 * [[What Features Are Available Now?]]
 * [[Common Test Case Patterns]]
