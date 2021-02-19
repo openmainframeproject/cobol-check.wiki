@@ -2,6 +2,11 @@
 
 This document was last updated on February 19, 2021.
 
+## Prerequisites 
+
+- A Java JRE at level 1.8 or above 
+- A Cobol compiler (the distribution assumes GnuCOBOL)
+
 ## Download 
 
 Download a Cobol Check distribution archive from [the project home page](https://neopragma.com/projects/Cobol%20Check/). 
@@ -51,5 +56,20 @@ This creates the [[Default Directory Structure]] and places the following files 
 - Sample test suites in ```src/test/cobol``` 
 - A script that Cobol Check uses to compile and run test programs, in ```scripts/linux_gnucobol_run_tests```. 
 
+## Verify 
+
+Run the samples and see if it works. For Linux: 
+
+If you are using a different Cobol compiler than GnuCOBOL, change the ```scripts/linux_gnucobol_run_tests``` script accordingly.
+
+```shell 
+./cobolcheck -p ALPHA NUMBERS 
+``` 
+
+If everything is installed correctly, you will see test results on stdout. 
+
+## Write tests 
+
+You can use the samples as a starting point to start building out test suites for your Cobol application. 
 
 
