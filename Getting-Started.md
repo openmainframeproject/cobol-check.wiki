@@ -1,6 +1,6 @@
 [[Home]] -> [[User Guide]] ->
 
-This document was last updated on February 19, 2021.
+This document was last updated on February 24, 2021.
 
 ## Prerequisites 
 
@@ -58,7 +58,29 @@ This creates the [[Default Directory Structure]] and places the following files 
 
 ## Verify 
 
-Run the samples and see if it works. For Linux: 
+Run the samples and see if it works. 
+
+### Windows 
+
+If you installed GnuCOBOL [as described here](), then the directory where GnuCOBOL was installed is on your Path. When you open a command-line window to run Cobol Check, you must run the script that sets environment variables in that shell before you run Cobol Check. 
+
+Installed in this way, Cobol Check runs under minGW using scripts developed by Keisuke Nishida, Roger While, Ron Norman, Simon Sobbisch, and Edward Hart. They ask users to run GnuCOBOL from within the installation directory. To set up Cobol Check to run from within the root directory of your Cobol project, you have to set the same environment variables as they use in their scripts. 
+
+Run this first:
+
+```shell 
+[path-to-gnucobol-installation]\set_env.cmd 
+```
+
+Now run Cobol Check to see if it handles the sample programs properly: 
+
+```shell
+cobolcheck.cmd -p ALPHA NUMBERS 
+``` 
+
+If everything is installed correctly, you will see test results on stdout.
+
+### Linux and Unix
 
 If you are using a different Cobol compiler than GnuCOBOL, change the ```scripts/linux_gnucobol_run_tests``` script accordingly.
 
