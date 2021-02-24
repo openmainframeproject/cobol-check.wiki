@@ -86,13 +86,45 @@ Start VSCode and go to the Extension Marketplace. Install the following:
 
 #### Java Extension Pack 
 
+![VSCode Java Extension Pack](https://user-images.githubusercontent.com/3238886/109039274-73c3c280-7681-11eb-97e7-43b08a03258e.png)
+
 #### Gradle Extension Pack 
+
+![VSCode Gradle Extension Pack](https://user-images.githubusercontent.com/3238886/109039273-732b2c00-7681-11eb-835f-2ce86dc83788.png)
 
 #### Git Extension Pack 
 
+![VSCode Git Extension Pack](https://user-images.githubusercontent.com/3238886/109039271-732b2c00-7681-11eb-9e5c-107d79484416.png)
 
+#### Cobol syntax highlighting, etc. 
 
+If you will be configuring your environment both as to develop Cobol Check and also to do general Cobol development for mainframes, then follow the guidelines in the User Guide for setting up Cobol Check on Windows. If you are configuring this environment strictly for Cobol Check development, then you don't need to install all the extensions you would install to support Cobol development for mainframes. If you install both, you will see a warning when you start VSCode that redundant extensions are installed. You can dismiss that error message, as there is no harm. 
 
+![VSCode Cobol extension from Bitlang](https://user-images.githubusercontent.com/3238886/109039269-732b2c00-7681-11eb-8407-597bf1b2aba8.png)
+
+## Language Support 
+
+Cobol Check is internationalized. Windows comes with Unicode support, but not with support for various fonts and other features specific to particular languages. You may need to install language packs for the languages referenced in the Cobol Check test suite. 
+
+Otherwise, some test cases will fail because Windows cannot map some of the Unicode characters to the default Windows code page. 
+
+On Windows, open the Language Settings dialog. 
+
+![Windows Language Settings](https://user-images.githubusercontent.com/3238886/109039260-71616880-7681-11eb-835d-15e720f8a1cf.png)
+
+Choose "Add" to add a language pack.
+
+![Add a language pack](https://user-images.githubusercontent.com/3238886/109039262-71f9ff00-7681-11eb-8d1c-caa0a2ca6d04.png)
+
+Start typing the English name of the language you want to add, and the system will autocomplete the field and present the language in the list below the selection field. 
+
+![Select "Japanese"](https://user-images.githubusercontent.com/3238886/109039263-72929580-7681-11eb-9740-92d1fa043938.png)
+
+Press "Install" and wait for the system to install the language pack. 
+
+![Japanese language pack added](https://user-images.githubusercontent.com/3238886/109039265-72929580-7681-11eb-9d45-1ee1e6b9a572.png)
+
+Repeat this procedure for each language pack you need to install. 
 
 
 
