@@ -104,7 +104,7 @@ If you will be configuring your environment both as to develop Cobol Check and a
 
 ### Vim 
 
-Go to the [Vim downloads page](https://www.vim.org/download.php) and download the "self-installing executable" for MS-Windows. Run the installer. Then you can configure Vim along the lines documented here: []().
+Go to the [Vim downloads page](https://www.vim.org/download.php) and download the "self-installing executable" for MS-Windows. Run the installer. Then you can configure Vim along the lines documented here: [Install NeoVim and Plugins (Unix and Linux)](https://github.com/neopragma/cobol-check/wiki/Install-NeoVim-and-Plugins-%28Unix-and-Linux%29).
 
 ## Language Support 
 
