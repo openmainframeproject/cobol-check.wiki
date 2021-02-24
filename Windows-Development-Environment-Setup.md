@@ -108,19 +108,17 @@ Cobol Check is internationalized. Windows comes with Unicode support, but not wi
 
 Otherwise, some test cases will fail because Windows cannot map some of the Unicode characters to the default Windows code page. 
 
-On Windows, open the Language Settings dialog. 
+On Windows, open the Language Settings dialog. Choose "Add" to add a language pack.
 
 ![Windows Language Settings](https://user-images.githubusercontent.com/3238886/109039260-71616880-7681-11eb-835d-15e720f8a1cf.png)
 
-Choose "Add" to add a language pack.
+Start typing the English name of the language you want to add, and the system will autocomplete the field and present the language in the list below the selection field. 
 
 ![Add a language pack](https://user-images.githubusercontent.com/3238886/109039262-71f9ff00-7681-11eb-8d1c-caa0a2ca6d04.png)
 
-Start typing the English name of the language you want to add, and the system will autocomplete the field and present the language in the list below the selection field. 
+Press "Install" and wait for the system to install the language pack. 
 
 ![Select "Japanese"](https://user-images.githubusercontent.com/3238886/109039263-72929580-7681-11eb-9740-92d1fa043938.png)
-
-Press "Install" and wait for the system to install the language pack. 
 
 ![Japanese language pack added](https://user-images.githubusercontent.com/3238886/109039265-72929580-7681-11eb-9d45-1ee1e6b9a572.png)
 
