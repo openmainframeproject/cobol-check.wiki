@@ -91,7 +91,7 @@ Go to the [Eclipse installer page](https://www.eclipse.org/downloads/packages/in
 
 ### VSCode
 
-Go to the [VSCode site](https://code.visualstudio.com) and choose the download for Windows. This downloads a Windows installer. 
+Go to the [VSCode site](https://code.visualstudio.com) and choose the download for Windows. This downloads a Windows installer. Run the installer.
 
 Start VSCode and go to the Extension Marketplace. Install the following: 
 
