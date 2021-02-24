@@ -73,6 +73,14 @@ Here is a suggested procedure:
 5. Edit the Environment Variables for your Windows system. 
 6. Edit the Path variable and add the gnucobol directory to it. 
 
+This method of installing GnuCOBOL depends on environment variables set by the scripts distributed from Arnold's site. Assuming you have added the installation directory to the Path, you can set the variables in your command line session by running:
+
+```shell 
+set_env.cmd 
+``` 
+
+Until you do this, the system will not find the GnuCOBOL executable.
+
 ### Get GnuCOBOL from the GNU project
 
 If you prefer to configure your own installation of GnuCOBOL, downloads and installation instructions are available from the [GnuCOBOL home page](https://gnucobol.sourceforge.io/). 
