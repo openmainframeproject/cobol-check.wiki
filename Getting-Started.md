@@ -84,6 +84,15 @@ cobolcheck.cmd -p ALPHA NUMBERS
 
 If everything is installed correctly, you will see test results on stdout.
 
+If you see 
+
+```
+configuration error 
+default.conf: No such file or directory 
+``` 
+
+it means the environment variables have not been set. 
+
 ### Linux and Unix
 
 If you are using a different Cobol compiler than GnuCOBOL, change the ```scripts/linux_gnucobol_run_tests``` script accordingly.
