@@ -56,11 +56,22 @@ If you clone the Cobol Check repository and import the project into IntelliJ IDE
 
 Although Cobol Check is written in Java, you will need a Cobol compiler to work with it, as it generates Cobol source code containing test code that it produces by parsing test suites. Commercial Cobol compilers and IDEs are available, and their number is growing; we will not attempt to keep up with those developments on this page. If you have access to such tools, they will be fine for the purpose of contributing to Cobol Check. 
 
-### GnuCOBOL from Arnold Trembley 
+### Get GnuCOBOL from Arnold Trembley 
 
 Arnold Trembley prepares Windows installers for GnuCOBOL. You can find various packagings of GnuCOBOL on [https://www.arnoldtrembley.com/GnuCOBOL.htm](https://www.arnoldtrembley.com/GnuCOBOL.htm). This method has worked well for team members who have installed a development stack on Windows.
 
-### GnuCOBOL from the GNU project
+The file you download is not a standard Windows installer. It's a self-extracting zip file disguised as a 7-Zip file. It does not create a subdirectory before extraction. It extracts the individual files directly into whatever directory you extract it into. 
+
+Here is a suggested procedure:
+
+1. Create a home directory for GnuCOBOL, such as \users\you\gnucobol. 
+2. Rename the downloaded file from *.7z to *.exe. 
+3. Move the file into the gnucobol home directory you created in step 1. 
+4. Launch the *.exe and it will extract itself. 
+5. Edit the Environment Variables for your Windows system. 
+6. Edit the Path variable and add the gnucobol directory to it. 
+
+### Get GnuCOBOL from the GNU project
 
 If you prefer to configure your own installation of GnuCOBOL, downloads and installation instructions are available from the [GnuCOBOL home page](https://gnucobol.sourceforge.io/). 
 
