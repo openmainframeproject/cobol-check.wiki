@@ -102,6 +102,10 @@ If you will be configuring your environment both as to develop Cobol Check and a
 
 ![VSCode Cobol extension from Bitlang](https://user-images.githubusercontent.com/3238886/109039269-732b2c00-7681-11eb-8407-597bf1b2aba8.png)
 
+### Vim 
+
+Go to the [Vim downloads page](https://www.vim.org/download.php) and download the "self-installing executable" for MS-Windows. Run the installer. Then you can configure Vim along the lines documented here: []().
+
 ## Language Support 
 
 Cobol Check is internationalized. Windows comes with Unicode support, but not with support for various fonts and other features specific to particular languages. You may need to install language packs for the languages referenced in the Cobol Check test suite. 
