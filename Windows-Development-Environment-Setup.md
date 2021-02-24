@@ -1,5 +1,7 @@
 [[Home]] -> [[Developer Guide]] -> [[Microsoft Windows Platform Guide]] -> [[Windows Development Environment Setup]] ->
 
+This document was last updated on February 24, 2021.
+
 There are two options for developing Cobol Check on Microsoft Windows: 
 
 - Native Microsoft Windows environment 
