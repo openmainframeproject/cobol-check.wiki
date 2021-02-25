@@ -167,7 +167,7 @@ Maybe the program has CICS commands like these:
 We might mock the Temp Storage Queue as follows. This assumes the READQ TS command is somewhere inside paragraph GET-NEXT-REQUEST, and we only need to check that the correct value has been set in Data Division item TRANS-TO-START. These test cases don't touch the EXEC CICS START command, so there's no need to mock it here. 
 
 ```
-    TestCase "It chooses transaction RTB4 to handle message type "X209" 
+    TestCase "It chooses transaction RTB4 to handle message type X209" 
         Mock QUEUE "TCPREQUEST"  
           on READQ
               move "X209" to REQUEST-DATA(1:4) 
@@ -175,7 +175,7 @@ We might mock the Temp Storage Queue as follows. This assumes the READQ TS comma
         perform GET-NEXT-REQUEST 
         Expect TRANS-TO-START to be "RTB4" 
 
-    TestCase "It chooses transaction RTB5 to handle message type "X211" 
+    TestCase "It chooses transaction RTB5 to handle message type X211" 
         Mock QUEUE "TCPREQUEST" 
           on READQ
               move "X211" to REQUEST-DATA(1:4) 
