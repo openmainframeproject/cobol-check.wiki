@@ -228,10 +228,11 @@ Let's say we want to check the program's behavior in the event the STARTBR and R
         Move 1 to TABLE-MAX
         Move "PLANKTON" to WS-FILENAME
         Mock FILE WS-FILENAME 
+      * EIBRESP is set to ZERO by default
             On STARTBR 
-                EIBRESP is ZERO 
+                MOVE something TO somewhere
             On READNEXT 
-                EIBRESP is ZERO 
+                MOVE something TO somewhere
             On ENDBR 
                 EIBRESP is IOERR 
         End-Mock 
