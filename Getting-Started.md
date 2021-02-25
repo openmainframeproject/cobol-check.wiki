@@ -60,6 +60,10 @@ This creates the [[Default Directory Structure]] and places the following files 
 
 Run the samples and see if it works. 
 
+### All platforms 
+
+If you are using a different Cobol compiler than GnuCOBOL, change the script under ```scripts/``` for your platform accordingly. For instance, if your employer/client is using Micro Focus products, you might have access to [COBOL-IT](https://www.cobol-it.com/products/compilersuite/) or a development environment that bundles it. It makes sense to use the same compiler with Cobol Check as you use for Cobol development. In principle, any Cobol compiler that can be invoked from the command line will work.
+
 ### Windows 
 
 We recommed working on a Linux or Unix system. If you must work on a Windows system, then we recommend using Windows Subsystem for Linux and installing Ubuntu Linux. You _can_ run GnuCOBOL on Windows, but be advised it may be tedious to configure. 
@@ -97,7 +101,7 @@ it means the environment variables have not been set.
 
 ### Linux and Unix
 
-If you are using a different Cobol compiler than GnuCOBOL, change the ```scripts/linux_gnucobol_run_tests``` script accordingly.
+Run the samples:
 
 ```shell 
 ./cobolcheck -p ALPHA NUMBERS 
