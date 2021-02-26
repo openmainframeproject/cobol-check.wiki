@@ -66,7 +66,7 @@ If you are using a different Cobol compiler than GnuCOBOL, change the script und
 
 ### Linux and Unix
 
-This includes Windows Subsystem for Linux (WSL).
+This includes Apple OSX and Windows Subsystem for Linux (WSL).
 
 Run the samples:
 
