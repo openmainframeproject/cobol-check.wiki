@@ -1,6 +1,6 @@
 [[Home]] -> [[User Guide]] ->
 
-This document was last updated on February 24, 2021.
+This document was last updated on February 25, 2021.
 
 ## Prerequisites 
 
