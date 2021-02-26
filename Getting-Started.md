@@ -66,6 +66,8 @@ If you are using a different Cobol compiler than GnuCOBOL, change the script und
 
 ### Linux and Unix
 
+This includes Windows Subsystem for Linux (WSL).
+
 Run the samples:
 
 ```shell 
@@ -76,13 +78,9 @@ If everything is installed correctly, you will see test results on stdout.
 
 ### Windows 
 
-We recommed working on a Linux or Unix system. If you must work on a Windows system, then we recommend using Windows Subsystem for Linux and installing Ubuntu Linux. You _can_ run GnuCOBOL on Windows, but be advised it may be tedious to configure. 
-
 If you installed GnuCOBOL [as described here](https://github.com/neopragma/cobol-check/wiki/Windows-Development-Environment-Setup), then the directory where GnuCOBOL was installed is on your Path. When you open a command-line window to run Cobol Check, you must run the script that sets environment variables in that shell before you run Cobol Check. 
 
 Installed in this way, Cobol Check runs under minGW using scripts developed by Keisuke Nishida, Roger While, Ron Norman, Simon Sobbisch, and Edward Hart. They ask users to run GnuCOBOL from within the installation directory. It's a clever, but hacky way to make something run on Windows that was never designed to run on Windows.
-
-Even as you read this, it's not too late to switch over to Windows Subsystem for Linux. But if you insist:
 
 To set up Cobol Check to run from within the root directory of your Cobol project, you have to set the same environment variables as they use in their scripts. 
 
