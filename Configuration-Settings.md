@@ -63,9 +63,9 @@ Prefix for field names and paragraph names in the test management code that cobo
 
 Location of scripts or JCL to compile and execute generated test programs. 
 
-#### cobolcheck.test.program.suffix = T.CBL 
+#### cobolcheck.test.program.name = CC$$999.CBL 
 
-For each program under test in a given run, cobol-check creates a copy of the program with test code inserted into it. The value specified here is appended to the original program name to produce the test program name. E.g., given suffix "T.CBL" the generated test program for production program ABCXYZ4 will be ABCXYZ4T.CBL.
+For each program under test in a given run, cobol-check creates a copy of the program with test code inserted into it. This setting specifies the name of that program. Choose a value that does not conflict with your naming convention for actual programs.
 
 #### config.loaded = production | test
 
