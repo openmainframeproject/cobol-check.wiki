@@ -29,13 +29,9 @@ your-project-root/
   |     |     |
   |     |     +-- *.CPY
   |     | 
-  |     +-- PROGRAM1/ 
+  |     +-- PROGRAM1.CBL 
   |     |     |
-  |     |     +-- PROGRAM1.CBL
-  |     |     |
-  |     +-- PROGRAM2/ 
-  |           |
-  |           +-- PROGRAM2.CBL
+  |     +-- PROGRAM2.CBL
   |
   +-- your-test-src-tree/                            <- test.suite.directory
         |
@@ -79,13 +75,9 @@ project-root/
         |         |     | 
         |         |     +-- CBOOK2.CPY 
         |         | 
-        |         +-- PROGRAM1/ 
-        |         |     |
-        |         |     +-- PROGRAM1.CBL 
+        |         +-- PROGRAM1.CBL 
         |         | 
-        |         +-- PROGRAM2/ 
-        |               |
-        |               +-- PROGRAM2.CBL 
+        |         +-- PROGRAM2.CBL 
         |       
         +--test/  
              |
