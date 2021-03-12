@@ -149,6 +149,15 @@ Press "Install" and wait for the system to install the language pack.
 
 Repeat this procedure for each language pack you need to install. 
 
+### Set UTF-8 option 
+
+Even after installing language packs, Java might not pick up the correct encoding. If you get an error complaining that characters can't be mapped to windows-1252, try setting the following environment variable: 
+
+```shell 
+set JAVA_TOOL_OPTIONS="-Dfile.encoding=UTF8"
+``` 
+
+
 
 
 
