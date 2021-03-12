@@ -85,8 +85,6 @@ Until you do this, the system will not find the GnuCOBOL executable.
 
 If you prefer to configure your own installation of GnuCOBOL, downloads and installation instructions are available from the [GnuCOBOL home page](https://gnucobol.sourceforge.io/). 
 
-**Note:** The distribution archive contains Unix-style sources and makefile definitions. It is intended to be installed using Cygwin or MinGW. It is not a "native" Windows application. **We have not been successful in installing GnuCOBOL by this method.** If you figure out how to make this work, please update this documentation accordingly.
-
 ## IDE or text editor 
 
 Many products are available that can support Java development. The primary development setup for Cobol Check uses JetBrains IntelliJ IDEA. If you prefer a different stack for working with Java, there are no blockers preventing you from using another IDE or editor. 
