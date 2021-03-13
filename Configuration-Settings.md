@@ -12,12 +12,12 @@ The path to the root directory where copybooks for the application under test ar
 
 #### application.copybook.filename.suffix = none 
 
-If the application copybook filenames have a suffix, specify it here without the period. 
+If the application copybook filenames have a suffix, specify it (or them) here without the period. You can specify a comma-delimited list with no spaces between entries.
 
 Example:
 
 ```
-application.copybook.filename.suffix = CPY
+application.copybook.filename.suffix = CPY,cpy
 ```
 
 The default is _none_, and if the property is not present in the config file cobol-check will assume "none".
@@ -49,10 +49,10 @@ application.source.directory = C:\Users\myuser\Documents\myapp\src\main\cobol\co
 
 #### application.source.filename.suffix = _none_
 
-If the downloaded application source files are stored on your local system with a filename suffix, specify the suffix here without the perior or dot. The value is case-sensitive. Example: 
+If the downloaded application source files are stored on your local system with a filename suffix, specify the suffix(es) here without the perior or dot. The value is case-sensitive. You can specify a comma-delimited list with no spaces between entries. Example: 
 
 ```
-application.source.filename.suffix = CBL
+application.source.filename.suffix = CBL,cbl,COB,cob
 ```
 
 #### cobolcheck.prefix = UT
