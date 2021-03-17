@@ -31,7 +31,7 @@ We are not operating on a fixed release cadence at this time. We are building th
   * [[Contributing]]
     * Team Roles and Responsibilities 
     * How We Use Github Issues, Commit Message Standards 
-    * Developer Work Flows 
+    * Work Flows by Team Role
     * Recommended Reading and References
 * Standards and Guidelines
   * [[Help the User]]
