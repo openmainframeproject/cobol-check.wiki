@@ -41,6 +41,22 @@ By convention, the name of each issue begins with the version number we are targ
 
 It means the thing to be done is expected to be included with version 0.5.0. 
 
+Github can connect commit messages with issues. We use that feature for tracking progress on issues. By convention, we connect commits with issues by including the issue number at the beginning of each commit message. 
+
+* item #nnn - the commit represents progress on this item (issue number) but does not close it
+* closes #nnn - the commit completes a development or bug fix item 
+
+Examples: 
+
+``` 
+git commit -m "closes #234 support for mocking CALL statements"
+```
+
+```
+git commit -m "item #308 partial support for recursion, toggled off (safe)"
+```
+
+
 ## Recommended Reading and References
 
 - Book: _Git for Teams_ by Emma Jane Hogbin Westby. Especially Chapter 3, "Branching Strategies" and Chapter 7, "Teams of More than One"
