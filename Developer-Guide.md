@@ -20,7 +20,6 @@ This information is for developers who want to contribute to the project.
   * [[Overall Design Goals]]
   * [[Implementation Notes]]
   * [[Contributing]]
-  * [[Issues and Commit Messages]]
 * Standards and Guidelines
   * [[Help the User]]
   * [[Java Coding Standards]]
