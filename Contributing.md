@@ -1,5 +1,7 @@
 [[Home]] -> [[Developer Guide]] ->
 
+This document was last updated on March 17, 2021.
+
 General guidelines for contributing to the Cobol Check project, subject to change based on team agreements. 
 
 ## Team Roles and Responsibilities
