@@ -58,8 +58,36 @@ git commit -m "item #308 partial support for recursion, toggled off (safe)"
 
 ## Contributor Work Flows 
 
-TBD
+### Tester Work Flow
 
+Install the product as a user would do, by downloading the distribution archive for the latest release. Then, let your evil little tester's mind run wild. Document your findings and share them with the development team. 
+
+### Localization Specialist Work Flow
+
+Clone the repository, or view the localized message files online. They are located in: 
+
+```
+src/main/resources/messages 
+``` 
+
+Bear in mind Java class names and method names are not translated. 
+
+Submit a pull request or send an email with your corrections and new translations.
+
+### Contributor Work Flow 
+
+1. Clone the repository. 
+2. Create a branch for your changes.
+3. Make changes locally and test them. We prefer that you use a test-first approach starting at the unit level and adding integration tests as needed to cover your changes. If necessary, update the approval test so it takes your changes into account. 
+4. Open a pull request. 
+5. Discuss feedback from reviewers and incorporate their suggestions as appropriate. 
+
+### Maintainer Work Flow 
+
+1. Clone the repository.
+2. Work in the main branch. 
+3. Test your changes locally as thoroughly as you can. 
+4. Commit your changes. 
 
 ## Recommended Reading and References
 
