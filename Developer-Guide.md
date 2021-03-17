@@ -14,6 +14,10 @@ This information is for developers who want to contribute to the project.
 6. Documentation on the project wiki must be updated to correspond with the changes you make to the code. 
 7. Don't introduce regressions.
 
+### Release Cadence 
+
+We are not operating on a fixed release cadence at this time. We are building the functionality planned for each release as quickly as we can, and releasing when functionality is complete. It is possible we will establish a release cadence once we have achieved the first stable production-ready release, 1.0.0.
+
 ### Documentation for Developers
 
 * General
