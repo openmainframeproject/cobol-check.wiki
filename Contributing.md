@@ -104,6 +104,7 @@ Submit a pull request or send an email with your corrections and new translation
 - [Continuous Integration](https://en.wikipedia.org/wiki/Continuous_integration)
 - [Gradle User Manual](https://docs.gradle.org/current/userguide/userguide.html)
 - [Using JUnit5 with Gradle](https://www.baeldung.com/junit-5-gradle)
+- [Approval Tests](https://approvaltests.com/)
 - [SonarQube.io documentation](https://docs.sonarqube.org/latest/)
 - [IBM COBOL for z/OS Documentation Library](https://www.ibm.com/support/pages/enterprise-cobol-zos-documentation-library)
 - [GnuCOBOL Manual](https://gnucobol.sourceforge.io/doc/gnucobol.pdf)
