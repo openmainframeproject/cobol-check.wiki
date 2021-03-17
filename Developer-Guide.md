@@ -27,7 +27,7 @@ This information is for developers who want to contribute to the project.
   * [[Contributing]]
     * Team Roles and Responsibilities 
     * How We Use Github Issues, Commit Message Standards 
-    * Contributor Work Flows 
+    * Developer Work Flows 
     * Recommended Reading and References
 * Standards and Guidelines
   * [[Help the User]]
