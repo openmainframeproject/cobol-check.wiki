@@ -19,6 +19,11 @@ This information is for developers who want to contribute to the project.
 * General
   * [[Overall Design Goals]]
   * [[Implementation Notes]]
+    * Cobol Coding Styles
+    * Compiler Compatibility 
+    * Nature of the Beast Considerations 
+    * Approach to Mocks 
+    * Batch I/O Stubbing
   * [[Contributing]]
     * Team Roles and Responsibilities 
     * How We Use Github Issues, Commit Message Standards 
