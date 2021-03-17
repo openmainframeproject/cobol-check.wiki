@@ -76,7 +76,7 @@ Bear in mind Java class names and method names are not translated.
 
 Submit a pull request or send an email with your corrections and new translations.
 
-### Contributor Work Flow 
+### Work Flows by Team Role 
 
 1. Clone the repository. 
 2. Create a branch for your changes.
