@@ -58,7 +58,7 @@ git commit -m "closes #234 support for mocking CALL statements"
 git commit -m "item #308 partial support for recursion, toggled off (safe)"
 ```
 
-## Developer Work Flows 
+## Work Flows by Team Role 
 
 ### Tester Work Flow
 
@@ -76,7 +76,7 @@ Bear in mind Java class names and method names are not translated.
 
 Submit a pull request or send an email with your corrections and new translations.
 
-### Work Flows by Team Role 
+### Contributor Work Flow 
 
 1. Clone the repository. 
 2. Create a branch for your changes.
