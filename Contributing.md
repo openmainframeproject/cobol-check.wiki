@@ -33,13 +33,15 @@ A maintainer who has two additional responsibilities:
 
 We use the _issues_ feature of Github as a lightweight product backlog or list of possible enhancements, as well as to note and track defects. We are not using a separate project management tool or kanban board. 
 
-By convention, the name of each issue begins with the version number we are targeting for completion of the item. This is always subject to change, but it provides a general idea of when things are expected to be completed, to help team members decide which items to pull. Issue names look something like this: 
+By convention, the name of each issue begins with the version number we are targeting for completion of the item. The version numbers are defined as _milestones_ for the project on Github. That enables us to filter the list of issues by milestone in order to see which issues are of higher priority.
+
+This is always subject to change, but it provides a general idea of when things are expected to be completed, to help team members decide which items to pull. Issue names look something like this: 
 
 ```
 [0.5.0] Thing to be done
 ``` 
 
-It means the thing to be done is expected to be included with version 0.5.0. 
+It means the thing to be done is expected to be included with version 0.5.0. There is a milestone defined with the name "[0.5.0]" to enable filtering by milestone.
 
 Github can connect commit messages with issues. We use that feature for tracking progress on issues. By convention, we connect commits with issues by including the issue number at the beginning of each commit message. 
 
