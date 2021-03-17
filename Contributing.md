@@ -108,5 +108,6 @@ Submit a pull request or send an email with your corrections and new translation
 - [SonarQube.io documentation](https://docs.sonarqube.org/latest/)
 - [IBM COBOL for z/OS Documentation Library](https://www.ibm.com/support/pages/enterprise-cobol-zos-documentation-library)
 - [GnuCOBOL Manual](https://gnucobol.sourceforge.io/doc/gnucobol.pdf)
+- [Micro Focus Visual COBOL Documentation](https://www.microfocus.com/documentation/visual-cobol/)
 
 
