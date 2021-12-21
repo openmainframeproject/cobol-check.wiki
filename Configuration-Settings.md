@@ -79,6 +79,10 @@ You can set these to cause the tool to use a different default Locale than the s
 
 The directory under which all test suites are located.
 
+#### test.results.file = testResults.txt
+
+The file to write test results to.
+
 #### xxxx.process 
 
 Platform-dependent names of scripts or jobs to be executed by a ProcessLauncher instance to compile and run generated test programs.
