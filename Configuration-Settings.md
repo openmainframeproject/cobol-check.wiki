@@ -61,8 +61,14 @@ Prefix for field names and paragraph names in the test management code that cobo
 
 #### cobolcheck.decimalPointIsComma = false
 Determines if cobolcheck should generate code, such that decimal point is comma. The default is "false". The value should be set to "true" if the compiler is set to read decimal points as comma. If the cobol source program sets DECIMAL-POINT IS COMMA, this configuration will be overwritten.
-Example: 1,385,481.00 (decimalPointIsComma = false)
-Example: 1.385.481,00 (decimalPointIsComma = true)
+Example (decimalPointIsComma = false):
+```
+05  VALUE-1           PIC Z,ZZ9.99.
+```
+Example (decimalPointIsComma = true):
+```
+05  VALUE-1           PIC Z.ZZ9,99.
+```
 
 #### cobolcheck.script.directory = src/test/scripts
 
