@@ -91,9 +91,26 @@ You can set these to cause the tool to use a different default Locale than the s
 
 The directory under which all test suites are located.
 
-#### test.results.file = testResults.txt
+#### test.results.file = output/testResults
 
-The file to write test results to.
+Location of test output. File extension is determined by a given format.
+
+#### test.results.format = txt
+
+Determines the format of the test results written to the output file.
+Supported formats: txt, xml.
+
+#### test.results.format.style = directOutput
+
+Determines the format style of the test results written to the output file.
+The style controls the hierarchy and structure of data and naming of the 'object' that is written
+in a given format. Format: txt and style: directOutput are exclusive. txt cannot use any other style
+than directOutput, and directOutput cannot be used with any other format than txt.
+Other formats and styles can be used interchangeably.
+Supported styles: directOutput, JUnit
+
+Determines the format of the test results written to the output file.
+Supported formats: txt, xml.
 
 #### xxxx.process 
 
