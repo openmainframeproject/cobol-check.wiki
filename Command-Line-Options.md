@@ -28,6 +28,14 @@ Name(s) of program(s) to be tested. Default is nothing. Can take a list (space-d
 
 Name(s) of test(s) to run. Default is to run all tests located under the program's test suite directory.
 
+#### -g | --generated-tests
+
+Name of the generated program that carry out the given tests.
+
+#### -a | --all-tests
+
+Name of the generated file, where all testsuites are concatenated into one file.
+
 #### -h | --help 
 
 Displays usage help and does not run the preprocessor.
