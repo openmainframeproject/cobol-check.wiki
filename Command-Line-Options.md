@@ -36,6 +36,10 @@ Name of the generated program that carry out the given tests.
 
 Name of the generated file, where all testsuites are concatenated into one file.
 
+#### -e | --error-log
+
+Name of the generated testsuite error log file.
+
 #### -h | --help 
 
 Displays usage help and does not run the preprocessor.
