@@ -65,7 +65,9 @@ Prefix for field names and paragraph names in the test management code that cobo
  Default is null, which will prevent the tags from appearing. Any other value will appear as comments
  surrounding the injected code.
  Examples:
+
  cobolcheck.injectedCodeTag.start = `###INJECT START###`
+
  cobolcheck.injectedCodeTag.end = `###INJECT END###`
 
 #### cobolcheck.decimalPointIsComma = false
