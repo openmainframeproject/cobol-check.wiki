@@ -59,6 +59,15 @@ application.source.filename.suffix = CBL,cbl,COB,cob
 
 Prefix for field names and paragraph names in the test management code that cobol-check inserts into programs to be tested. The default is "UT". If this conflicts with names in the programs to be tested, you can override it with a value you specify here. The value of cobolcheck.prefix will be used in COPY REPLACING statements when cobol-check inserts its test management code into the program under test.
 
+#### cobolcheck.injectedCodeTag.start && cobolcheck.injectedCodeTag.end = null
+
+ Tags written in the generated test code in the form of a comment, when a code injection starts and ends.
+ Default is null, which will prevent the tags from appearing. Any other value will appear as comments
+ surrounding the injected code.
+ Examples:
+ cobolcheck.injectedCodeTag.start = `###INJECT START###`
+ cobolcheck.injectedCodeTag.end = `###INJECT END###`
+
 #### cobolcheck.decimalPointIsComma = false
 Determines if cobolcheck should generate code, such that decimal point is comma. The default is "false". The value should be set to "true" if the compiler is set to read decimal points as comma. If the cobol source program sets DECIMAL-POINT IS COMMA, this configuration will be overwritten.
 
