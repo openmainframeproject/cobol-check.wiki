@@ -114,7 +114,7 @@ The directory under which all test suites are located.
 
 This configuration needs a specified OS by adding a dot followed by one of the platforms: linux, macosx, windows, zos and unix. It sets the charset that cobolcheck will use when reading- and writing to files.
 See [this](https://docs.oracle.com/javase/8/docs/technotes/guides/intl/encoding.doc.html), for a list of valid values.
-Default value for each OS is <default>, which will use the default encoding for the OS.
+Default value for each OS is default, which will use the default encoding for the OS.
 
 #### generated.files.permission.all = rx
 
