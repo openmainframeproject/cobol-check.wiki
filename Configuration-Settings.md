@@ -79,6 +79,14 @@ Location of scripts or JCL to compile and execute generated test programs.
 
 For each program under test in a given run, cobol-check creates a copy of the program with test code inserted into it. This setting specifies the name of that program. Choose a value that does not conflict with your naming convention for actual programs.
 
+#### testsuite.parser.error.log.path = ./
+
+Path for the generated testsuite parse error log.
+
+#### testsuite.parser.error.log.name = ParserErrorLog.txt
+
+Name of the generated testsuite parse error log file - with extension.
+
 #### config.loaded = production | test
 
 This value is echoed to the output when Cobol Check is executed, for informational purposes. It has no effect on Cobol Check functionality. If you have different config files for different environments or different testing situations, you can set different values here so you can be sure you are running with the configuration you think you are.
