@@ -92,8 +92,8 @@ Example (decimalPointIsComma = true):
 #### cobolcheck.append.rules = null
 
 If the source program contains rules as the first line follwed by CBL, the given value will be appended to this.
-If no CBL is found in the source, it will be added along with the given value
-default is null, which will make no changes.
+If no CBL is found in the source, it will be added along with the given value.
+Default is null, which will make no changes.
 
 #### cobolcheck.script.directory = src/test/scripts
 
