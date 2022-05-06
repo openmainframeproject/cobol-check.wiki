@@ -12,7 +12,7 @@
 ```
 #### Example 2
 ```
-           TestCase "Paragraph mock is called and call mock is ignored"
+       TESTCASE "Call mock is performed"
            MOCK CALL 'PROG3' USING
              BY CONTENT VALUE-1,
              BY VALUE VALUE-2,
