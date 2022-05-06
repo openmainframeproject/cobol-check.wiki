@@ -72,7 +72,7 @@ Prefix for field names and paragraph names in the test management code that cobo
 
 #### cobolcheck.stub.comment.tag = null
 
-A tag written at the start of entities stubbed by default. Recommended value-length <= 4.
+A tag written at the start of entities stubbed by default. Recommended value-length is 4 or less.
 Note: The tag will appear only when cobolcheck stubs lines by default.
 This is the case for CALLs and batch file IO verbs.
 Default is null, which will prevent the tag from appearing.
