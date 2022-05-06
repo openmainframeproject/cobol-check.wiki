@@ -10,7 +10,6 @@ _Note:_ If you intend to work under the Windows Subsystem for Linux (WSL), then 
      * [[Install VSCode on Windows]] 
      * [[Install GnuCOBOL on Windows]] 
   * [[IBM zIDE and COBOL Editor Setup]]
-  * [[Micro Focus Mainframe Express Setup]]
   * [[Compuware Topaz Workbench Setup]]
   * [[CA Development Environment for Z Systems Setup]]
 * Cobol-check Setup (Windows)
