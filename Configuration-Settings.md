@@ -70,6 +70,13 @@ Prefix for field names and paragraph names in the test management code that cobo
 
  cobolcheck.injectedCodeTag.end = `###INJECT END###`
 
+#### cobolcheck.stub.comment.tag = null
+
+A tag written at the start of entities stubbed by default. Recommended value-length <= 4.
+Note: The tag will appear only when cobolcheck stubs lines by default.
+This is the case for CALLs and batch file IO verbs.
+Default is null, which will prevent the tag from appearing.
+
 #### cobolcheck.decimalPointIsComma = false
 Determines if cobolcheck should generate code, such that decimal point is comma. The default is "false". The value should be set to "true" if the compiler is set to read decimal points as comma. If the cobol source program sets DECIMAL-POINT IS COMMA, this configuration will be overwritten.
 
@@ -81,6 +88,12 @@ Example (decimalPointIsComma = true):
 ```
 05  VALUE-1           PIC Z.ZZ9,99.
 ```
+
+#### cobolcheck.append.rules = null
+
+If the source program contains rules as the first line follwed by CBL, the given value will be appended to this.
+If no CBL is found in the source, it will be added along with the given value
+default is null, which will make no changes.
 
 #### cobolcheck.script.directory = src/test/scripts
 
