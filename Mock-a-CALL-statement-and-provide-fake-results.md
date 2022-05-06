@@ -26,3 +26,14 @@
            EXPECT VALUE-2 TO BE "value"
            EXPECT VALUE-3 TO BE "reference"
 ```
+#### Example 3
+END-CALL is ignored by the parser, and is thus allowed in the mock.
+```
+       TESTCASE "END-CALL is allowed"
+           MOCK CALL VALUE-2 USING VALUE-1
+           END-CALL.
+                MOVE "Local PROG1" TO VALUE-1
+           END-MOCK
+           PERFORM 600-MAKE-CALL
+           EXPECT VALUE-1 TO BE "Local PROG1"
+```
