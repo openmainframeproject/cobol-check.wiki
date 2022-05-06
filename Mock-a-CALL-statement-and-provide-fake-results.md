@@ -27,7 +27,7 @@
            EXPECT VALUE-3 TO BE "reference"
 ```
 #### Example 3
-END-CALL is ignored by the parser, and is thus allowed in the mock.
+`END-CALL` is ignored by the parser, and is thus allowed in the mock.
 ```
        TESTCASE "END-CALL is allowed"
            MOCK CALL VALUE-2 USING VALUE-1
