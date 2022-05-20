@@ -40,6 +40,12 @@ Name of the generated file, where all testsuites are concatenated into one file.
 
 Name of the generated testsuite error log file.
 
+#### -s | --source-context
+
+The path to specify the relative paths given in the config file, with the keys:
+
+`application.source.directory`, `application.copybook.directory` and `test.suite.directory`.
+
 #### -h | --help 
 
 Displays usage help and does not run the preprocessor.
