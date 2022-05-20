@@ -48,7 +48,7 @@ The path to specify the relative paths given in the config file, with the keys:
 
 #### -r | --run-directory
 
-The path to specify the relative paths given in the config file. It specifies all paths that is specifically in Cobol Check, like the config files, scripts and generated files.
+The path to specify the relative paths given in the config file. It specifies all paths that is specifically in Cobol Check, like the config file, scripts and generated files.
 
 #### -h | --help 
 
