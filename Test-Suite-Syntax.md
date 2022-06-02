@@ -67,7 +67,7 @@ Specify Cobol statements to be executed once after running all test cases.
         End-After 
 ``` 
 
-### After Each \[0.4.0\] 
+### After Each  
 
 Specify Cobol statements to be executed after running each test case. 
 
@@ -93,7 +93,7 @@ Specify Cobol statements to be executed once before running any test cases.
         End-Before 
 ``` 
 
-### Before Each \[0.4.0\] 
+### Before Each 
 
 Specify Cobol statements to be executed before running each test case. 
 
