@@ -156,18 +156,22 @@ Determines the format of the test results written to the output file.
 Supported formats: 
 * txt 
 * xml
+* html
 
 #### test.results.format.style = directOutput
 
 Determines the format style of the test results written to the output file.
 The style controls the hierarchy and structure of data and naming of the 'object' that is written
-in a given format. Format: txt and style: directOutput are exclusive. txt cannot use any other style
-than directOutput, and directOutput cannot be used with any other format than txt.
-Other formats and styles can be used interchangeably.
+in a given format. Specific styles only works for specific formats. See below listing
 
-Supported styles: 
-* directOutput 
-* JUnit
+Formats and their supported styles:
+* txt 
+    * directOutput 
+* xml
+    * JUnit
+* html
+    * tableDocument
+    * tableEmbed
 
 #### xxxx.process 
 
