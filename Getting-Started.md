@@ -89,6 +89,15 @@ Run this first:
 ```shell 
 [path-to-gnucobol-installation]\set_env.cmd 
 ```
+Note: If you are not admin on your system you need to add the following system environment variable:
+```shell 
+COB_CONFIG_DIR = [path-to-gnucobol-installation]\config 
+```
+You also need to add the following to your Path variable:
+```shell 
+COB_CONFIG_DIR = [path-to-gnucobol-installation]\bin 
+```
+You will have to restart for these changes to take effect
 
 Now run Cobol Check to see if it handles the sample programs properly: 
 
