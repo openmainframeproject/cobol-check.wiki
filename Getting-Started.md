@@ -75,6 +75,7 @@ You are free to delete the sample programs that comes with Cobol Check, and you 
 Do note that the first time you run Cobol Check, it will generate/output a couple of files. There is currently no way to prevent this, so keep in mind that these files will be added to your setup as well.
 
 Here you see an example of the current minimal setup for Cobol Check on Linux/Unix (not including the generated/outputted files):
+```shell
 Cobol-check
 |   config.properties
 |         
@@ -89,7 +90,7 @@ Cobol-check
 |       program.CBL
 |       test.cut
 |       copybook.CPY
-
+```
 
 ## Verify 
 
