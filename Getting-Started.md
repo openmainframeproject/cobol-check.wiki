@@ -66,7 +66,7 @@ java -jar bin/cobol-check-0.1.0.jar -p ALPHA NUMBERS
 
 Windows:
 ```shell
-@java -jar bin\cobol-check-0.1.0.jar -p ALPHA NUMBERS 
+java -jar bin\cobol-check-0.1.0.jar -p ALPHA NUMBERS 
 ``` 
 Cobol Check will at a later date be able to run without a ```config.properties```-file. This will make Cobol Check run with default configurations. However, all configuration values do not have a default value yet, so Cobol Check currently depends on the file.
 
