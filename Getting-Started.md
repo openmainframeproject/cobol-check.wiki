@@ -56,6 +56,21 @@ This creates the [[Default Directory Structure]] and places the following files 
 - Sample test suites in ```src/test/cobol``` 
 - A script that Cobol Check uses to compile and run test programs, in ```scripts/linux_gnucobol_run_tests```. 
 
+## Minimal setup
+If you wish to create the smallest Cobol Check setup possible, you may remove both Cobol Check scripts and the script inside ```scripts/```, that is not relevant for your platform. Then to run Cobol Check you can simply write (assuming that the version of Cobol Check is 0.1.0):
+Linux and Unix:
+```shell 
+java -jar bin/cobol-check-0.1.0.jar -p ALPHA NUMBERS
+``` 
+
+Windows:
+```shell
+@java -jar bin\cobol-check-0.1.0.jar -p ALPHA NUMBERS 
+``` 
+Cobol Check will at a later date be able to run without a ```config.properties```-file. This will make Cobol Check run with default configurations. However, all configuration values does not have a default value yet, so Cobol Check currently depends on the file.
+
+Do note that the first time you run Cobol Check, it will generate/output a couple of files. There is currently no way to prevent this, so keep in mind that these files will be added to your setup as well.
+
 ## Verify 
 
 Run the samples and see if it works. 
