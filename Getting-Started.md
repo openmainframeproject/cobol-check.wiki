@@ -70,9 +70,25 @@ Windows:
 ``` 
 Cobol Check will at a later date be able to run without a ```config.properties```-file. This will make Cobol Check run with default configurations. However, all configuration values do not have a default value yet, so Cobol Check currently depends on the file.
 
+You are free to delete the sample programs that comes with Cobol Check, and you may set your ```config.properties``` so that your source, test and copybooks are placed inside the src-folder, so you won't need the default folder structure.
+
 Do note that the first time you run Cobol Check, it will generate/output a couple of files. There is currently no way to prevent this, so keep in mind that these files will be added to your setup as well.
 
-Here you see an example of the current minimal setup for Cobol Check on Linux/Unix:
+Here you see an example of the current minimal setup for Cobol Check on Linux/Unix (not including the generated/outputted files):
+Cobol-check
+|   config.properties
+|         
++---bin
+|       cobol-check-0.1.0.jar
+|       
++---scripts
+|       linux_gnucobol_run_tests
+|       
++---src
+|
+|       program.CBL
+|       test.cut
+|       copybook.CPY
 
 
 ## Verify 
