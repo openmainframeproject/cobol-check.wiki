@@ -87,8 +87,10 @@ Cobol-check
 |       
 +---src
 |       program.CBL
-|       test.cut
 |       copybook.CPY
+|
+\ program
+ |       test.cut 
 ```
 
 ## Verify 
