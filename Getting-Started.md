@@ -86,7 +86,6 @@ Cobol-check
 |       linux_gnucobol_run_tests
 |       
 +---src
-|
 |       program.CBL
 |       test.cut
 |       copybook.CPY
