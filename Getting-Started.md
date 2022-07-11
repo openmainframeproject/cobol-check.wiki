@@ -76,6 +76,8 @@ application.source.directory = src
 application.copybook.directory = src
 test.suite.directory = src
 ```
+Note that you will still need the rest of the configuration options. Above is just showing the three configurations yu have to change.
+
 Remember that it still is a requirement, that the test is inside a folder, with the same name as the source program.
 
 Do note that the first time you run Cobol Check, it will generate/output a couple of files. There is currently no way to prevent this, so keep in mind that these files will be added to your setup as well.
