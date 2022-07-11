@@ -76,7 +76,7 @@ application.source.directory = src
 application.copybook.directory = src
 test.suite.directory = src
 ```
-Note that you will still need the rest of the configuration options. Above is just showing the three configurations yu have to change.
+Note that you will still need the rest of the configuration options. Above is just showing the three configurations you have to change.
 
 Remember that it still is a requirement, that the test is inside a folder, with the same name as the source program.
 
