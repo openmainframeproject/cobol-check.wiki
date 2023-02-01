@@ -16,8 +16,8 @@ The how-to guides covers a wide range of tasks and gives you deeper knowledge of
 
 ***
 # Background
-Explanations, clarifications and discussions of topics. Including backstory and decisions leading to the current state.
+Explanations, clarifications and discussions of topics. Including backstory, decisions leading to the current state and future plans.
 
 ***
 # References
-Reference guides are _technical descriptions_. And covers details of syntax, how to contribute and .
+Reference guides are _technical descriptions_. And covers details of syntax, how to contribute and descriptions of configurations.
