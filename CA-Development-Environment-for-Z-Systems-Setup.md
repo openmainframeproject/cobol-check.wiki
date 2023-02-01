@@ -1,3 +1,0 @@
-[[Home]] -> [[User Guide]] -> [[Microsoft Windows User Guide]] ->
-
-The CA Development Environment for Z Systems tools are commercial products your employer or client will have purchased or subscribed from Computer Associates. Your organization will have a standard installation method for developers. Please consult those in your organization who manage that program for help with installing and configuring the tools. General documentation is available here: [Installing CA Development Environment for Z Systems](https://techdocs.broadcom.com/us/en/ca-mainframe-software/devops/ca-development-environment-for-z-systems/14-0/installing-ca-development-environment-for-z-systems.html).
