@@ -11,13 +11,13 @@ Get started contains tutorials, these are _lessons where we take you by the hand
 A project could be running your first unit test in Visual Studio Code, from installation to succes.
 
 ***
-# How-to guides
+# [[How-to guides]]
 The how-to guides covers a wide range of tasks and gives you deeper knowledge of how to use COBOL Check.
 
 ***
-# Background
+# [[Background]]
 Explanations, clarifications and discussions of topics. Including backstory, decisions leading to the current state and future plans.
 
 ***
-# References
+# [[References]]
 Reference guides are _technical descriptions_. And covers details of syntax, how to contribute and descriptions of configurations.
