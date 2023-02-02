@@ -4,8 +4,6 @@
 
 [[Count the number of times a mock was accessed]]
 
-[[How to Guide]]
-
 [[Launching Cobol Test Jobs on zOS]]
 
 [[Mock a batch file OPEN and provide a fake STATUS CODE]]
