@@ -4,7 +4,7 @@ We aim to provide unit test tooling for COBOL developers, and making it availabl
 
 ***
 
-# Get started
+# [[Get started]]
 
 Get started contains tutorials, these are _lessons where we take you by the hand_ through a series of steps to complete a project of some kind. They are wholly **learning-oriented**, and specifically, they are oriented towards _learning how_.
 
