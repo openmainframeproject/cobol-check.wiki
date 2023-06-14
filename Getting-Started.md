@@ -9,7 +9,7 @@ This document was last updated on June 8, 2022.
 
 ## Download 
 
-Download a Cobol Check distribution archive from [the project home page](https://neopragma.com/projects/Cobol%20Check/). 
+Download a Cobol Check distribution archive from [the project home page](https://github.com/openmainframeproject/cobol-check/tree/Developer/build/distributions). 
 
 ## Unpack
 
