@@ -91,6 +91,38 @@ Submit a pull request or send an email with your corrections and new translation
 3. Test your changes locally as thoroughly as you can. 
 4. Commit your changes. 
 
+## Testing changes in the VS code extension
+The VScode extension is a part of the git repository and you can find it under the folder ./vs-code-extension.
+
+To setup node modules you must be in the extension directory and here execute the command
+```
+npm install
+```
+### Debugging
+The easiest way to test your changes in an extension is to debug it. The debugger is build into VScode with support from the above installed npm packages. VScode extensions can be written in both Javascript and Typescript, but we prefar Typescript.
+
+In some cases you also need to compile the Typescript code before you can debug it. This is done by the command
+```
+npm run compile
+```
+Hereafter open one of the Typescript files like extension.ts and hit F5 to start debugging the Cobol Check VScode exention. If you are asked to choose debug environment choose "VS Code Extension Development"
+
+### Creating a .vsix file.
+Another way to test your extension changes is to create a .vsix file and install the extension in your VScode. Read much more [here](https://code.visualstudio.com/api/get-started/your-first-extension).
+
+In short:
+1. Open a command prompt
+2. Place yourself in the vs-code-extension directory
+3. Issue the command
+```
+vsce package
+```
+4. A cobol-check-extension-M.m.F.vsix will now be located in the ./vs-code-extension directory and you can now open VScode and install it here or you can install it via the command
+```
+code --install-extension cobol-check-extension-M.m.F.vsix
+```
+here M.m.F is your Major, minor and Fix number set as version in the package.json file.
+
 ## Recommended Reading and References
 
 - Book: _Git for Teams_ by Emma Jane Hogbin Westby. Especially Chapter 3, "Branching Strategies" and Chapter 7, "Teams of More than One"
@@ -109,5 +141,18 @@ Submit a pull request or send an email with your corrections and new translation
 - [IBM COBOL for z/OS Documentation Library](https://www.ibm.com/support/pages/enterprise-cobol-zos-documentation-library)
 - [GnuCOBOL Manual](https://gnucobol.sourceforge.io/doc/gnucobol.pdf)
 - [Micro Focus Visual COBOL Documentation](https://www.microfocus.com/documentation/visual-cobol/)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
