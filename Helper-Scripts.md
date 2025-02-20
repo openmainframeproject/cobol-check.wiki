@@ -57,3 +57,9 @@ sonar-scan
 ```shell
 pad
 ```
+
+### Run all COBOL test locally
+
+```shell
+testCOBOLtests.cmd
+```
